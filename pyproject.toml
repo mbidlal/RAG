@@ -1,0 +1,25 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Retrieving Augmenting Generating like open book-exam"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+   "langchain-text-splitters>=1.1.2",
+   "fire>=0.7.1",
+   "tqdm>=4.70.1",
+   "pydantic>=2.13.5",
+   "mypy>=2.3.1",
+   "flake8>=7.3.0",
+   "yapf>=0.43.0",
+]
+
+[dependency-groups]
+dev = [
+    "types-tqdm>=4.70.0.20260906",
+]
+
+[tool.mypy]
+exclude = [
+    'data/raw'
+]
