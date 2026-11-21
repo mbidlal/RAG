@@ -41,7 +41,7 @@ class DocumentChunker:
             for doc in (document):
                 source = {
                     "file_path":
-                    path,
+                    path, 
                     "first_char":
                     doc.metadata["start_index"],
                     "last_char":
