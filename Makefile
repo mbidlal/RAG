@@ -1,7 +1,7 @@
 install:
 	@uv sync
 run:
-	@uv run python3 src/chunking/recursive_character.py
+	@uv run python3 src/chunking/python_code.py
 # 	@uv run python3 -m src index
 debug:
 	@uv run python3 -m pdb -m src

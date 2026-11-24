@@ -1,5 +1,6 @@
 from typing import List, Dict, Union
 from pathlib import Path
+import shutil  #/////////////////////////////////////////////////
 
 
 def extract_files(link: str) -> List[Dict[str, Union[str, int]]]:
@@ -33,8 +34,14 @@ def extract_files(link: str) -> List[Dict[str, Union[str, int]]]:
         if any(p.startswith(".") for p in path.parts):
             continue
         if path.is_file() and path.suffix in (".txt", ".py", ".md"):
+            # add after delette /////////////////////////////////////////////////////
+            if path.suffix == ".py":
+                shutil.copy(path, "data/file_python")
+
             content = path.read_text(encoding="utf-8", errors="replace")
             data.append({"link": str(path), "suffix": path.suffix,
                          "file_content": content})
 
     return data
+
+extract_files("data/raw")
