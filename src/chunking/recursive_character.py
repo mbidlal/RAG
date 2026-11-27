@@ -120,7 +120,7 @@ class RecursiveTextSplitter:
 
         return self.pieces_split
 
-    def merge_splits(self, text: str) -> List[str]:
+    def merge_splits(self, text: str, piece_split: List[str]) -> List[str]:
         """
         Merge small pieces into chunks up to the chunk size.
 
@@ -130,13 +130,13 @@ class RecursiveTextSplitter:
         Returns:
             list_chunk: A list of merged text chunks.
         """
-        self.split_text(text)
+        
         list_chunk = []
         chunk = ""
-        if len(self.pieces_split) == 1:
-            return self.pieces_split
+        if len(piece_split) == 1:
+            return piece_split
 
-        for pice in self.pieces_split:
+        for pice in piece_split:
             if len(chunk + pice) <= self.chunk_size:
                 chunk += pice
             else:
@@ -147,7 +147,7 @@ class RecursiveTextSplitter:
             list_chunk.append(chunk)
         return list_chunk
 
-    def position_tracking(self, text: str) -> List[Dict[str, Any]]:
+    def position_tracking(self, text: str, piece_split: List[str]) -> List[Dict[str, Any]]:
         """
         Create documents with the position of each chunk in the text.
 
@@ -158,7 +158,8 @@ class RecursiveTextSplitter:
            documents: A list of dictionaries containing each chunk
            and its start and end indexes.
         """
-        chunks = self.merge_splits(text)
+        
+        chunks = self.merge_splits(text, piece_split)
         documents: List[Dict[str, Any]] = []
         offset = 0
         for chunk in chunks:
@@ -183,14 +184,15 @@ class RecursiveTextSplitter:
         Returns:
             A list of documents containing chunks and their positions.
         """
-        documents: List[Dict[str, Any]] = self.position_tracking(text)
+        piece_split = self.split_text(text)
+        documents: List[Dict[str, Any]] = self.position_tracking(text, piece_split)
         return documents
 
 
-link = Path("src/chunking/chidd.txt")
-content = link.read_text(encoding="utf-8", errors="replace")
+# link = Path("data/raw/vllm-0.10.1/CMakeLists.txt")
+# content = link.read_text(encoding="utf-8", errors="replace")
 
-splitter = RecursiveTextSplitter(chunk_size=2)
-document = splitter.create_documents(content)
-for doc in document:
-    print(doc)
+# splitter = RecursiveTextSplitter(chunk_size=2000)
+# document = splitter.create_documents(content)
+# for doc in document:
+#     print(doc)

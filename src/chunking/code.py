@@ -1,9 +1,7 @@
-# Main guard
-# IF CONTIONS
+"""Example Python file for AST testing."""
 
-   # IF CONTIONS
+import os
+import sys
+from pathlib import Path
 
-if __name__ == "__main__":
-    person = Person("Mohamed", 20)
-    person.greet()
-    print(add(1, 2))
+from typing import List, Dict

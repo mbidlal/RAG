@@ -1,96 +1,82 @@
 from pathlib import Path
 from typing import List, Dict, Any
 import ast
+from recursive_character import RecursiveTextSplitter
 
-
-class PythonCode:
+class PythonCode(RecursiveTextSplitter):
     def __init__(self, chunk_size: int) -> None:
         self.chunk_size = chunk_size
 
-    def position_tracking(
+    def info_node(
         self, node: ast, code: str, text_split: List[str]
     ) -> Dict[str, Any]:
         s = node.lineno - 1
         e = node.end_lineno - 1
         while s > 0:
-            if text_split[s - 1].lstrip(" \t").startswith(("\n", "#")):
+            if text_split[s - 1].lstrip(" \t").startswith(("\n", "#", "@")):
                 s -= 1
             else:
                 break
 
         start = sum(len(line) for line in text_split[:s])
         end = sum(len(line) for line in text_split[:e])
-        end += node.end_col_offset
+        end += node.end_col_offset + 1
 
         return {
             "chunk": code[start:end],
+            "type": node,
             "len_chunk": len(code[start:end]),
             "start_index": start,
             "end_index": end - 1,
         }
+    
+    def split_large_chunk(self, text:str) -> None:
+        while len(text) > self.chunk_size:
+            self.list_split.append(text[:self.chunk_size])
+            text = text[self.chunk_size:]
+        if text:
+            self.list_split.append(text)
 
-    def process_nodes(self, parent):
-        print(self.list_split)
-        print("hani jit hhh htal ghda")
+    def process_nodes(self, parent, code:str, text_split:List[str]) -> None:
+            if hasattr(parent, "body"):
+                for child in parent.body:
+                    metadata: Dict[str, Any] = self.info_node(child, code, text_split)
+                    if metadata["len_chunk"] <= self.chunk_size:
+                        self.list_split.append(metadata["chunk"])
+                    else:
+                        self.process_nodes(child, code, text_split)
+            else:
+                metadata: Dict[str, Any] = self.info_node(parent, code, text_split)
+                if metadata["len_chunk"] <= self.chunk_size:
+                    self.list_split.append(metadata)
+                else:
+                    self.split_large_chunk(metadata["chunk"])
 
-    def generate_body(self, code):
+    def generate_body(self, code:str)-> List[str]:
         self.list_split = []
         text_split = code.splitlines(keepends=True)
+        print(text_split)
         tree = ast.parse(code)
-        # print(ast.dump(tree, indent=2))
         for parent in tree.body:
-            metadata: Dict[str, Any] = self.position_tracking(parent, code, text_split)
+            metadata: Dict[str, Any] = self.info_node(parent, code, text_split)
             if metadata["len_chunk"] <= self.chunk_size:
-                self.list_split.append(metadata)
-                print(self.list_split)
+                self.list_split.append(metadata["chunk"])
             else:
-                self.process_nodes(parent)
-
+                self.process_nodes(parent, code, text_split)
+        return self.list_split
+    
+    def create_documents(self, code: str) -> List[Dict[str, Any]]:
+        piece_split =  self.generate_body(code)
+        print(piece_split)
+        # exit(0)
+        documents: List[Dict[str, Any]] =  self.position_tracking(code, piece_split)
+        return documents
 
 
 link = Path("src/chunking/code.py")
 code = link.read_text(encoding="utf-8", errors="replace")
-pythone_code = PythonCode(chunk_size=146)
-pythone_code.generate_body(code)
+pythone_code = PythonCode(chunk_size=50)
+documents = pythone_code.create_documents(code)
 
-# for node in ast.walk(tree):
-#     #  Expr
-#     # Import
-#     # ImportFrom
-#     #  ClassDef
-#     #  ast.AsyncFunctionDef
-#     #   ast.FunctionDef
-
-#     # ast.If
-#     # ast.For
-#     # ast.While
-#     # ast.Try
-#     # ast.With
-#     if isinstance(
-#         node,
-#         (
-#             ast.ClassDef,
-#             ast.FunctionDef,
-#             ast.For,
-#             ast.Import,
-#             ast.ImportFrom,
-#             ast.Assign,
-#         ),
-#     ):
-#         metadata = position_tracking(node, text_split, code)
-#         print(metadata)
-# if isinstance(parent, (ast.Expr, ast.ClassDef, ast.FunctionDef)):
-#     print(position_tracking(parent, text_split, code))
-#     #     print()
-#     print(parent)
-#         # for child in parent.body:
-#         #     # if isinstance(child, ast.FunctionDef):
-#         #     #     print(child.name)
-
-#         #     #     for decorator in child.decorator_list:
-#         #     #         print(
-#         #     #             type(decorator).__name__,
-#         #     #             decorator.lineno,
-#         #     #             decorator.end_col_offset,
-#         #     #         )
-# varaible_body = (ast.Expr, ast.Import, ast.ImportFrom, ast.ClassDef,ast.FunctionDef, ast.AsyncFunctionDef)
+for doc in documents:
+    print(doc)
