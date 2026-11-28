@@ -1,7 +1,4 @@
-"""Example Python file for AST testing."""
-
-import os
-import sys
-from pathlib import Path
-
-from typing import List, Dict
+if person.age >= 18:
+    print("Adult")
+else:
+    print("Minor")
