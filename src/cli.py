@@ -1,0 +1,61 @@
+from src.indexing.chunking import DocumentChunker
+from src.indexing.tokenizing import Tokenize
+from src.indexing.bm25 import BM25
+from src.retrieval import Retrieving
+from src.models import MinimalSource
+from typing import List, Dict
+import json
+import os
+
+
+class Cli:
+    def __init__(self):
+        self.tokenizing = Tokenize()
+
+    def index(
+        self,
+        max_chunk_size: int = 2000,
+        data_path: str = "data/raw",
+        output_dir: str = "data/processed/",
+    ):
+        try:
+            if max_chunk_size <= 0:
+                raise ValueError(
+                    "Error: max_chunk_size must be greater than 0 "
+                    "and less than or equal to 2000"
+                )
+        except ValueError as e:
+            print(e)
+            exit(1)
+
+        chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
+        result_source: List[MinimalSource] = chunking.create_chunks()
+        chunks: List[List[str]] = self.tokenizing.create_tokenize_source(result_source)
+        tf = self.tokenizing.calculate_tf(chunks)
+        df = self.tokenizing.calculate_df(chunks)
+        bm = BM25(tf, df, chunks)
+        score_index: List[Dict[str, float]] = bm.index_token(output_dir)
+        if output_dir:
+            os.makedirs(output_dir, exist_ok=True)
+        output_file = output_dir + "/bm25.json"
+
+        with open(output_file, "w") as f:
+            json.dump(score_index, f, indent=2)
+
+    def search(
+        self,
+        query: str = "How to configure OpenAI server?",
+        k: int = 0,
+        input_file: str = "data/processed/",
+    ):
+        try:
+            if not query:
+                raise ValueError("query must be not empty")
+            if k <= 0:
+                raise ValueError("K must be greater than 0.")
+        except ValueError as e:
+            print(f"Erorr: {e}")
+        retieve = Retrieving(query, k, input_file)
+        self.index_source, self.bm25_data = retieve.load_data()
+        query_tokens = self.tokenizing.extract_tokens(query)
+        print(query)
