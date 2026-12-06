@@ -1,8 +1,7 @@
 from typing import List, Dict
 import math
 from tqdm import tqdm
-import time
-import logging
+
 
 class BM25:
     def __init__(self, t_freq, d_freq, chunks, b=0.75, k=1.5):
@@ -38,12 +37,8 @@ class BM25:
             unique_chunk = set(chunk)
             token_index = {}
             for token in unique_chunk:
-                start = time.perf_counter()
                 idf = self.calculate_IDF(token)
-                print(f"IDF processing {time.perf_counter() - start}")
-                start = time.perf_counter()
                 tf = self.calculate_TF(token, chunk, id)
-                print(f"TF processing {time.perf_counter() - start}")
                 bm25 = idf * tf
                 score = round(bm25, 8)
                 token_index[token] = score

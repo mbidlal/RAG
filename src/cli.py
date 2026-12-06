@@ -45,7 +45,7 @@ class Cli:
     def search(
         self,
         query: str = "How to configure OpenAI server?",
-        k: int = 0,
+        k: int = 1,
         input_file: str = "data/processed/",
     ):
         try:
@@ -55,7 +55,8 @@ class Cli:
                 raise ValueError("K must be greater than 0.")
         except ValueError as e:
             print(f"Erorr: {e}")
+            exit(0)
         retieve = Retrieving(query, k, input_file)
         self.index_source, self.bm25_data = retieve.load_data()
         query_tokens = self.tokenizing.extract_tokens(query)
-        print(query)
+        

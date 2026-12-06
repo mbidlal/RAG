@@ -1,7 +1,0 @@
-commets
-docstring
-import
-from import
-class
--> decorator  (class , function)
-*  if else
