@@ -57,9 +57,16 @@ class Cli:
             print(f"Erorr: {e}")
             exit(0)
         retrieve = Retrieving(input_file)
-        source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)        
+        source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
         for source in source_data:
-            print(f"{source.file_path} [{source.first_character_index}: {source.last_character_index}]")
-    
-    def search_datase():
+            print(
+                f"{source.file_path} [{source.first_character_index}: {source.last_character_index}]"
+            )
+
+    def search_datase(
+        self,
+        dataset_path: str = "data/data_set/UnansweredQuestions/dataset_docs_public.json",
+        k: int = 10,
+        save_directory: str = "data/output/search_results/UnansweredQuestions",
+    ):
         pass
