@@ -44,7 +44,7 @@ class Cli:
 
     def search(
         self,
-        query: str = "How to configure OpenAI server?",
+        query: str = "WHAT IS LLM?",
         k: int = 1,
         input_file: str = "data/processed/",
     ):
@@ -56,7 +56,10 @@ class Cli:
         except ValueError as e:
             print(f"Erorr: {e}")
             exit(0)
-        retieve = Retrieving(query, k, input_file)
-        self.index_source, self.bm25_data = retieve.load_data()
-        query_tokens = self.tokenizing.extract_tokens(query)
-        
+        retrieve = Retrieving(input_file)
+        source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)        
+        for source in source_data:
+            print(f"{source.file_path} [{source.first_character_index}: {source.last_character_index}]")
+    
+    def search_datase():
+        pass

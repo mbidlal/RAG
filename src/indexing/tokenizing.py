@@ -41,11 +41,11 @@ class Tokenize:
     def create_tokenize_source(
         self, result_source: List[MinimalSource]
     ) -> List[List[str]]:
-        
         chunks: List[List[str]] = []
 
         for source in tqdm(result_source, desc="Tokenizing", unit=" chunk"):
-            chunks.append(self.extract_tokens(source.content))
+            chunk = self.extract_tokens(source)
+            chunks.append(chunk)
         return chunks
 
     def calculate_tf(self, chunks: List[List[str]]) -> List[Counter]:

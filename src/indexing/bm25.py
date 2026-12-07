@@ -23,7 +23,6 @@ class BM25:
 
     def calculate_TF(self, token, chunk, id_docs):
         length_norm = (1 - self.b) + (self.b * (len(chunk) / self.avgld))
-
         tf_doc = self.t_freq[id_docs][token]
         tf = tf_doc / (tf_doc + self.k * (length_norm))
 
