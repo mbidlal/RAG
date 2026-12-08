@@ -33,17 +33,15 @@ from typing import List
 # df = Tokenize().calculate_df(corpus_tokens)
 # bm = BM25(tf, df, corpus_tokens).index_token("dd")
 # print(bm)
-class L1(BaseModel):
-    id:int
-    quetion:str
-class L2(L1):
-    answer:str
 
-class Info(BaseModel):
-    res: List[L1 | L2]
-
-objl1= L1(id=1, quetion="what is mean llm?")
-objl2= L2(id=1, quetion="what is mean llm?", answer="llm is")
-
-inf = Info(res=[objl1, objl2])
-print(inf.res)
+text = [
+    "cat dog animal cat",
+    "cat feline pet",
+    "dog canine pet ali"
+]
+corpus_tokenize = Tokenize().create_tokenize_source(text)
+Vocabulary = Tokenize().create_vocabulary(corpus_tokenize)
+print(corpus_tokenize)
+print(Vocabulary)
+Tokenize().create_inverted_index(Vocabulary, corpus_tokenize)
+# print(inverted_index)
