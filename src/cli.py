@@ -1,11 +1,15 @@
+from pathlib import Path
+
 from src.indexing.chunking import DocumentChunker
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
 from src.models import MinimalSource
+from src.search_dataset import SearchDataset
 from typing import List, Dict
 import json
 import os
+
 
 
 class Cli:
@@ -46,7 +50,7 @@ class Cli:
         self,
         query: str = "WHAT IS LLM?",
         k: int = 1,
-        input_file: str = "data/processed/",
+        index_path: str = "data/processed/",
     ):
         try:
             if not query:
@@ -55,8 +59,8 @@ class Cli:
                 raise ValueError("K must be greater than 0.")
         except ValueError as e:
             print(f"Erorr: {e}")
-            exit(0)
-        retrieve = Retrieving(input_file)
+            exit(1)
+        retrieve = Retrieving(index_path)
         source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
         for source in source_data:
             print(
@@ -65,8 +69,20 @@ class Cli:
 
     def search_datase(
         self,
-        dataset_path: str = "data/data_set/UnansweredQuestions/dataset_docs_public.json",
+        dataset_path: str = "data/data_set/AnsweredQuestions/dataset_docs_public.json",
         k: int = 10,
         save_directory: str = "data/output/search_results/UnansweredQuestions",
+        index_path: str = "data/processed/",
     ):
-        pass
+        search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
+        result_student = search_dataset.retrieve_dataset()
+        if save_directory:
+            os.makedirs(save_directory, exist_ok=True)
+        file = Path(dataset_path).parts[-1]
+        output_file = save_directory + f"/{file}"
+        print(output_file)
+        with open(output_file, "w") as f:
+            json.dump(result_student, f, indent=2)
+        
+
+        

@@ -30,9 +30,9 @@ class Retrieving:
             for error in e.errors():
                 print(f"Error: {error['msg']}")
                 exit(1)
-        except FileNotFoundError as e:
-            print(f"Error: {e}")
-            exit(1)
+        # except FileNotFoundError as e:
+        #     print(f"Error: {e}")
+        #     exit(1)
         return (index_sources, bm25_data)
 
     def calculate_chunk_scores(self, query_tokens) -> List[Tuple[int, float]]:

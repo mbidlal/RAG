@@ -44,9 +44,12 @@ class Tokenize:
         chunks: List[List[str]] = []
 
         for source in tqdm(result_source, desc="Tokenizing", unit=" chunk"):
-            chunk = self.extract_tokens(source)
+            chunk = self.extract_tokens(source.content)
             chunks.append(chunk)
         return chunks
+
+    def creat_vocabulary(self):
+        pass
 
     def calculate_tf(self, chunks: List[List[str]]) -> List[Counter]:
         """

@@ -1,86 +1,53 @@
-from typing import Any, Dict, List
-
+import json
+from src.models import RagDataset, MinimalSearchResults, StudentSearchResults
+from src.retrieval import Retrieving
+from pydantic import ValidationError
 from tqdm import tqdm
 
 
-from ..d0_pipeline import Helpers
-from ..d0_pipeline import Retrival
+class SearchDataset:
+    def __init__(self, dataset_path: str, k: int, save_directory: str, index_path):
+        self.dataset_path = dataset_path
+        self.k = k
+        self.save_dir = save_directory
+        self.index_path = index_path
+        self.dataset = self.load_valaid_dataset()
 
-from .models import (
-    MinimalSearchResults, MinimalSource, StudentSearchResults, RagDataset
-)
-from .retrieval import Retrieving
+    def load_valaid_dataset(self):
+        try:
+            with open(self.dataset_path, "r") as f:
+                data = json.load(f)
+                dataset = RagDataset(**data)
 
-from .indexing.tokenizing import Tokenize
+        except ValidationError as e:
+            for error in e.errors():
+                print(f"Error in data_set valition: {error['msg']}")
+                exit(1)
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+            print(f"Error in data_set_files: {e}")
+            exit(1)
+        return dataset
 
-def search_dataset(
-        out_idx_path: str = "data/processed/",
-        # out_bm25s_idx_path: str = "data/processed/bm25s_index",
-        k: int = 5,
-        dataset_path: str = (
-                    "data/datasets/AnsweredQuestions/dataset_docs_public.json"
-                            ),
-        save_directory: str = "data/output/search_results/UnansweredQuestions",
-                  ) -> None:
-    """
-        CLI for searching top text parts for all questions in a
-                                                dataset file and saves them.
-
-        Args:
-            k (int): Number of top results per question.
-            dataset_path (str): Path to questions JSON file.
-            save_directory (str): Folder to save result files.
-            out_idx_path (str): Path to index JSON file.
-            out_bm25s_idx_path (str): Path to BM25 search index.
-    """
-
-    # --------------------------- if the top_k <= 0 ---------------------------
-    if k <= 0:
-        raise Exception("Error during retriving: k must be > 0")
-    # -------------------------- the retrival object --------------------------
-    # try:
-    #     r: Retrival = Retrieving()
-    # except Exception:
-    #     raise Exception(
-    #                     "Error during retriving: the indexing step not "
-    #                     "executed or the index paths are wrong"
-    #                    )
-    # ---------------- load the dataset for get the questions -----------------
-    project_dataset = Helpers().read_json_content(dataset_path)
-    project_dataset_obj: RagDataset = RagDataset(**project_dataset)
-    # ------------ build the MinimalSearchResults for each query --------------
-    lst_min_search_res: List[MinimalSearchResults] = []
-    for i in tqdm(
-                    project_dataset_obj.rag_questions,
-                    desc="Searching dataset",
-                    unit=" question"
-                 ):
-        query: str = i.question
-        question_id: str = i.question_id
-        query_token = Tokenize().extract_tokens(query)
-        r = Retrieving(query_token, k, out_idx_path)
-        top_k_chnks = r.get_top_k()
-        top_k_chnks: List[MinimalSource] = r.get_top_k_chunks(query, k)
-        min_search_res: MinimalSearchResults = r.get_minimal_search_results(
-                                                                question_id,
-                                                                query,
-                                                                top_k_chnks
-                                                                           )
-        lst_min_search_res.append(min_search_res)
-    # -------- build the StudentSearchResults object and dump to dict ---------
-    student_search_res: StudentSearchResults = r.get_student_search_results(
-                                                            lst_min_search_res,
-                                                            k
-                                                                           )
-    student_res: Dict[str, Any] = student_search_res.model_dump()
-    # ----------------- get the json filename of the metadata -----------------
-    json_filename: str = dataset_path.split("/")[-1]
-    # ---------------------- save the res in a json file ----------------------
-    Helpers().save_meta_to_a_json_file(
-                                        student_res,
-                                        save_directory + f"/{json_filename}"
-                                      )
-    # -------------------------------------------------------------------------
-    print(f"Operation complete. the search datased is under {save_directory}")
-    # -------------------------------------------------------------------------
-    return None
+    def retrieve_dataset(self):
+        search_results = []
+        try:
+            for data in tqdm(
+                self.dataset.rag_questions, desc="DataSet", unit=" question"
+            ):
+                retrieved_sources = Retrieving("data/processed/").retrieve_source(
+                    data.question, self.k
+                )
+                result_source = MinimalSearchResults(
+                    question_id=data.question_id,
+                    question=data.question,
+                    retrieved_sources=retrieved_sources,
+                )
+                search_results.append(result_source)
+            student_search_result = StudentSearchResults(
+                search_results=search_results, k=self.k
+            )
+        except ValidationError as e:
+            for error in e.errors():
+                print(f"Error retrieval dataset: {error['msg']}")
+                exit(1)
+        return student_search_result.model_dump()
