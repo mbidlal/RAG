@@ -54,17 +54,3 @@ class ChunkHelper:
             )
             offset = start_index + len(chunk)
         return documents
-
-    def create_documents(self, text: str) -> List[Dict[str, Any]]:
-        """
-        Create documents from the given text.
-
-        Args:
-            text: Original text to process.
-
-        Returns:
-            A list of documents containing chunks and their positions.
-        """
-        piece_split = self.split_text(text)
-        documents: List[Dict[str, Any]] = self.position_tracking(text, piece_split)
-        return documents

@@ -1,7 +1,8 @@
 from typing import List, Dict, Any
+from .helper import ChunkHelper
 
 
-class RecursiveTextSplitter:
+class RecursiveTextSplitter(ChunkHelper):
     """Split text into smaller chunks using recursive separators."""
 
     def __init__(
@@ -31,7 +32,7 @@ class RecursiveTextSplitter:
         # Check each separator
         for separator in self.separators:
             # Check the separator appears more than once
-            if separator in text and separator in text[len(separator):]:
+            if separator in text and separator in text[len(separator) :]:
                 return separator
         return None
 
@@ -70,7 +71,7 @@ class RecursiveTextSplitter:
             if not separator:
                 text_parts = [
                     s_text[: self.chunk_size],
-                    s_text[self.chunk_size:],
+                    s_text[self.chunk_size :],
                 ]
             else:
                 text_parts = self.split_with_separator(s_text, separator)
@@ -107,7 +108,7 @@ class RecursiveTextSplitter:
         if not separator:
             chunks_text: List[str] = [
                 text[: self.chunk_size],
-                text[self.chunk_size:],
+                text[self.chunk_size :],
             ]
         # Split the text using the separator
         else:
@@ -118,61 +119,6 @@ class RecursiveTextSplitter:
             self.re_split_text(s_text)
 
         return self.pieces_split
-
-    def merge_splits(self, piece_split: List[str]) -> List[str]:
-        """
-        Merge small pieces into chunks up to the chunk size.
-
-        Args:
-            piece_split: list of chunks spliting
-
-        Returns:
-            list_chunk: A list of merged text chunks.
-        """
-        
-        list_chunk = []
-        chunk = ""
-        if len(piece_split) == 1:
-            return piece_split
-
-        for pice in piece_split:
-            if len(chunk + pice) <= self.chunk_size:
-                chunk += pice
-            else:
-                list_chunk.append(chunk)
-                chunk = pice
-
-        if chunk:
-            list_chunk.append(chunk)
-        return list_chunk
-
-    def position_tracking(self, text: str, piece_split: List[str]) -> List[Dict[str, Any]]:
-        """
-        Create documents with the position of each chunk in the text.
-
-        Args:
-            text: Original text used to create the chunks.
-            piece_split:
-
-        Returns:
-           documents: A list of dictionaries containing each chunk
-           and its start and end indexes.
-        """
-        
-        chunks = self.merge_splits(piece_split)
-        documents: List[Dict[str, Any]] = []
-        offset = 0
-        for chunk in chunks:
-            start_index = text.find(chunk, offset)
-            end_index = start_index + (len(chunk) - 1)
-            documents.append(
-                {
-                    "chunk": chunk,
-                    "start_index": start_index,
-                    "end_index": end_index
-                })
-            offset = start_index + len(chunk)
-        return documents
 
     def create_documents(self, text: str) -> List[Dict[str, Any]]:
         """

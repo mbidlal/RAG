@@ -1,9 +1,8 @@
-from pathlib import Path
 from typing import List, Dict, Any
-from src.strategy_chunking.recursive_character import RecursiveTextSplitter
+from .helper import ChunkHelper
 
 
-class PythonCode(RecursiveTextSplitter):
+class PythonCode(ChunkHelper):
     def __init__(self, chunk_size: int) -> None:
         self.chunk_size = chunk_size
 

@@ -1,6 +1,6 @@
 from src.extraction import extract_files
-from src.strategy_chunking.recursive_character import RecursiveTextSplitter
-from src.strategy_chunking.python_code import PythonCode
+from src.strategy_chunk.recursive_character import RecursiveTextSplitter
+from src.strategy_chunk.python_code import PythonCode
 from src.models import MinimalSource
 from typing import List, Dict, Any
 from pydantic import ValidationError
