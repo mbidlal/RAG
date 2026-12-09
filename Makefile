@@ -9,7 +9,7 @@ search:
 	@uv run python3 -m src search --query "what is llm" --index_path "data/processed/" --k 10
 search_datase:
 	@uv run python3 -m src search_datase \
-	--dataset_path data/data_set/UnansweredQuestions/dataset_docs_public.json \
+	--dataset_path data/data_set/AnsweredQuestions/dataset_code_public.json \
 	--k 10 \
 	--save_directory data/output/search_results/UnansweredQuestions \
 	--index_path data/processed/

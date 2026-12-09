@@ -34,7 +34,7 @@ class SearchDataset:
             for data in tqdm(
                 self.dataset.rag_questions, desc="DataSet", unit=" question"
             ):
-                retrieved_sources = Retrieving("data/processed/").retrieve_source(
+                retrieved_sources = Retrieving(self.index_path).retrieve_source(
                     data.question, self.k
                 )
                 result_source = MinimalSearchResults(

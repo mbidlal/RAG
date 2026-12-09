@@ -40,8 +40,6 @@ text = [
     "dog canine pet ali"
 ]
 corpus_tokenize = Tokenize().create_tokenize_source(text)
-Vocabulary = Tokenize().create_vocabulary(corpus_tokenize)
-print(corpus_tokenize)
-print(Vocabulary)
-Tokenize().create_inverted_index(Vocabulary, corpus_tokenize)
+df = Tokenize().calculate_df(corpus_tokenize)
+print(df["cat"])
 # print(inverted_index)
