@@ -1,8 +1,7 @@
-import bm25s
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 import uuid
-from pydantic import BaseModel
+
 from typing import List
 
 # corpus = [
@@ -40,6 +39,8 @@ text = [
     "dog canine pet ali"
 ]
 corpus_tokenize = Tokenize().create_tokenize_source(text)
-df = Tokenize().calculate_df(corpus_tokenize)
-print(df["cat"])
+vocabulary = Tokenize().create_vocabulary(corpus_tokenize)
+inverted_index =  BM25(corpus_tokenize).create_inverted_index()
+
+print(inverted_index)
 # print(inverted_index)

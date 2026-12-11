@@ -25,7 +25,7 @@ class Cli:
         try:
             if max_chunk_size <= 0:
                 raise ValueError(
-                    "Error: max_chunk_size must be greater than 0 "
+                    "Error: max_chunk_size must be greater than 5 "
                     "and less than or equal to 2000"
                 )
         except ValueError as e:
@@ -35,16 +35,14 @@ class Cli:
         chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
         result_source: List[MinimalSource] = chunking.create_chunks()
         chunks: List[List[str]] = self.tokenizing.create_tokenize_source(result_source)
-        tf = self.tokenizing.calculate_tf(chunks)
-        df = self.tokenizing.calculate_df(chunks)
-        bm = BM25(tf, df, chunks)
-        score_index: List[Dict[str, float]] = bm.index_token(output_dir)
+        bm = BM25(chunks)
+        inverted_index = bm.create_inverted_index()
         if output_dir:
             os.makedirs(output_dir, exist_ok=True)
-        output_file = output_dir + "/bm25.json"
+        vocabulary_file = output_dir + "/inverted_index.json"
+        with open(vocabulary_file, "w") as f:
+            json.dump(inverted_index, f, indent=2)
 
-        with open(output_file, "w") as f:
-            json.dump(score_index, f, indent=2)
 
     def search(
         self,

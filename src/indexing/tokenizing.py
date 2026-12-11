@@ -2,7 +2,6 @@ from typing import List, Dict
 from src.models import MinimalSource
 from collections import Counter
 from tqdm import tqdm
-import re
 
 STOP_WORDS = {
     "an",
@@ -136,9 +135,19 @@ STOP_WORDS = {
 
 
 class Tokenize:
+    def clean_text(self, text: str)-> str:
+        result = ""
+        for char in text:
+            if char.isalnum():
+                result += char
+            else:
+                result += " "
+        return result
+   
     def extract_tokens(self, text: str) -> List[str]:
-        pattern = r"[A-Z]+(?=[A-Z][a-z]|$)|[A-Z]?[a-z]+|[0-9]+|[A-Z]+"
-        chunk = re.findall(pattern, text)
+        clean_text = self.clean_text(text)
+        chunk = clean_text.split()
+
         tokens = [
             word.lower()
             for word in chunk
@@ -155,32 +164,4 @@ class Tokenize:
             chunk = self.extract_tokens(source.content)
             chunks.append(chunk)
         return chunks
-
-    def calculate_tf(self, chunks: List[List[str]]) -> List[Counter]:
-        """
-        Calculate Term Frequency how many times a token
-        appears in a single document
-
-        Args:
-            chunks: list of documents, each document is a list of tokens
-
-        Return:
-            term_freq: list of conter where each counter maps a token
-            to its frequency in the corresponding document.
-        """
-        term_freq = [Counter(chunk) for chunk in chunks]
-        return term_freq
-
-    def calculate_df(self, chunks: List[List[str]]) -> Dict[str, int]:
-        """
-        Documment Frequency how many different document contain a token
-        Args:
-            chunks: list of documents, each document is a list of tokens
-        Return:
-            doc_freq: dictionary mapping each token to the number of documents
-            it which it apears.
-        """
-        doc_freq: Counter = Counter()
-        for chunk in chunks:
-            doc_freq.update(set(chunk))
-        return doc_freq
+    

@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "/home/mbidlal/Desktop/RAG/data/raw/vllm-0.10.1"
+    "cmake.sourceDirectory": "/home/mbidlal/Desktop/RAG/data/raw/vllm-0.10.1",
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }
