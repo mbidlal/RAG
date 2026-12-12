@@ -34,13 +34,13 @@ from typing import List
 # print(bm)
 
 text = [
-    "cat dog animal cat",
+    "cat dog animal cat said",
     "cat feline pet",
     "dog canine pet ali"
 ]
 corpus_tokenize = Tokenize().create_tokenize_source(text)
-vocabulary = Tokenize().create_vocabulary(corpus_tokenize)
-inverted_index =  BM25(corpus_tokenize).create_inverted_index()
+
+inverted_index =  BM25().create_inverted_index(corpus_tokenize, "hello")
 
 print(inverted_index)
 # print(inverted_index)

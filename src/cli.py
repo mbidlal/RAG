@@ -15,6 +15,7 @@ import os
 class Cli:
     def __init__(self):
         self.tokenizing = Tokenize()
+        self.bm25 = BM25()
 
     def index(
         self,
@@ -28,20 +29,21 @@ class Cli:
                     "Error: max_chunk_size must be greater than 5 "
                     "and less than or equal to 2000"
                 )
+
+            chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
+            result_source: List[MinimalSource] = chunking.create_chunks()
+            corpus_tokenize: List[List[str]] = self.tokenizing.create_tokenize_source(result_source)
+            
+            inverted_index = self.bm25.create_inverted_index(corpus_tokenize, output_dir)
+            if output_dir:
+                os.makedirs(output_dir, exist_ok=True)
+            inverted_file = output_dir + "/inverted_index.json"
+            with open(inverted_file, "w") as f:
+                json.dump(inverted_index, f, indent=2)
+        
         except ValueError as e:
             print(e)
             exit(1)
-
-        chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
-        result_source: List[MinimalSource] = chunking.create_chunks()
-        chunks: List[List[str]] = self.tokenizing.create_tokenize_source(result_source)
-        bm = BM25(chunks)
-        inverted_index = bm.create_inverted_index()
-        if output_dir:
-            os.makedirs(output_dir, exist_ok=True)
-        vocabulary_file = output_dir + "/inverted_index.json"
-        with open(vocabulary_file, "w") as f:
-            json.dump(inverted_index, f, indent=2)
 
 
     def search(
@@ -67,16 +69,19 @@ class Cli:
 
     def search_datase(
         self,
-        dataset_path: str = "data/data_set/AnsweredQuestions/dataset_docs_public.json",
+        dataset_path: str = "data/data_set/AnsweredQuestions/dataset_code_public.json",
         k: int = 10,
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
     ):
+        print(dataset_path)
+        file = Path(dataset_path).parts[-1]
+        exit(0)
         search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
         result_student = search_dataset.retrieve_dataset()
         if save_directory:
             os.makedirs(save_directory, exist_ok=True)
-        file = Path(dataset_path).parts[-1]
+
         output_file = save_directory + f"/{file}"
         print(output_file)
         with open(output_file, "w") as f:

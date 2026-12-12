@@ -6,7 +6,7 @@ run:
 index:
 	@uv run python3 -m src index --max_chunk_size 2000
 search:
-	@uv run python3 -m src search --query "what is llm" --index_path "data/processed/" --k 10
+	@uv run python3 -m src search --query "What Contributing vLLM" --index_path "data/processed/" --k 10
 search_datase:
 	@uv run python3 -m src search_datase \
 	--dataset_path data/data_set/AnsweredQuestions/dataset_docs_public.json \
