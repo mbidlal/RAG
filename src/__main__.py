@@ -6,7 +6,7 @@ if __name__ == "__main__":
     try:
         if len(sys.argv) == 1:
             raise ValueError("Missing arguments")
-        if sys.argv[1] in ["index", "search", "search_datase", "--help"]:
+        if sys.argv[1] in ["index", "search", "search_datase", "answer","--help"]:
             cli = Cli()
             fire.Fire(cli)
         else:

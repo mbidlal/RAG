@@ -6,16 +6,16 @@ from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
 from src.models import MinimalSource
 from src.search_dataset import SearchDataset
+from src.augmentation import Augmentation
+from src.generation import AnswerGeneration
 from typing import List, Dict
 import json
 import os
 
 
-
 class Cli:
     def __init__(self):
         self.tokenizing = Tokenize()
-        
 
     def index(
         self,
@@ -32,19 +32,22 @@ class Cli:
 
             chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
             result_source: List[MinimalSource] = chunking.create_chunks()
-            corpus_tokenize: List[List[str]] = self.tokenizing.create_tokenize_source(result_source)
-            self.bm25 = BM25(corpus_tokenize)
-            inverted_index = self.bm25.index_token(output_dir)
+            corpus_tokenize: List[List[str]] = self.tokenizing.create_tokenize_source(
+                result_source
+            )
+            self.bm25 = BM25()
+            inverted_index = self.bm25.create_inverted_index(
+                corpus_tokenize, output_dir
+            )
             if output_dir:
                 os.makedirs(output_dir, exist_ok=True)
-            inverted_file = output_dir + "/bm25.json"
+            inverted_file = output_dir + "/inverted_index.json"
             with open(inverted_file, "w") as f:
                 json.dump(inverted_index, f, indent=2)
-        
+
         except ValueError as e:
             print(e)
             exit(1)
-
 
     def search(
         self,
@@ -74,7 +77,7 @@ class Cli:
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
     ):
-        
+
         search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
         result_student = search_dataset.retrieve_dataset()
         if save_directory:
@@ -82,9 +85,27 @@ class Cli:
 
         file = Path(dataset_path).parts[-1]
         output_file = save_directory + f"/{file}"
-        print(output_file)
         with open(output_file, "w") as f:
             json.dump(result_student, f, indent=2)
-        
 
-        
+    def answer(
+            self,
+            query: str = "WHAT IS LLM?",
+            k: int = 1,
+            index_path: str = "data/processed/",
+        ):  
+        try:
+            if not query:
+                raise ValueError("query must be not empty")
+            if k <= 0:
+                raise ValueError("K must be greater than 0.")
+
+            retrieve = Retrieving(index_path)
+            retrieved_chunks: List[MinimalSource] = retrieve.retrieve_source(query, k)
+            prompt = Augmentation(retrieved_chunks).prompt
+            anser_generation = AnswerGeneration()
+            anser_generation.generate_answer(query, prompt)
+            
+        except ValueError as e:
+            print(f"Erorr: {e}")
+            exit(1)
