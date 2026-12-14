@@ -28,28 +28,23 @@ class DocumentChunker:
 
     def save_index(self, source_result: List[MinimalSource]) -> None:
         """
-        Create the index and save it as a Json file.
+        save validated source chunks as Json.
 
         Returns:
             None
         """
-        if self.output_dir:
-            os.makedirs(self.output_dir, exist_ok=True)
-        
+        try:
+            if self.output_dir:
+                os.makedirs(self.output_dir, exist_ok=True)
+            
 
-        output_file = self.output_dir + "/index.json"
-        result = []
-        for source in source_result:
-            result.append(
-                {
-                    "file_path": source.file_path,
-                    "first_character_index": source.first_character_index,
-                    "last_character_index": source.last_character_index,
-                    "content": source.content,
-                }
-            )
-        with open(output_file, "w") as f:
-            json.dump(result, f, indent=2)
+            output_file = self.output_dir + "/index.json"
+            index_result = [source.model_dump() for source in source_result]
+            with open(output_file, "w") as f:
+                json.dump(index_result, f, indent=2)
+
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+            print(f"Error: file indexing {e}")
 
     def create_chunks(self) -> List[MinimalSource]:
         """
@@ -64,13 +59,15 @@ class DocumentChunker:
 
         for d_line in tqdm(data, desc="Chunking", unit=" file"):
             path = d_line["link"]
-            sufix: str = d_line["suffix"]
+            suffix: str = d_line["suffix"]
             content: str = d_line["file_content"]
 
-            if sufix in [".txt", ".md"]:
+            if suffix in [".txt", ".md"]:
                 splitter = RecursiveTextSplitter(self.max_chunk)
-            elif sufix == ".py":
+            elif suffix == ".py":
                 splitter = PythonCode(self.max_chunk)
+            else:
+                continue
             documents = splitter.create_documents(content)
             for doc in documents:
                 try:

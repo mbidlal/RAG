@@ -18,12 +18,12 @@ class AnswerGeneration:
             add_generation_prompt=True,
             enable_thinking=False,
         )
-        model_inputs = self.tokenizer([text], return_tensors="pt")["input_ids"].to(self.model.device)
-        # <|endoftext|>
+        model_inputs = self.tokenizer([text], return_tensors="pt")["input_ids"]
+        #end of secence <|endoftext|>
         generate_id = self.model.generate(model_inputs, max_new_tokens=200)[0].tolist()
         output_ids = generate_id[len(model_inputs[0]):]
         respose =  self.tokenizer.decode(output_ids, skip_special_tokens=True)
-        return respose
+        return respose 
 
 
         

@@ -4,7 +4,7 @@ from src.indexing.chunking import DocumentChunker
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
-from src.models import MinimalSource
+from src.models import MinimalSource,  StudentSearchResults
 from src.search_dataset import SearchDataset
 from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
@@ -26,9 +26,8 @@ class Cli:
         try:
             if max_chunk_size <= 0:
                 raise ValueError(
-                    "Error: max_chunk_size must be greater than 5 "
-                    "and less than or equal to 2000"
-                )
+                    "Error: max_chunk_size must be greater than 0"
+                    )
 
             chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
             result_source: List[MinimalSource] = chunking.create_chunks()
@@ -48,6 +47,9 @@ class Cli:
         except ValueError as e:
             print(e)
             exit(1)
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+            print(f"Error index part: file inverted index {e}")
+            exit(1)
 
     def search(
         self,
@@ -61,7 +63,7 @@ class Cli:
             if k <= 0:
                 raise ValueError("K must be greater than 0.")
         except ValueError as e:
-            print(f"Erorr: {e}")
+            print(f"Error search part: {e}")
             exit(1)
         retrieve = Retrieving(index_path)
         source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
@@ -77,16 +79,21 @@ class Cli:
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
     ):
+        try:
 
-        search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
-        result_student = search_dataset.retrieve_dataset()
-        if save_directory:
-            os.makedirs(save_directory, exist_ok=True)
+            search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
+            search_results = search_dataset.retrieve_dataset()
+            result_student =  StudentSearchResults(search_results=search_results, k=k).model_dump()
+            if save_directory:
+                os.makedirs(save_directory, exist_ok=True)
 
-        file = Path(dataset_path).parts[-1]
-        output_file = save_directory + f"/{file}"
-        with open(output_file, "w") as f:
-            json.dump(result_student, f, indent=2)
+            file = Path(dataset_path).parts[-1]
+            output_file = save_directory + f"/{file}"
+            with open(output_file, "w") as f:
+                json.dump(result_student, f, indent=2)
+
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+            print(e)
 
     def answer(
             self,
@@ -99,7 +106,7 @@ class Cli:
                 raise ValueError("query must be not empty")
             if k <= 0:
                 raise ValueError("K must be greater than 0.")
-
+            
             retrieve = Retrieving(index_path)
             retrieved_chunks: List[MinimalSource] = retrieve.retrieve_source(query, k)
             prompt = Augmentation(retrieved_chunks).prompt
@@ -109,3 +116,4 @@ class Cli:
         except ValueError as e:
             print(f"Erorr: {e}")
             exit(1)
+    

@@ -22,7 +22,7 @@ search_datase:
 answer:
 	@uv run python3 -m src answer \
 	--query "What is Contributing vLLM?" \
-	--k 1 \
+	--k 10 \
 	--index_path "data/processed/"
 
 debug:
