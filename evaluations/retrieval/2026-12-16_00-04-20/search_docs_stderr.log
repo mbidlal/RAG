@@ -1,8 +1,0 @@
-ERROR: Could not consume arg: search_dataset
-Usage: __main__.py <group|command>
-  available groups:      tokenizing
-  available commands:    answer | answer_dataset | index | search |
-                         search_datase
-
-For detailed information on this command, run:
-  __main__.py --help
