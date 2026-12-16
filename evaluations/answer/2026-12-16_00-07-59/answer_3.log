@@ -1,0 +1,1 @@
+Answer: Expert parallelism in vLLM for MoE models can be enabled by setting the `--enable-expert-parallel` flag. This will use expert parallelism instead of tensor parallelism for MoE layers.

@@ -24,6 +24,6 @@ class AnswerGeneration:
         output_ids = generate_id[len(model_inputs[0]):]
         respose =  self.tokenizer.decode(output_ids, skip_special_tokens=True)
         return respose 
-
+    
 
         

@@ -686,7 +686,7 @@
       "version": 323,
       "versionNonce": 1540082429,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794241909773,
       "link": null,
       "locked": false,
@@ -1134,10 +1134,10 @@
     {
       "id": "HrLpuoxF-wrQqIfzr_GL3",
       "type": "arrow",
-      "x": 209.13092417915152,
-      "y": 3159.672340625785,
-      "width": 100.6782484183255,
-      "height": 310.2618948661002,
+      "x": 209.13092417915166,
+      "y": 3159.6723406257856,
+      "width": 100.72556798413993,
+      "height": 311.34428678626364,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -1153,11 +1153,11 @@
         "type": 2
       },
       "seed": 1256941910,
-      "version": 446,
-      "versionNonce": 952555069,
+      "version": 448,
+      "versionNonce": 356114781,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1794241943511,
+      "updated": 1797379630717,
       "link": null,
       "locked": false,
       "points": [
@@ -1166,8 +1166,8 @@
           0
         ],
         [
-          100.6782484183255,
-          310.2618948661002
+          100.72556798413993,
+          311.34428678626364
         ]
       ],
       "lastCommittedPoint": null,
@@ -1189,7 +1189,7 @@
       "id": "oib05hmz34Np-3TN4M8vf",
       "type": "rectangle",
       "x": 69.47128332767397,
-      "y": 3470.105215011248,
+      "y": 3471.105215011248,
       "width": 493.5404945818074,
       "height": 42.07201670888071,
       "angle": 0,
@@ -1209,8 +1209,8 @@
         "type": 3
       },
       "seed": 1326190922,
-      "version": 407,
-      "versionNonce": 1200683795,
+      "version": 408,
+      "versionNonce": 1789830301,
       "isDeleted": false,
       "boundElements": [
         {
@@ -1222,15 +1222,15 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794241943447,
+      "updated": 1797379630717,
       "link": null,
       "locked": false
     },
     {
       "id": "3ISJ-LQb7k9HjSvXnHUe3",
       "type": "text",
-      "x": 76.03175278654646,
-      "y": 3478.6412233656883,
+      "x": 76.03175278654643,
+      "y": 3479.6412233656883,
       "width": 480.4195556640625,
       "height": 25,
       "angle": 0,
@@ -1248,11 +1248,11 @@
       "index": "ar",
       "roundness": null,
       "seed": 986667018,
-      "version": 560,
-      "versionNonce": 988788733,
+      "version": 562,
+      "versionNonce": 1644372605,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1794241943447,
+      "updated": 1797379631469,
       "link": null,
       "locked": false,
       "text": "3 - test the edge cases (empty query, k <= 0, ...)",

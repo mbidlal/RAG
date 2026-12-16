@@ -4,12 +4,14 @@ from src.indexing.chunking import DocumentChunker
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
-from src.models import MinimalSource,  StudentSearchResults
+from src.models import MinimalSource,  StudentSearchResults, MinimalSearchResults, MinimalAnswer,  StudentSearchResultsAndAnswer
 from src.search_dataset import SearchDataset
 from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
+from pydantic import ValidationError
 from typing import List, Dict
 import json
+
 import os
 
 
@@ -72,9 +74,9 @@ class Cli:
                 f"{source.file_path} [{source.first_character_index}: {source.last_character_index}]"
             )
 
-    def search_datase(
+    def search_dataset(
         self,
-        dataset_path: str = "data/data_set/AnsweredQuestions/dataset_docs_public.json",
+        dataset_path: str = "data/dataset/AnsweredQuestions/dataset_docs_public.json",
         k: int = 10,
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
@@ -110,10 +112,38 @@ class Cli:
             retrieve = Retrieving(index_path)
             retrieved_chunks: List[MinimalSource] = retrieve.retrieve_source(query, k)
             prompt = Augmentation(retrieved_chunks).prompt
-            anser_generation = AnswerGeneration()
-            anser_generation.generate_answer(query, prompt)
-            
+            answer_generation = AnswerGeneration().generate_answer(query, prompt)
+            print(f"Answer: {answer_generation}")
+        
         except ValueError as e:
             print(f"Erorr: {e}")
             exit(1)
     
+    def answer_dataset(self,  student_search_results_path:str,  save_directory:str):
+        try:
+            with open(student_search_results_path, "r") as f:
+                student_search_results = json.load(f)
+                validated_results: StudentSearchResults = StudentSearchResults.model_validate(student_search_results)
+            search_results: MinimalSearchResults = validated_results.search_results
+
+            top_k =  validated_results.k
+            generate = AnswerGeneration()
+            answers = []
+            for student_result in search_results:
+                retrieved_chunks = student_result.retrieved_sources
+                query = student_result.question
+                prompt = Augmentation(retrieved_chunks).prompt
+                answer = generate.generate_answer(query, prompt)
+                answers.append(MinimalAnswer(**student_result.model_dump(), answer=answer))
+            student_result_answer = StudentSearchResultsAndAnswer(search_results=answers, k=top_k)
+            if save_directory:
+                os.makedirs(save_directory, exist_ok=True)
+            output_file = save_directory + "/student_result_answer.json"
+            with open(output_file, "w") as f:
+                json.dump(student_result_answer, f)       
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+            print(f"Error in  anser_dataset file: {e}")
+        except ValidationError as e:
+            for error in e.errors():
+                print(f"Error in  anser_dataset validated_results: {error['msg']} {error['type']}")
+                exit(1)

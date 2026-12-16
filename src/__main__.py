@@ -6,11 +6,14 @@ if __name__ == "__main__":
     try:
         if len(sys.argv) == 1:
             raise ValueError("Missing arguments")
-        if sys.argv[1] in ["index", "search", "search_datase", "answer","--help"]:
+        if sys.argv[1] in {"index", "search", "search_dataset", "answer", "answer_dataset","--help"}:
             cli = Cli()
             fire.Fire(cli)
         else:
-            raise ValueError("Invalid command Choose either 'index' or 'search'")
-    except ValueError as e:
+            raise ValueError("Invalid command Choose either 'index' or 'search' or 'search_dataset' or 'answer' or 'answer_dataset'")
+    except Exception as e:
+        print("Error:", e)
+        exit(1)
+    except KeyboardInterrupt as e:
         print("Error:", e)
         exit(1)

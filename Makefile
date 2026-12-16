@@ -10,11 +10,11 @@ search:
 	@uv run python3 -m src search \
 	--query "What is Contributing vLLM?" \
 	--k 10 \
-	--index_path "data/processed/"
+	--index_path data/processed/
 
-search_datase:
+search_dataset:
 	@uv run python3 -m src search_datase \
-	--dataset_path data/data_set/AnsweredQuestions/dataset_docs_public.json \
+	--dataset_path data/datasets/AnsweredQuestions/dataset_code_public.json \
 	--k 10 \
 	--save_directory data/output/search_results/UnansweredQuestions \
 	--index_path data/processed/
@@ -23,7 +23,12 @@ answer:
 	@uv run python3 -m src answer \
 	--query "What is Contributing vLLM?" \
 	--k 10 \
-	--index_path "data/processed/"
+	--index_path data/processed/
+
+answer_dataset:
+	@uv run python3 -m src answer_dataset \
+	--student_search_results_path data/output/search_results/UnansweredQuestions/dataset_docs_public.json \
+	--save_directory data/output/answer_dataset/
 
 debug:
 	@uv run python3 -m pdb -m src
