@@ -4,12 +4,14 @@ from src.indexing.chunking import DocumentChunker
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
-from src.models import MinimalSource,  StudentSearchResults, MinimalSearchResults, MinimalAnswer,  StudentSearchResultsAndAnswer
+from src.models import MinimalSource,  StudentSearchResults, MinimalSearchResults, MinimalAnswer,  StudentSearchResultsAndAnswer, RagDataset
 from src.search_dataset import SearchDataset
 from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
+from src.evaluation import Evaluate
 from pydantic import ValidationError
-from typing import List, Dict
+from tqdm import tqdm
+from typing import List
 import json
 
 import os
@@ -129,7 +131,7 @@ class Cli:
             top_k =  validated_results.k
             generate = AnswerGeneration()
             answers = []
-            for student_result in search_results:
+            for student_result in tqdm(search_results, desc="AnswerDataset", unit=" question"):
                 retrieved_chunks = student_result.retrieved_sources
                 query = student_result.question
                 prompt = Augmentation(retrieved_chunks).prompt
@@ -142,8 +144,25 @@ class Cli:
             with open(output_file, "w") as f:
                 json.dump(student_result_answer, f)       
         except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(f"Error in  anser_dataset file: {e}")
+            print(f"Error in anser_dataset file: {e}")
         except ValidationError as e:
             for error in e.errors():
-                print(f"Error in  anser_dataset validated_results: {error['msg']} {error['type']}")
+                print(f"Error in anser_dataset validated_results: {error['msg']} {error['type']}")
                 exit(1)
+    def evaluate(self, student_search_results_path:str, dataset_path:str):
+        try:
+            with open(student_search_results_path, "r") as f:
+                student_results = json.load(f)
+                valid_student_res = StudentSearchResults.model_validate(student_results).search_results
+            with open(dataset_path, "r") as f:
+                dataset = json.load(f)
+                valid_dataset = RagDataset.model_validate(dataset).rag_questions
+            evaluation = Evaluate().calculate_recall(valid_dataset, valid_student_res)
+
+        # except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+        #         print(f"Error in evaluate file: {e}")
+        except ValidationError as e:
+            pass
+        #     for error in e.errors():
+        #         print(f"Error in evaluate validated_results: {error}")
+        #         exit(1)

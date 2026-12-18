@@ -48,7 +48,7 @@ class ChunkHelper:
         offset = 0
         for chunk in chunks:
             start_index = text.find(chunk, offset)
-            end_index = start_index + (len(chunk) - 1)
+            end_index = start_index + len(chunk)
             documents.append(
                 {"chunk": chunk, "start_index": start_index, "end_index": end_index}
             )
