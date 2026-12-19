@@ -11,7 +11,7 @@ from src.generation import AnswerGeneration
 from src.evaluation import Evaluate
 from pydantic import ValidationError
 from tqdm import tqdm
-from typing import List
+from typing import Dict, List
 import json
 
 import os
@@ -93,6 +93,7 @@ class Cli:
 
             file = Path(dataset_path).parts[-1]
             output_file = save_directory + f"/{file}"
+            print(output_file)
             with open(output_file, "w") as f:
                 json.dump(result_student, f, indent=2)
 
@@ -157,12 +158,17 @@ class Cli:
             with open(dataset_path, "r") as f:
                 dataset = json.load(f)
                 valid_dataset = RagDataset.model_validate(dataset).rag_questions
-            evaluation = Evaluate().calculate_recall(valid_dataset, valid_student_res)
+            scores:Dict[int, float] = Evaluate().calculate_recall(valid_dataset, valid_student_res)
+            print(f"Total number of questions: {len(valid_dataset)}")
+            print(f"Total number of questions with student sources: {len(valid_student_res)}")
+            print("Evaluation Results")
+            print("=" * 40)
+            for k, score in scores.items():
+                print(f"Recall@{k}: {(score / (len(valid_dataset))):.3f} ({((score / (len(valid_dataset))) * 100):.1f}%)")
 
-        # except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-        #         print(f"Error in evaluate file: {e}")
+        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
+                print(f"Error in evaluate file: {e}")
         except ValidationError as e:
-            pass
-        #     for error in e.errors():
-        #         print(f"Error in evaluate validated_results: {error}")
-        #         exit(1)
+            for error in e.errors():
+                print(f"Error in evaluate validated_results: {error}")
+                exit(1)
