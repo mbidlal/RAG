@@ -2,6 +2,7 @@ from typing import List, Dict, Any
 
 
 class ChunkHelper:
+
     def __init__(self, chunk_size: int) -> None:
         """
         Initialize the chunk size.
@@ -62,8 +63,10 @@ class ChunkHelper:
         for chunk in chunks:
             start_index = text.find(chunk, offset)
             end_index = start_index + len(chunk)
-            documents.append(
-                {"chunk": chunk, "start_index": start_index, "end_index": end_index}
-            )
+            documents.append({
+                "chunk": chunk,
+                "start_index": start_index,
+                "end_index": end_index
+            })
             offset = end_index
         return documents

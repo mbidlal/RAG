@@ -33,6 +33,7 @@ class RecursiveTextSplitter(ChunkHelper):
         for sep in self.separators:
             if sep in text[len(sep):]:
                 return sep
+        return ""
 
     def split_with_separator(self, text: str, sep: str) -> List[str]:
         """
@@ -68,7 +69,7 @@ class RecursiveTextSplitter(ChunkHelper):
         # check if text is small, keep it
         if len(text) <= self.chunk_size:
             self.pieces_split.append(text)
-            return self.pieces_split
+            return
 
         # choise the suitable separator
         sep: str = self.choose_separator(text)
@@ -77,7 +78,7 @@ class RecursiveTextSplitter(ChunkHelper):
         if sep == "":
             chunks_text: List[str] = [
                 text[: self.chunk_size],
-                text[self.chunk_size :],
+                text[self.chunk_size:],
             ]
         # Split the text using the separator
         else:
@@ -102,5 +103,7 @@ class RecursiveTextSplitter(ChunkHelper):
         """
         self.pieces_split: List[str] = []
         self.re_split_text(text)
-        documents: List[Dict[str, Any]] = self.position_tracking(text,  self.pieces_split)
+        documents: List[Dict[str, Any]] = self.position_tracking(
+            text, self.pieces_split
+        )
         return documents
