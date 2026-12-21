@@ -11,9 +11,9 @@ if __name__ == "__main__":
             fire.Fire(cli)
         else:
             raise ValueError("Invalid command Choose either 'index' or 'search' or 'search_dataset' or 'answer' or 'answer_dataset' or 'evaluate'")
-    except Exception as e:
-        print("Error:", e)
-        exit(1)
+    # except Exception as e:
+    #     print("Error:", e)
+    #     exit(1)
     except KeyboardInterrupt as e:
         print("Error:", e)
         exit()

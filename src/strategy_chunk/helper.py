@@ -1,6 +1,19 @@
 from typing import List, Dict, Any
 
+
 class ChunkHelper:
+    def __init__(self, chunk_size: int) -> None:
+        """
+        Initialize the chunk size.
+
+        Args:
+            chunk_size: Maximum size of each chunk.
+
+        Return:
+            None
+        """
+        self.chunk_size = chunk_size
+
     def merge_splits(self, piece_split: List[str]) -> List[str]:
         """
         Merge small pieces into chunks up to the chunk size.
@@ -36,7 +49,7 @@ class ChunkHelper:
 
         Args:
             text: Original text used to create the chunks.
-            piece_split:
+            piece_split: list of chunks spliting
 
         Returns:
            documents: A list of dictionaries containing each chunk
@@ -52,5 +65,5 @@ class ChunkHelper:
             documents.append(
                 {"chunk": chunk, "start_index": start_index, "end_index": end_index}
             )
-            offset = start_index + len(chunk)
+            offset = end_index
         return documents

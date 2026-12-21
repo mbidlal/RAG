@@ -16,10 +16,10 @@ class RecursiveTextSplitter(ChunkHelper):
             chunk_size: Maximum size of each chunk.
             separators: Separators used to split the text.
         """
-        self.chunk_size = chunk_size
+        super().__init__(chunk_size)
         self.separators = separators
 
-    def choose_separator(self, text: str) -> str | None:
+    def choose_separator(self, text: str) -> str:
         """
         Choose the first suitable separator found in the text.
 
@@ -29,14 +29,12 @@ class RecursiveTextSplitter(ChunkHelper):
         Returns:
             The first suitable separator, or None if no separator is found.
         """
-        # Check each separator
-        for separator in self.separators:
-            # Check the separator appears more than once
-            if separator in text and separator in text[len(separator) :]:
-                return separator
-        return None
+        # check each seperator exisit after the first characters
+        for sep in self.separators:
+            if sep in text[len(sep):]:
+                return sep
 
-    def split_with_separator(self, text: str, separator: str) -> List[str]:
+    def split_with_separator(self, text: str, sep: str) -> List[str]:
         """
         Split text using the given separator.
 
@@ -47,43 +45,16 @@ class RecursiveTextSplitter(ChunkHelper):
         Returns:
             A list of text parts with the separator kept.
         """
-        # Split the text using the separator
-        parts: List[str] = text.split(separator)
+
+        parts: List[str] = text.split(sep)
 
         # Add separator to each part
         if parts[0] == "":
-            return [separator + part for part in parts[1:]]
+            return [sep + part for part in parts[1:]]
         else:
-            return [parts[0]] + [separator + part for part in parts[1:]]
+            return [parts[0]] + [sep + part for part in parts[1:]]
 
-    def re_split_text(self, s_text):
-        """
-        Split text again if it is larger than the chunk size.
-
-        Args:
-            s_text: Text to split again.
-        """
-        # If the split_text still too big, split again
-        if len(s_text) > self.chunk_size:
-
-            separator = self.choose_separator(s_text)
-
-            if not separator:
-                text_parts = [
-                    s_text[: self.chunk_size],
-                    s_text[self.chunk_size :],
-                ]
-            else:
-                text_parts = self.split_with_separator(s_text, separator)
-
-            for part in text_parts:
-                self.re_split_text(part)
-
-        else:
-            # check if text is small, keep it
-            self.pieces_split.append(s_text)
-
-    def split_text(self, text: str) -> List[str]:
+    def re_split_text(self, text: str) -> None:
         """
         Split text into pieces smaller than the chunk size.
 
@@ -93,8 +64,6 @@ class RecursiveTextSplitter(ChunkHelper):
         Returns:
             self.pieces_split: list of chunks spliting
         """
-        # list of chunks_split
-        self.pieces_split: List[str] = []
 
         # check if text is small, keep it
         if len(text) <= self.chunk_size:
@@ -102,23 +71,24 @@ class RecursiveTextSplitter(ChunkHelper):
             return self.pieces_split
 
         # choise the suitable separator
-        separator: str | None = self.choose_separator(text)
+        sep: str = self.choose_separator(text)
 
         # Split the text by chunk_size
-        if not separator:
+        if sep == "":
             chunks_text: List[str] = [
                 text[: self.chunk_size],
                 text[self.chunk_size :],
             ]
         # Split the text using the separator
         else:
-            chunks_text = self.split_with_separator(text, separator)
+            chunks_text = self.split_with_separator(text, sep)
 
         # Split again if text still too big
-        for s_text in chunks_text:
-            self.re_split_text(s_text)
-
-        return self.pieces_split
+        for chunk in chunks_text:
+            if len(chunk) <= self.chunk_size:
+                self.pieces_split.append(chunk)
+            else:
+                self.re_split_text(chunk)
 
     def create_documents(self, text: str) -> List[Dict[str, Any]]:
         """
@@ -130,6 +100,7 @@ class RecursiveTextSplitter(ChunkHelper):
         Returns:
             A list of documents containing chunks and their positions.
         """
-        piece_split = self.split_text(text)
-        documents: List[Dict[str, Any]] = self.position_tracking(text, piece_split)
+        self.pieces_split: List[str] = []
+        self.re_split_text(text)
+        documents: List[Dict[str, Any]] = self.position_tracking(text,  self.pieces_split)
         return documents

@@ -40,8 +40,8 @@ class DocumentChunker:
 
             output_file = self.output_dir + "/index.json"
             index_result = [source.model_dump() for source in source_result]
-            with open(output_file, "w") as f:
-                json.dump(index_result, f, indent=2)
+            with open(output_file, "w", encoding="utf-8") as f:
+                json.dump(index_result, f, ensure_ascii= False, indent=2)
 
         except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
             print(f"Error: file indexing {e}")
@@ -61,7 +61,6 @@ class DocumentChunker:
             path = d_line["link"]
             suffix: str = d_line["suffix"]
             content: str = d_line["file_content"]
-
             if suffix in [".txt", ".md"]:
                 splitter = RecursiveTextSplitter(self.max_chunk)
             elif suffix == ".py":

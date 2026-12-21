@@ -4,7 +4,14 @@ from src.indexing.chunking import DocumentChunker
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
-from src.models import MinimalSource,  StudentSearchResults, MinimalSearchResults, MinimalAnswer,  StudentSearchResultsAndAnswer, RagDataset
+from src.models import (
+    MinimalSource,
+    StudentSearchResults,
+    MinimalSearchResults,
+    MinimalAnswer,
+    StudentSearchResultsAndAnswer,
+    RagDataset,
+)
 from src.search_dataset import SearchDataset
 from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
@@ -29,9 +36,7 @@ class Cli:
     ):
         try:
             if max_chunk_size <= 0:
-                raise ValueError(
-                    "Error: max_chunk_size must be greater than 0"
-                    )
+                raise ValueError("Error: max_chunk_size must be greater than 0")
 
             chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
             result_source: List[MinimalSource] = chunking.create_chunks()
@@ -87,7 +92,9 @@ class Cli:
 
             search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
             search_results = search_dataset.retrieve_dataset()
-            result_student =  StudentSearchResults(search_results=search_results, k=k).model_dump()
+            result_student = StudentSearchResults(
+                search_results=search_results, k=k
+            ).model_dump()
             if save_directory:
                 os.makedirs(save_directory, exist_ok=True)
 
@@ -101,73 +108,92 @@ class Cli:
             print(e)
 
     def answer(
-            self,
-            query: str = "WHAT IS LLM?",
-            k: int = 1,
-            index_path: str = "data/processed/",
-        ):  
+        self,
+        query: str = "WHAT IS LLM?",
+        k: int = 1,
+        index_path: str = "data/processed/",
+    ):
         try:
             if not query:
                 raise ValueError("query must be not empty")
             if k <= 0:
                 raise ValueError("K must be greater than 0.")
-            
+
             retrieve = Retrieving(index_path)
             retrieved_chunks: List[MinimalSource] = retrieve.retrieve_source(query, k)
             prompt = Augmentation(retrieved_chunks).prompt
             answer_generation = AnswerGeneration().generate_answer(query, prompt)
             print(f"Answer: {answer_generation}")
-        
+
         except ValueError as e:
             print(f"Erorr: {e}")
             exit(1)
-    
-    def answer_dataset(self,  student_search_results_path:str,  save_directory:str):
+
+    def answer_dataset(self, student_search_results_path: str, save_directory: str):
         try:
             with open(student_search_results_path, "r") as f:
                 student_search_results = json.load(f)
-                validated_results: StudentSearchResults = StudentSearchResults.model_validate(student_search_results)
+                validated_results: StudentSearchResults = (
+                    StudentSearchResults.model_validate(student_search_results)
+                )
             search_results: MinimalSearchResults = validated_results.search_results
 
-            top_k =  validated_results.k
+            top_k = validated_results.k
             generate = AnswerGeneration()
             answers = []
-            for student_result in tqdm(search_results, desc="AnswerDataset", unit=" question"):
+            for student_result in tqdm(
+                search_results, desc="AnswerDataset", unit=" question"
+            ):
                 retrieved_chunks = student_result.retrieved_sources
                 query = student_result.question
                 prompt = Augmentation(retrieved_chunks).prompt
                 answer = generate.generate_answer(query, prompt)
-                answers.append(MinimalAnswer(**student_result.model_dump(), answer=answer))
-            student_result_answer = StudentSearchResultsAndAnswer(search_results=answers, k=top_k)
+                answers.append(
+                    MinimalAnswer(**student_result.model_dump(), answer=answer)
+                )
+            student_result_answer = StudentSearchResultsAndAnswer(
+                search_results=answers, k=top_k
+            )
             if save_directory:
                 os.makedirs(save_directory, exist_ok=True)
             output_file = save_directory + "/student_result_answer.json"
             with open(output_file, "w") as f:
-                json.dump(student_result_answer, f)       
+                json.dump(student_result_answer, f)
         except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
             print(f"Error in anser_dataset file: {e}")
         except ValidationError as e:
             for error in e.errors():
-                print(f"Error in anser_dataset validated_results: {error['msg']} {error['type']}")
+                print(
+                    f"Error in anser_dataset validated_results: {error['msg']} {error['type']}"
+                )
                 exit(1)
-    def evaluate(self, student_search_results_path:str, dataset_path:str):
+
+    def evaluate(self, student_search_results_path: str, dataset_path: str):
         try:
             with open(student_search_results_path, "r") as f:
                 student_results = json.load(f)
-                valid_student_res = StudentSearchResults.model_validate(student_results).search_results
+                valid_student_res = StudentSearchResults.model_validate(
+                    student_results
+                ).search_results
             with open(dataset_path, "r") as f:
                 dataset = json.load(f)
                 valid_dataset = RagDataset.model_validate(dataset).rag_questions
-            scores:Dict[int, float] = Evaluate().calculate_recall(valid_dataset, valid_student_res)
+            scores: Dict[int, float] = Evaluate().calculate_recall(
+                valid_dataset, valid_student_res
+            )
             print(f"Total number of questions: {len(valid_dataset)}")
-            print(f"Total number of questions with student sources: {len(valid_student_res)}")
+            print(
+                f"Total number of questions with student sources: {len(valid_student_res)}"
+            )
             print("Evaluation Results")
             print("=" * 40)
             for k, score in scores.items():
-                print(f"Recall@{k}: {(score / (len(valid_dataset))):.3f} ({((score / (len(valid_dataset))) * 100):.1f}%)")
+                print(
+                    f"Recall@{k}: {(score / (len(valid_dataset))):.3f} ({((score / (len(valid_dataset))) * 100):.1f}%)"
+                )
 
         except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-                print(f"Error in evaluate file: {e}")
+            print(f"Error in evaluate file: {e}")
         except ValidationError as e:
             for error in e.errors():
                 print(f"Error in evaluate validated_results: {error}")
