@@ -1,12 +1,10 @@
-from src.extraction import extract_files
+from src.file_manager import extract_files, validate_data, save_file
 from src.strategy_chunk.recursive_character import RecursiveTextSplitter
 from src.strategy_chunk.python_code import PythonCode
 from src.models import MinimalSource
-from typing import List, Dict, Any
-from pydantic import ValidationError
+from typing import Any, List, Dict
+from pydantic import BaseModel
 from tqdm import tqdm
-import json
-import os
 
 
 class DocumentChunker:
@@ -14,49 +12,30 @@ class DocumentChunker:
     Create chunks from files and save the index.
     """
 
-    def __init__(self, max_chunk: int, data_path: str, output_dir: str) -> None:
+    def __init__(self, max_chunk: int, data_path: str, output_dir: str):
         """
-        Initialize the document chunker
+        Initialize the document chunker.
 
         Args:
-            max_chunk: Maximum size of each chunk
-            data_path: Path to the directory containing the files
+            max_chunk: Maximum size of each chunk.
+            data_path: Path to the directory containing the files.
+            output_dir: Directory where the index will be saved.
         """
         self.max_chunk = max_chunk
         self.data_path = data_path
         self.output_dir = output_dir
 
-    def save_index(self, source_result: List[MinimalSource]) -> None:
+    def create_chunks(self) -> List[Dict[str, Any]]:
         """
-        save validated source chunks as Json.
+        create chunks from files, validate them, and save the index.
 
         Returns:
-            None
-        """
-        try:
-            if self.output_dir:
-                os.makedirs(self.output_dir, exist_ok=True)
-            
-
-            output_file = self.output_dir + "/index.json"
-            index_result = [source.model_dump() for source in source_result]
-            with open(output_file, "w", encoding="utf-8") as f:
-                json.dump(index_result, f, ensure_ascii= False, indent=2)
-
-        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(f"Error: file indexing {e}")
-
-    def create_chunks(self) -> List[MinimalSource]:
-        """
-        create chunks from files and store their source inforamtion.
-
-        Returns:
-            source_result: A List of MinimalSource objects
+            source_result: A List of validated source information.
         """
 
-        data: List[Dict[str, Any]] = extract_files(self.data_path)
-        source_result = []
-
+        data: List[Dict[str, str]] = extract_files(self.data_path)
+        source_result: List[Dict[str, Any]] = []
+        splitter: RecursiveTextSplitter | PythonCode
         for d_line in tqdm(data, desc="Chunking", unit=" file"):
             path = d_line["link"]
             suffix: str = d_line["suffix"]
@@ -67,20 +46,12 @@ class DocumentChunker:
                 splitter = PythonCode(self.max_chunk)
             else:
                 continue
-            documents = splitter.create_documents(content)
+            documents = splitter.create_documents(content, path)
             for doc in documents:
-                try:
-                    source_result.append(
-                        MinimalSource(
-                            file_path=path,
-                            first_character_index=doc["start_index"],
-                            last_character_index=doc["end_index"],
-                            content=doc["chunk"],
-                        )
+                data_model: BaseModel = validate_data(
+                    doc, MinimalSource, "chunking"
                     )
-                except ValidationError as e:
-                    for error in e.errors():
-                        print(f"Error Input Files : {error['msg']}")
-                        exit(1)
-        self.save_index(source_result)
+                source_result.append(data_model.model_dump())
+
+        save_file(source_result, self.output_dir, "index.json", "chunking")
         return source_result

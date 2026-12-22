@@ -91,7 +91,7 @@ class RecursiveTextSplitter(ChunkHelper):
             else:
                 self.re_split_text(chunk)
 
-    def create_documents(self, text: str) -> List[Dict[str, Any]]:
+    def create_documents(self, text: str, path: str) -> List[Dict[str, Any]]:
         """
         Create documents from the given text.
 
@@ -104,6 +104,6 @@ class RecursiveTextSplitter(ChunkHelper):
         self.pieces_split: List[str] = []
         self.re_split_text(text)
         documents: List[Dict[str, Any]] = self.position_tracking(
-            text, self.pieces_split
+            text, path, self.pieces_split
         )
         return documents

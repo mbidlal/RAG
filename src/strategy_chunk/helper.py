@@ -43,7 +43,7 @@ class ChunkHelper:
         return list_chunk
 
     def position_tracking(
-        self, text: str, piece_split: List[str]
+        self, text: str, path: str, piece_split: List[str]
     ) -> List[Dict[str, Any]]:
         """
         Create documents with the position of each chunk in the text.
@@ -63,10 +63,13 @@ class ChunkHelper:
         for chunk in chunks:
             start_index = text.find(chunk, offset)
             end_index = start_index + len(chunk)
-            documents.append({
-                "chunk": chunk,
-                "start_index": start_index,
-                "end_index": end_index
-            })
+            documents.append(
+                {
+                    "file_path": path,
+                    "first_character_index": start_index,
+                    "last_character_index": end_index,
+                    "content": chunk,
+                }
+            )
             offset = end_index
         return documents

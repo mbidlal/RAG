@@ -4,7 +4,7 @@ run:
 	@uv run python3 -m src index
 
 index:
-	@uv run python3 -m src index --max_chunk_size 2000
+	@uv run python3 -m src index --chunk_size 2000
 
 search:
 	@uv run python3 -m src search \

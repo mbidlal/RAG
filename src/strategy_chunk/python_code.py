@@ -39,7 +39,7 @@ class PythonCode(ChunkHelper):
             list_split.append(code)
         return list_split
 
-    def create_documents(self, code: str) -> List[Dict[str, Any]]:
+    def create_documents(self, code: str, path: str) -> List[Dict[str, Any]]:
         """
         Create chunks and track thier positions.
 
@@ -50,5 +50,5 @@ class PythonCode(ChunkHelper):
             documents: Chunks with thier positions.
         """
         piece_split = self.split_fixed_size(code)
-        documents = self.position_tracking(code, piece_split)
+        documents = self.position_tracking(code, path, piece_split)
         return documents

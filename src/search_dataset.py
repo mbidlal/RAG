@@ -6,7 +6,9 @@ from tqdm import tqdm
 
 
 class SearchDataset:
-    def __init__(self, dataset_path: str, k: int, save_directory: str, index_path:str):
+    def __init__(self, dataset_path: str, k: int,
+                 save_directory: str, index_path: str) -> None:
+
         self.dataset_path = dataset_path
         self.k = k
         self.save_dir = save_directory

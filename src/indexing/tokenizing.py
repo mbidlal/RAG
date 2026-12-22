@@ -1,6 +1,4 @@
-from typing import List, Dict
-from src.models import MinimalSource
-from collections import Counter
+from typing import Any, List, Dict
 from tqdm import tqdm
 
 STOP_WORDS = {
@@ -135,7 +133,19 @@ STOP_WORDS = {
 
 
 class Tokenize:
-    def clean_text(self, text: str)-> str:
+    """
+    Clean text and extract tokens from chunks.
+    """
+    def clean_text(self, text: str) -> str:
+        """
+        Replace non-alphanumeric characters with spaces.
+
+        Args:
+            text: Text to clean.
+
+        Return:
+            result: Cleaned text.
+        """
         result = ""
         for char in text:
             if char.isalnum():
@@ -143,8 +153,18 @@ class Tokenize:
             else:
                 result += " "
         return result
-   
+
     def extract_tokens(self, text: str) -> List[str]:
+        """
+        Extract_tokens and remove stop words.
+
+        Args:
+            text: Text to tokenize.
+
+        Return:
+            tokens: List of extracted tokens.
+        """
+
         clean_text = self.clean_text(text)
         chunk = clean_text.split()
 
@@ -155,13 +175,21 @@ class Tokenize:
         ]
         return tokens
 
-    def create_tokenize_source(
-        self, result_source: List[MinimalSource]
-    ) -> List[List[str]]:
+    def create_tokenize(
+            self, result_source: List[Dict[str, Any]]
+         ) -> List[List[str]]:
+        """
+        Extract tokens from all source chunks.
+
+        Args:
+            result_source: Source chunks.
+
+        Return:
+            chunks: List of tokens for each chunk.
+        """
         chunks: List[List[str]] = []
 
         for source in tqdm(result_source, desc="Tokenizing", unit=" chunk"):
-            chunk = self.extract_tokens(source.content)
+            chunk = self.extract_tokens(source["content"])
             chunks.append(chunk)
         return chunks
-    

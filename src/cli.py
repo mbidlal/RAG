@@ -1,6 +1,7 @@
 from pathlib import Path
 
 from src.indexing.chunking import DocumentChunker
+from src.file_manager import save_file
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
@@ -18,7 +19,7 @@ from src.generation import AnswerGeneration
 from src.evaluation import Evaluate
 from pydantic import ValidationError
 from tqdm import tqdm
-from typing import Dict, List
+from typing import Any, Dict, List
 import json
 
 import os
@@ -30,35 +31,22 @@ class Cli:
 
     def index(
         self,
-        max_chunk_size: int = 2000,
-        data_path: str = "data/raw",
+        chunk_size: int = 2000,
+        index_path: str = "data/raw",
         output_dir: str = "data/processed/",
     ):
-        try:
-            if max_chunk_size <= 0:
-                raise ValueError("Error: max_chunk_size must be greater than 0")
 
-            chunking = DocumentChunker(max_chunk_size, data_path, output_dir)
-            result_source: List[MinimalSource] = chunking.create_chunks()
-            corpus_tokenize: List[List[str]] = self.tokenizing.create_tokenize_source(
-                result_source
-            )
-            self.bm25 = BM25()
-            inverted_index = self.bm25.create_inverted_index(
-                corpus_tokenize, output_dir
-            )
-            if output_dir:
-                os.makedirs(output_dir, exist_ok=True)
-            inverted_file = output_dir + "/inverted_index.json"
-            with open(inverted_file, "w") as f:
-                json.dump(inverted_index, f, indent=2)
+        if chunk_size <= 0:
+            raise ValueError("Error: chunk_size must be greater than 0")
 
-        except ValueError as e:
-            print(e)
-            exit(1)
-        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(f"Error index part: file inverted index {e}")
-            exit(1)
+        chunking = DocumentChunker(chunk_size, index_path, output_dir)
+        result_source: List[Dict[str, Any]] = chunking.create_chunks()
+
+        corpus_tokenize = self.tokenizing.create_tokenize(result_source)
+        inverted_index = BM25().create_inverted_index(corpus_tokenize)
+        save_file(inverted_index, output_dir, "/inverted_index.json", "index")
+        print(f"Ingestion complet! Indexed {len(result_source)}"
+              f" chunks under {output_dir}")
 
     def search(
         self,
@@ -66,24 +54,22 @@ class Cli:
         k: int = 1,
         index_path: str = "data/processed/",
     ):
-        try:
-            if not query:
-                raise ValueError("query must be not empty")
-            if k <= 0:
-                raise ValueError("K must be greater than 0.")
-        except ValueError as e:
-            print(f"Error search part: {e}")
-            exit(1)
+        if not query:
+            raise ValueError("query must be not empty")
+        if k <= 0:
+            raise ValueError("K must be greater than 0.")
         retrieve = Retrieving(index_path)
         source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
         for source in source_data:
             print(
-                f"{source.file_path} [{source.first_character_index}: {source.last_character_index}]"
+                f"{source.file_path} [{source.first_character_index}: "
+                f"{source.last_character_index}]"
             )
 
     def search_dataset(
         self,
-        dataset_path: str = "data/dataset/AnsweredQuestions/dataset_docs_public.json",
+        dataset_path: str = ("data/dataset/AnsweredQuestions/"
+                             "dataset_docs_public.json"),
         k: int = 10,
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
