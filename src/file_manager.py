@@ -1,8 +1,10 @@
-from typing import Any, List, Dict
+from typing import Any, List, Dict, TypeVar
 from pathlib import Path
 from pydantic import BaseModel, ValidationError
 import json
 import os
+
+M = TypeVar("M", bound=BaseModel)
 
 
 def extract_files(link: str) -> List[Dict[str, str]]:
@@ -39,6 +41,16 @@ def extract_files(link: str) -> List[Dict[str, str]]:
 
 
 def read_file(path: str, field: str) -> Any:
+    """
+    Read and load data from a Json file.
+
+    Args:
+        path: Path to the Json file.
+        field: Name of the field related to the operation.
+
+    Return:
+        data: Loaded Json data.
+    """
     try:
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -52,9 +64,20 @@ def read_file(path: str, field: str) -> Any:
     return data
 
 
-def validate_data(data: Any, model: type[BaseModel], field: str) -> BaseModel:
+def validate_data(data: Any, model: type[M], field: str) -> M:
+    """
+    Validate data using a pydantic model.
+
+    Args:
+        data: Data to validate.
+        model: Pydantic model used for validation.
+        field: Name of the field related to the operation.
+
+    Return:
+        data_model: validated data as a model instance.
+    """
     try:
-        data_model: BaseModel = model.model_validate(data)
+        data_model: M = model.model_validate(data)
 
     except ValidationError as error:
         for e in error.errors():
@@ -68,6 +91,16 @@ def validate_data(data: Any, model: type[BaseModel], field: str) -> BaseModel:
 
 
 def save_file(object: Any, folder: str, output_file: str, field: str) -> None:
+    """
+    Save data to a Json file.
+
+    Args:
+        object: Data to save.
+        folder: Directory where the file will be saved.
+        output_file: Name of the output file.
+        field: Name of the field related to the operation.
+
+    """
     if folder:
         os.makedirs(folder, exist_ok=True)
     output_file = folder + f"/{output_file}"
@@ -78,3 +111,9 @@ def save_file(object: Any, folder: str, output_file: str, field: str) -> None:
 
     except OSError as e:
         raise OSError(f"Error: save_file FileSystemes in field {field} {e}")
+
+    except TypeError as e:
+        raise TypeError(
+            "Error: save_file serialize an unsupported data type"
+            f" in field {field} {e}"
+        )

@@ -21,13 +21,10 @@ from pydantic import ValidationError
 from tqdm import tqdm
 from typing import Any, Dict, List
 import json
-
 import os
 
 
 class Cli:
-    def __init__(self):
-        self.tokenizing = Tokenize()
 
     def index(
         self,
@@ -42,11 +39,13 @@ class Cli:
         chunking = DocumentChunker(chunk_size, index_path, output_dir)
         result_source: List[Dict[str, Any]] = chunking.create_chunks()
 
-        corpus_tokenize = self.tokenizing.create_tokenize(result_source)
+        corpus_tokenize = Tokenize().create_tokenize(result_source)
         inverted_index = BM25().create_inverted_index(corpus_tokenize)
         save_file(inverted_index, output_dir, "/inverted_index.json", "index")
-        print(f"Ingestion complet! Indexed {len(result_source)}"
-              f" chunks under {output_dir}")
+        print(
+            f"Ingestion complet! Indexed {len(result_source)}"
+            f" chunks under {output_dir}"
+        )
 
     def search(
         self,
@@ -68,30 +67,23 @@ class Cli:
 
     def search_dataset(
         self,
-        dataset_path: str = ("data/dataset/AnsweredQuestions/"
-                             "dataset_docs_public.json"),
+        dataset_path: str = (
+            "data/dataset/AnsweredQuestions/dataset_docs_public.json"
+        ),
         k: int = 10,
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
-    ):
-        try:
+    ) -> None:
+        if k <= 0:
+            raise ValueError("K must be greater than 0.")
 
-            search_dataset = SearchDataset(dataset_path, k, save_directory, index_path)
-            search_results = search_dataset.retrieve_dataset()
-            result_student = StudentSearchResults(
-                search_results=search_results, k=k
-            ).model_dump()
-            if save_directory:
-                os.makedirs(save_directory, exist_ok=True)
-
-            file = Path(dataset_path).parts[-1]
-            output_file = save_directory + f"/{file}"
-            print(output_file)
-            with open(output_file, "w") as f:
-                json.dump(result_student, f, indent=2)
-
-        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(e)
+        search_dataset = SearchDataset(dataset_path, k, save_directory,
+                                       index_path)
+        result_student = search_dataset.retrieve_dataset().model_dump()
+        output_file = Path(dataset_path).parts[-1]
+        save_file(
+            result_student, save_directory, output_file, "SaveSearchDataset"
+            )
 
     def answer(
         self,
