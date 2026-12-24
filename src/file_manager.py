@@ -103,10 +103,10 @@ def save_file(object: Any, folder: str, output_file: str, field: str) -> None:
     """
     if folder:
         os.makedirs(folder, exist_ok=True)
-    output_file = folder + f"/{output_file}"
+    file_name = folder + f"/{output_file}"
     try:
 
-        with open(output_file, "w", encoding="utf-8") as f:
+        with open(file_name, "w", encoding="utf-8") as f:
             json.dump(object, f, indent=2)
 
     except OSError as e:

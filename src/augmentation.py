@@ -3,7 +3,16 @@ from src.models import MinimalSource
 
 
 class Augmentation:
-    def __init__(self, retrieved_chunks: List[MinimalSource]):
+    """
+    Bulid a prompt using retrieved source chunks.
+    """
+    def __init__(self, retrieved_chunks: List[MinimalSource]) -> None:
+        """
+        Initialize the prompt with  retrieved chunks.
+
+        Args:
+            retrieved_chunks: retrieved source chunks
+        """
         self.retrieved_chunks: List[MinimalSource] = retrieved_chunks
         self.sys_prompt: str = (
             "You are a helpful technical assistant\n"
@@ -17,7 +26,13 @@ class Augmentation:
         )
         self.prompt: str = self.build_prompt()
 
-    def build_prompt(self):
+    def build_prompt(self) -> str:
+        """
+        Add retrieved chunks to the system prompt.
+
+        Return:
+            Complete prompt containing the retrieved context.
+        """
         for id, chunk in enumerate(self.retrieved_chunks, 1):
             self.sys_prompt += f"\ncontext {id}:\n{chunk.content}"
         return self.sys_prompt

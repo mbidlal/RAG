@@ -28,7 +28,7 @@ answer:
 answer_dataset:
 	@uv run python3 -m src answer_dataset \
 	--student_search_results_path data/output/search_results/UnansweredQuestions/dataset_docs_public.json \
-	--save_directory data/output/answer_dataset/
+	--save_directory data/output/search_results_and_answer/UnansweredQuestions 
 
 evaluate:
 	@uv run python3 -m src evaluate \

@@ -1,14 +1,13 @@
 from pathlib import Path
 
 from src.indexing.chunking import DocumentChunker
-from src.file_manager import save_file
+from src.file_manager import read_file, validate_data, save_file
 from src.indexing.tokenizing import Tokenize
 from src.indexing.bm25 import BM25
 from src.retrieval import Retrieving
 from src.models import (
     MinimalSource,
     StudentSearchResults,
-    MinimalSearchResults,
     MinimalAnswer,
     StudentSearchResultsAndAnswer,
     RagDataset,
@@ -41,7 +40,7 @@ class Cli:
 
         corpus_tokenize = Tokenize().create_tokenize(result_source)
         inverted_index = BM25().create_inverted_index(corpus_tokenize)
-        save_file(inverted_index, output_dir, "/inverted_index.json", "index")
+        save_file(inverted_index, output_dir, "inverted_index.json", "index")
         print(
             f"Ingestion complet! Indexed {len(result_source)}"
             f" chunks under {output_dir}"
@@ -52,7 +51,7 @@ class Cli:
         query: str = "WHAT IS LLM?",
         k: int = 1,
         index_path: str = "data/processed/",
-    ):
+    ) -> None:
         if not query:
             raise ValueError("query must be not empty")
         if k <= 0:
@@ -84,67 +83,59 @@ class Cli:
         save_file(
             result_student, save_directory, output_file, "SaveSearchDataset"
             )
+        print("Ingestion complet! Search_dataset under"
+              f" {save_directory + f'/{output_file}'}")
 
     def answer(
         self,
         query: str = "WHAT IS LLM?",
         k: int = 1,
         index_path: str = "data/processed/",
-    ):
-        try:
-            if not query:
-                raise ValueError("query must be not empty")
-            if k <= 0:
-                raise ValueError("K must be greater than 0.")
+    ) -> None:
+        if not query:
+            raise ValueError("query must be not empty")
+        if k <= 0:
+            raise ValueError("K must be greater than 0.")
 
-            retrieve = Retrieving(index_path)
-            retrieved_chunks: List[MinimalSource] = retrieve.retrieve_source(query, k)
-            prompt = Augmentation(retrieved_chunks).prompt
-            answer_generation = AnswerGeneration().generate_answer(query, prompt)
-            print(f"Answer: {answer_generation}")
+        retrieve = Retrieving(index_path)
+        retrieved_chunks = retrieve.retrieve_source(query, k)
+        prompt = Augmentation(retrieved_chunks).prompt
+        answer_generation = AnswerGeneration().generate_answer(query, prompt)
+        print(f"Answer: {answer_generation}")
 
-        except ValueError as e:
-            print(f"Erorr: {e}")
-            exit(1)
+    def answer_dataset(self, student_search_results_path: str,
+                       save_directory: str) -> None:
 
-    def answer_dataset(self, student_search_results_path: str, save_directory: str):
-        try:
-            with open(student_search_results_path, "r") as f:
-                student_search_results = json.load(f)
-                validated_results: StudentSearchResults = (
-                    StudentSearchResults.model_validate(student_search_results)
-                )
-            search_results: MinimalSearchResults = validated_results.search_results
-
-            top_k = validated_results.k
-            generate = AnswerGeneration()
-            answers = []
-            for student_result in tqdm(
-                search_results, desc="AnswerDataset", unit=" question"
-            ):
-                retrieved_chunks = student_result.retrieved_sources
-                query = student_result.question
-                prompt = Augmentation(retrieved_chunks).prompt
-                answer = generate.generate_answer(query, prompt)
-                answers.append(
-                    MinimalAnswer(**student_result.model_dump(), answer=answer)
-                )
-            student_result_answer = StudentSearchResultsAndAnswer(
-                search_results=answers, k=top_k
+        # load ana validate the list of StudentSearchResults
+        student_search_res = read_file(student_search_results_path,
+                                       "Answer_dataset")
+        validated_results: StudentSearchResults = validate_data(
+            student_search_res, StudentSearchResults, "Answer_dataset"
             )
-            if save_directory:
-                os.makedirs(save_directory, exist_ok=True)
-            output_file = save_directory + "/student_result_answer.json"
-            with open(output_file, "w") as f:
-                json.dump(student_result_answer, f)
-        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(f"Error in anser_dataset file: {e}")
-        except ValidationError as e:
-            for error in e.errors():
-                print(
-                    f"Error in anser_dataset validated_results: {error['msg']} {error['type']}"
-                )
-                exit(1)
+
+        search_results = validated_results.search_results
+        top_k = validated_results.k
+        generate = AnswerGeneration()
+        answers = []
+        for student_result in tqdm(
+            search_results, desc="AnswerDataset", unit=" question"
+        ):
+            retrieved_chunks = student_result.retrieved_sources
+            query = student_result.question
+            prompt = Augmentation(retrieved_chunks).prompt
+            answer = generate.generate_answer(query, prompt)
+            answers.append(
+                MinimalAnswer(**student_result.model_dump(), answer=answer)
+            )
+        student_result_answer = StudentSearchResultsAndAnswer(
+            search_results=answers, k=top_k
+        ).model_dump()
+        output_file = "student_res_answer.json"
+        save_file(student_result_answer, save_directory,
+                  output_file, "Answer_dataset")
+
+        print("Ingestion complet! answer_dataset under"
+              f" {save_directory + f'/{output_file}'}")
 
     def evaluate(self, student_search_results_path: str, dataset_path: str):
         try:
