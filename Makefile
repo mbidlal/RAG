@@ -8,13 +8,13 @@ index:
 
 search:
 	@uv run python3 -m src search \
-	--query "What is Contributing vLLM?" \
+	--query "uasdhfhasdfhds" \
 	--k 10 \
 	--index_path data/processed/
 
 search_dataset:
 	@uv run python3 -m src search_dataset \
-	--dataset_path data/datasets/AnsweredQuestions/dataset_docs_public.json \
+	--dataset_path data/datasets/AnsweredQuestions/dataset_code_public.json \
 	--k 10 \
 	--save_directory data/output/search_results/UnansweredQuestions \
 	--index_path data/processed/

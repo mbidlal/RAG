@@ -1,3 +1,5 @@
+from typing import Any
+
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
@@ -21,14 +23,14 @@ class AnswerGeneration:
             prompt: prompt containing the retrieved context.
 
         Return:
-            respose: Generated answer.
+            answer: Generated answer.
         """
         messages = [
             {"role": "system", "content": prompt},
             {"role": "user", "content": query},
         ]
 
-        text = self.tokenizer.apply_chat_template(
+        text: Any = self.tokenizer.apply_chat_template(
             messages,
             tokenize=False,
             add_generation_prompt=True,
@@ -40,5 +42,5 @@ class AnswerGeneration:
                                           max_new_tokens=200)[0].tolist()
 
         output_ids = generate_id[len(model_inputs[0]):]
-        respose = self.tokenizer.decode(output_ids, skip_special_tokens=True)
-        return respose
+        answer = self.tokenizer.decode(output_ids, skip_special_tokens=True)
+        return str(answer)

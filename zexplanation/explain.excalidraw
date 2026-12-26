@@ -27904,7 +27904,7 @@
       "version": 20,
       "versionNonce": 499441345,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794836421,
       "link": null,
       "locked": false,
@@ -27949,7 +27949,7 @@
       "version": 50,
       "versionNonce": 1401679745,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794840421,
       "link": null,
       "locked": false,
@@ -27994,7 +27994,7 @@
       "version": 81,
       "versionNonce": 1922970817,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794846988,
       "link": null,
       "locked": false,
@@ -28039,7 +28039,7 @@
       "version": 46,
       "versionNonce": 1475753679,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794850755,
       "link": null,
       "locked": false,
@@ -28084,7 +28084,7 @@
       "version": 19,
       "versionNonce": 521616481,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794853405,
       "link": null,
       "locked": false,
@@ -28129,7 +28129,7 @@
       "version": 34,
       "versionNonce": 1294300705,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794856505,
       "link": null,
       "locked": false,
@@ -28174,7 +28174,7 @@
       "version": 44,
       "versionNonce": 1130083137,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794859388,
       "link": null,
       "locked": false,
@@ -28217,7 +28217,7 @@
       "version": 46,
       "versionNonce": 583434305,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794863616,
       "link": null,
       "locked": false,
@@ -28405,10 +28405,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        33,
-        28
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "i8qqD6Cqt8PsevqZz8FLi",
@@ -28433,7 +28430,7 @@
       "version": 16,
       "versionNonce": 412475247,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794864104,
       "link": null,
       "locked": false,
@@ -28501,10 +28498,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        13,
-        -5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "4TDG98hgFKPOgUr0VkZOT",
@@ -28529,7 +28523,7 @@
       "version": 50,
       "versionNonce": 267097025,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794865720,
       "link": null,
       "locked": false,
@@ -28733,10 +28727,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        36,
-        127
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Sz5-PC9DoWgB9M0zQAoUI",
@@ -28761,7 +28752,7 @@
       "version": 105,
       "versionNonce": 1792289025,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794870201,
       "link": null,
       "locked": false,
@@ -29185,10 +29176,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        110,
-        61
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "wVkvA8S6HrksYwpcESsc5",
@@ -29213,7 +29201,7 @@
       "version": 22,
       "versionNonce": 1945478415,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794872457,
       "link": null,
       "locked": false,
@@ -29305,10 +29293,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        23,
-        4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "zFQs6Y2EuOKSokbxvwN6A",
@@ -29333,7 +29318,7 @@
       "version": 11,
       "versionNonce": 857979887,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794872849,
       "link": null,
       "locked": false,
@@ -29381,10 +29366,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        48
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "9avqZhGKnYbNlX37doUaR",
@@ -29409,7 +29391,7 @@
       "version": 20,
       "versionNonce": 1027878255,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794873744,
       "link": null,
       "locked": false,
@@ -29489,10 +29471,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1hBcwYRgoctmmzfqigqal",
@@ -29517,7 +29496,7 @@
       "version": 14,
       "versionNonce": 2121077761,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794874136,
       "link": null,
       "locked": false,
@@ -29577,10 +29556,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -2,
-        39
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "RJ_h-X2fYyduIpiBb_zCw",
@@ -29605,7 +29581,7 @@
       "version": 14,
       "versionNonce": 869411215,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794874488,
       "link": null,
       "locked": false,
@@ -29665,10 +29641,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        13,
-        7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "uxJ0uwCM6ezbDYgwM2IIM",
@@ -29693,7 +29666,7 @@
       "version": 11,
       "versionNonce": 362434671,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794874824,
       "link": null,
       "locked": false,
@@ -29741,10 +29714,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -16,
-        19
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "fFIUHpELeaRt1gIBFCzf6",
@@ -29769,7 +29739,7 @@
       "version": 6,
       "versionNonce": 2018454287,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794876481,
       "link": null,
       "locked": false,
@@ -29793,10 +29763,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "gpCzKHOPeK4FTSMoTZTpf",
@@ -29821,7 +29788,7 @@
       "version": 5,
       "versionNonce": 1814550753,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794877153,
       "link": null,
       "locked": false,
@@ -29841,10 +29808,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "UHAUAgEHoesrHkXjKZk9a",
@@ -29869,7 +29833,7 @@
       "version": 3,
       "versionNonce": 131897473,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794877681,
       "link": null,
       "locked": false,
@@ -29885,10 +29849,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "OLr_wFZx2jz0TVSnDjFEY",
@@ -29913,7 +29874,7 @@
       "version": 3,
       "versionNonce": 353500193,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794878049,
       "link": null,
       "locked": false,
@@ -29929,10 +29890,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1waufWKHsHrZbgtykQS5t",
@@ -29957,7 +29915,7 @@
       "version": 25,
       "versionNonce": 219840097,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794880512,
       "link": null,
       "locked": false,
@@ -30061,10 +30019,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -22,
-        20
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "GDVtXrHfybrYM6GH-z5pP",
@@ -30089,7 +30044,7 @@
       "version": 17,
       "versionNonce": 1419782433,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794881169,
       "link": null,
       "locked": false,
@@ -30161,10 +30116,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        21
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "89yJTm5E-OD3ervCqOblz",
@@ -30189,7 +30141,7 @@
       "version": 17,
       "versionNonce": 596861921,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794881744,
       "link": null,
       "locked": false,
@@ -30261,10 +30213,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -1,
-        38
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Lum9SkYxTV4UDcgnYeWvc",
@@ -30289,7 +30238,7 @@
       "version": 16,
       "versionNonce": 1481005519,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794882240,
       "link": null,
       "locked": false,
@@ -30357,10 +30306,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -3,
-        31
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Nx4oDU150OFzrqSRGq_dj",
@@ -30385,7 +30331,7 @@
       "version": 56,
       "versionNonce": 1146910465,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794891967,
       "link": null,
       "locked": false,
@@ -30613,10 +30559,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        135,
-        -3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "tcjRXcN-6MG6uaSlIg3-t",
@@ -30641,7 +30584,7 @@
       "version": 19,
       "versionNonce": 287324161,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794913488,
       "link": null,
       "locked": false,
@@ -30721,10 +30664,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        18,
-        11
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "QRkqsBJAVhzAK9hXp8sV4",
@@ -30749,7 +30689,7 @@
       "version": 28,
       "versionNonce": 439326209,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794914185,
       "link": null,
       "locked": false,
@@ -30861,10 +30801,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        -2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "H0PvAF_UWtp5erN2ohIpR",
@@ -30889,7 +30826,7 @@
       "version": 27,
       "versionNonce": 909684335,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794914832,
       "link": null,
       "locked": false,
@@ -30997,10 +30934,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        6,
-        -3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "rSlFQLqvwclXXlAakLSPD",
@@ -31025,7 +30959,7 @@
       "version": 27,
       "versionNonce": 1911864865,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794915505,
       "link": null,
       "locked": false,
@@ -31133,10 +31067,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DzC687VLYWfrGbn46Eetj",
@@ -31161,7 +31092,7 @@
       "version": 22,
       "versionNonce": 910167055,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794922297,
       "link": null,
       "locked": false,
@@ -31253,10 +31184,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        23,
-        -26
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "IdSvHvn0jUW4Cuhc86OQE",
@@ -31281,7 +31209,7 @@
       "version": 23,
       "versionNonce": 632804033,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794922848,
       "link": null,
       "locked": false,
@@ -31373,10 +31301,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        -6
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "O6W2sgxGABUUfbfHIvlQv",
@@ -31401,7 +31326,7 @@
       "version": 20,
       "versionNonce": 202741039,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794923425,
       "link": null,
       "locked": false,
@@ -31485,10 +31410,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        10,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Sf0HrVANNPpj3SOnAvauK",
@@ -31513,7 +31435,7 @@
       "version": 31,
       "versionNonce": 824810575,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794944113,
       "link": null,
       "locked": false,
@@ -31641,10 +31563,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        6,
-        57
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "j-ycsjY5atCSPPC5gR0gk",
@@ -31669,7 +31588,7 @@
       "version": 21,
       "versionNonce": 682130895,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794944769,
       "link": null,
       "locked": false,
@@ -31757,10 +31676,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15,
-        3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "peMfoOC69B8mMyRJe_BQX",
@@ -31785,7 +31701,7 @@
       "version": 29,
       "versionNonce": 1149992911,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794946153,
       "link": null,
       "locked": false,
@@ -31905,10 +31821,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        32
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1mvzDKgpOd1aK67--20xO",
@@ -31933,7 +31846,7 @@
       "version": 20,
       "versionNonce": 1943875393,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794946680,
       "link": null,
       "locked": false,
@@ -32017,10 +31930,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "TJ3qoC5Eulh9QUYgTWtHJ",
@@ -32045,7 +31955,7 @@
       "version": 30,
       "versionNonce": 1806508879,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794948576,
       "link": null,
       "locked": false,
@@ -32169,10 +32079,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15,
-        48
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "u7EMjbDTgJzDgsNOGMGn-",
@@ -32197,7 +32104,7 @@
       "version": 29,
       "versionNonce": 1456809295,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797794949273,
       "link": null,
       "locked": false,
@@ -32317,10 +32224,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        25,
-        24
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "viw5tWqXBqxc3T9zEf_fz",
@@ -32345,7 +32249,7 @@
       "version": 3,
       "versionNonce": 1811207087,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795552210,
       "link": null,
       "locked": false,
@@ -32361,10 +32265,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "HQK4JCOcxDSfDkySJqvBS",
@@ -32389,7 +32290,7 @@
       "version": 61,
       "versionNonce": 893288129,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795554329,
       "link": null,
       "locked": false,
@@ -32637,10 +32538,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        7,
-        9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "LsBqA-j6h858ZuE-zHWcv",
@@ -32665,7 +32563,7 @@
       "version": 30,
       "versionNonce": 1263111119,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795555776,
       "link": null,
       "locked": false,
@@ -32789,10 +32687,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -17,
-        37
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Rzhf5BqbPaImUuiBi1BIh",
@@ -32817,7 +32712,7 @@
       "version": 61,
       "versionNonce": 1041469391,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795557161,
       "link": null,
       "locked": false,
@@ -33065,10 +32960,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        134,
-        1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "v1nlvX6eVm1tpSQ0MxZ4f",
@@ -33093,7 +32985,7 @@
       "version": 3,
       "versionNonce": 995970607,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795560463,
       "link": null,
       "locked": false,
@@ -33109,10 +33001,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "j-HGFwJm-ZTA95-QU-vJ4",
@@ -33137,7 +33026,7 @@
       "version": 14,
       "versionNonce": 2025833135,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795577505,
       "link": null,
       "locked": false,
@@ -33193,10 +33082,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        6,
-        -2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "F-6NLQQoFEat6reMp0073",
@@ -33221,7 +33107,7 @@
       "version": 17,
       "versionNonce": 695141359,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795579169,
       "link": null,
       "locked": false,
@@ -33293,10 +33179,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        10,
-        5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ku_L51MxVjweDfyYN0pah",
@@ -33321,7 +33204,7 @@
       "version": 3,
       "versionNonce": 966149807,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795613665,
       "link": null,
       "locked": false,
@@ -33337,10 +33220,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Su5pBCXhvLK0cx6sSYWaf",
@@ -33365,7 +33245,7 @@
       "version": 3,
       "versionNonce": 1528099087,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795614257,
       "link": null,
       "locked": false,
@@ -33381,10 +33261,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "kWbYKjVEcYUtn0OywR6X9",
@@ -33409,7 +33286,7 @@
       "version": 3,
       "versionNonce": 2031302511,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795614720,
       "link": null,
       "locked": false,
@@ -33425,10 +33302,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "QpBLe5p_x-qifMBgs6zBx",
@@ -33453,7 +33327,7 @@
       "version": 58,
       "versionNonce": 874861377,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795617569,
       "link": null,
       "locked": false,
@@ -33689,10 +33563,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        31,
-        104
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "oIvEFYj954VpQZIjkiobc",
@@ -33717,7 +33588,7 @@
       "version": 65,
       "versionNonce": 3076865,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795620592,
       "link": null,
       "locked": false,
@@ -33981,10 +33852,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        321,
-        5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "CX-iGj9FOzlel_q7wtEzN",
@@ -34009,7 +33877,7 @@
       "version": 20,
       "versionNonce": 1446445281,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795637736,
       "link": null,
       "locked": false,
@@ -34093,10 +33961,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        12,
-        341
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "IkulGmTYtQdddmambr7Lf",
@@ -34121,7 +33986,7 @@
       "version": 14,
       "versionNonce": 2077678255,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795640601,
       "link": null,
       "locked": false,
@@ -34181,10 +34046,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        37,
-        1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "LjEd6IE9J4GF6NbxP_kI9",
@@ -34209,7 +34071,7 @@
       "version": 18,
       "versionNonce": 168500865,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795641200,
       "link": null,
       "locked": false,
@@ -34285,10 +34147,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        10,
-        22
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "XBeRmJBFNn-OJz_yG4Lud",
@@ -34313,7 +34172,7 @@
       "version": 13,
       "versionNonce": 1595133313,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795644432,
       "link": null,
       "locked": false,
@@ -34369,10 +34228,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15,
-        41
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Lj7MJO7JhHeTAA7NJ2BaY",
@@ -34397,7 +34253,7 @@
       "version": 47,
       "versionNonce": 360112737,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795650489,
       "link": null,
       "locked": false,
@@ -34589,10 +34445,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        50,
-        68.99999999999955
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "fIGx73R9AB9bY8gIR_W8D",
@@ -34617,7 +34470,7 @@
       "version": 26,
       "versionNonce": 1211392495,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795651760,
       "link": null,
       "locked": false,
@@ -34725,10 +34578,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -43,
-        78
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "qA285k30SxItTfp-vpjTG",
@@ -34753,7 +34603,7 @@
       "version": 29,
       "versionNonce": 1840980975,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795656761,
       "link": null,
       "locked": false,
@@ -34873,10 +34723,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        71,
-        -26
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "2e5nm7OFMFUBciUK2yILd",
@@ -34901,7 +34748,7 @@
       "version": 35,
       "versionNonce": 1815205967,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795658344,
       "link": null,
       "locked": false,
@@ -35045,10 +34892,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        97,
-        30
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "M01G9_Mfwr_ohsOdDPPMq",
@@ -35073,7 +34917,7 @@
       "version": 3,
       "versionNonce": 571106991,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795658769,
       "link": null,
       "locked": false,
@@ -35089,10 +34933,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "EP_plMnBy2s8kfUfF7Jwz",
@@ -35117,7 +34958,7 @@
       "version": 18,
       "versionNonce": 620057217,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795660097,
       "link": null,
       "locked": false,
@@ -35193,10 +35034,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        20,
-        7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "AZpFZla-rza9fL4v3GKKe",
@@ -35221,7 +35059,7 @@
       "version": 9,
       "versionNonce": 404733377,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795660673,
       "link": null,
       "locked": false,
@@ -35261,10 +35099,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        10,
-        -4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "jH1vaKBxnAC0y2XKdRlhv",
@@ -35289,7 +35124,7 @@
       "version": 11,
       "versionNonce": 1580462305,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795661208,
       "link": null,
       "locked": false,
@@ -35337,10 +35172,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        29
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "oHQ8sSbJRJIGthrV8FDQT",
@@ -35365,7 +35197,7 @@
       "version": 32,
       "versionNonce": 289979855,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795663169,
       "link": null,
       "locked": false,
@@ -35497,10 +35329,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -11,
-        9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "VCXzmtGLuxFr9CUFFWhEU",
@@ -35525,7 +35354,7 @@
       "version": 21,
       "versionNonce": 1137794895,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795665537,
       "link": null,
       "locked": false,
@@ -35613,10 +35442,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        8,
-        11
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DCGeJox8rqrrYMYy-IEvl",
@@ -35641,7 +35467,7 @@
       "version": 3,
       "versionNonce": 870534575,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795670729,
       "link": null,
       "locked": false,
@@ -35657,10 +35483,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "PL0_nAh_rQAcBMMiUlx-s",
@@ -35685,7 +35508,7 @@
       "version": 28,
       "versionNonce": 1584712417,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795678601,
       "link": null,
       "locked": false,
@@ -35801,10 +35624,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        11,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "-1m_Hw_wPlzm5_TlmFGpy",
@@ -35829,7 +35649,7 @@
       "version": 14,
       "versionNonce": 486322351,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795679089,
       "link": null,
       "locked": false,
@@ -35889,10 +35709,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        10,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "sB4VcEsffiw3AIzRUSrvg",
@@ -35917,7 +35734,7 @@
       "version": 19,
       "versionNonce": 433347599,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795679592,
       "link": null,
       "locked": false,
@@ -35997,10 +35814,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        17,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "7hlZsXL8UL0E2zz_ArlcA",
@@ -36025,7 +35839,7 @@
       "version": 24,
       "versionNonce": 825393857,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795680432,
       "link": null,
       "locked": false,
@@ -36125,10 +35939,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        24,
-        31
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "EaMnB6ZDoXqEHxi-uV1ET",
@@ -36153,7 +35964,7 @@
       "version": 15,
       "versionNonce": 645992865,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795681120,
       "link": null,
       "locked": false,
@@ -36217,10 +36028,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        74
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "tiwjg4NXrSziMXWoJpWNo",
@@ -36245,7 +36053,7 @@
       "version": 10,
       "versionNonce": 1453872559,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795682129,
       "link": null,
       "locked": false,
@@ -36289,10 +36097,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        22,
-        -3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Z479iftoZoVPfF1PHXxyu",
@@ -36317,7 +36122,7 @@
       "version": 25,
       "versionNonce": 1608345455,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795683624,
       "link": null,
       "locked": false,
@@ -36421,10 +36226,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -5,
-        7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "i5Z73Hgwq7MyzVdaGArTW",
@@ -36449,7 +36251,7 @@
       "version": 13,
       "versionNonce": 1182517359,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795684672,
       "link": null,
       "locked": false,
@@ -36505,10 +36307,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        29
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "xC5Ij1PqYh68RsOc-aaE_",
@@ -36533,7 +36332,7 @@
       "version": 23,
       "versionNonce": 1228301327,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795685937,
       "link": null,
       "locked": false,
@@ -36629,10 +36428,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        17,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "OqKdsB0K19UaPD_YmXHaZ",
@@ -36657,7 +36453,7 @@
       "version": 18,
       "versionNonce": 776344353,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795687337,
       "link": null,
       "locked": false,
@@ -36733,10 +36529,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        8,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "i756uwGRKPu0QeSBVrnEw",
@@ -36761,7 +36554,7 @@
       "version": 9,
       "versionNonce": 1796951087,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795687657,
       "link": null,
       "locked": false,
@@ -36797,10 +36590,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "8v1QU7RBQTj8i4JFyqP9c",
@@ -36825,7 +36615,7 @@
       "version": 11,
       "versionNonce": 933406479,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795688081,
       "link": null,
       "locked": false,
@@ -36873,10 +36663,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        12,
-        7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "_J93ovoxtUbvPt0EYZbfp",
@@ -36901,7 +36688,7 @@
       "version": 8,
       "versionNonce": 1025759425,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795688505,
       "link": null,
       "locked": false,
@@ -36937,10 +36724,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        16,
-        19
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "zzodNMqUhGeKYv40QNr1E",
@@ -36965,7 +36749,7 @@
       "version": 10,
       "versionNonce": 931096719,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795688817,
       "link": null,
       "locked": false,
@@ -37009,10 +36793,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        -8
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "oHGsA82CTxSRYq6o74yGX",
@@ -37037,7 +36818,7 @@
       "version": 6,
       "versionNonce": 593571631,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795689401,
       "link": null,
       "locked": false,
@@ -37061,10 +36842,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "L6Wq8HmlyRpilxe4gBqOQ",
@@ -37089,7 +36867,7 @@
       "version": 10,
       "versionNonce": 1349862575,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795705145,
       "link": null,
       "locked": false,
@@ -37133,10 +36911,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -11,
-        5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "-263i3YA8y2mjBXFqelGG",
@@ -37161,7 +36936,7 @@
       "version": 35,
       "versionNonce": 1441083663,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795710993,
       "link": null,
       "locked": false,
@@ -37305,10 +37080,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        71,
-        1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "AcushPEdcHupL6h-rLDij",
@@ -37333,7 +37105,7 @@
       "version": 119,
       "versionNonce": 1492881071,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795716865,
       "link": null,
       "locked": false,
@@ -37813,10 +37585,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        472,
-        226
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "qiXMCfBmssdi3-KeMM53h",
@@ -37841,7 +37610,7 @@
       "version": 20,
       "versionNonce": 2007347809,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795722721,
       "link": null,
       "locked": false,
@@ -37925,10 +37694,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        11,
-        -6
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "gihMHfD9rSeoKNxrt5iWU",
@@ -37953,7 +37719,7 @@
       "version": 9,
       "versionNonce": 1304343969,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795723880,
       "link": null,
       "locked": false,
@@ -37993,10 +37759,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        19,
-        -7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "LC3pdSM4f6NXDN1X0qg9f",
@@ -38021,7 +37784,7 @@
       "version": 14,
       "versionNonce": 1099338223,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795724512,
       "link": null,
       "locked": false,
@@ -38081,10 +37844,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        26
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DJ6cOfn48P8FsRTa-h8wX",
@@ -38109,7 +37869,7 @@
       "version": 19,
       "versionNonce": 1576371535,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795726585,
       "link": null,
       "locked": false,
@@ -38189,10 +37949,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        17,
-        12
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "AAaxy2r8AGPG0RKqfKDkq",
@@ -38217,7 +37974,7 @@
       "version": 11,
       "versionNonce": 504259631,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795733856,
       "link": null,
       "locked": false,
@@ -38265,10 +38022,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        27,
-        -2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "7OoR0QCPpeOi8HXMru_JO",
@@ -38293,7 +38047,7 @@
       "version": 8,
       "versionNonce": 904065441,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795734385,
       "link": null,
       "locked": false,
@@ -38329,10 +38083,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        30,
-        -5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "An-RbOAU8X7zTc8C9ScJp",
@@ -38357,7 +38108,7 @@
       "version": 37,
       "versionNonce": 1580840737,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795735281,
       "link": null,
       "locked": false,
@@ -38509,10 +38260,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        24,
-        13
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "2OZnY_UcwQ4WK-xAhZJRm",
@@ -38537,7 +38285,7 @@
       "version": 13,
       "versionNonce": 1051182625,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795735760,
       "link": null,
       "locked": false,
@@ -38593,10 +38341,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        7,
-        101
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "9IuRaE5a2jt7eYj1CakjT",
@@ -38621,7 +38366,7 @@
       "version": 31,
       "versionNonce": 611825665,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795738345,
       "link": null,
       "locked": false,
@@ -38749,10 +38494,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        34,
-        33
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "K0YhCeQPgZP22q2aaeFWj",
@@ -38777,7 +38519,7 @@
       "version": 27,
       "versionNonce": 803865121,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795745200,
       "link": null,
       "locked": false,
@@ -38889,10 +38631,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        12,
-        56
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "4ZAbyDfR-EndIxl_5CehE",
@@ -38917,7 +38656,7 @@
       "version": 18,
       "versionNonce": 1019313583,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795745648,
       "link": null,
       "locked": false,
@@ -38993,10 +38732,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        16,
-        -2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "R1qyF5hzqni-oahnqrGQK",
@@ -39021,7 +38757,7 @@
       "version": 12,
       "versionNonce": 1720601569,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795745984,
       "link": null,
       "locked": false,
@@ -39073,10 +38809,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        35,
-        -4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "nPvlPJiAarIwmMUdj-S-u",
@@ -39101,7 +38834,7 @@
       "version": 8,
       "versionNonce": 1641124175,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795746545,
       "link": null,
       "locked": false,
@@ -39137,10 +38870,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        30,
-        -3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "a09Y9iEAcD0bOszZR6kMq",
@@ -39165,7 +38895,7 @@
       "version": 35,
       "versionNonce": 954991023,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795747481,
       "link": null,
       "locked": false,
@@ -39309,10 +39039,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        29,
-        38
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "zqPXSTAADzBAQT7U1H4hA",
@@ -39337,7 +39064,7 @@
       "version": 16,
       "versionNonce": 2086650785,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795747936,
       "link": null,
       "locked": false,
@@ -39405,10 +39132,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        55
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "dTmT0ar6hZGnVJf2peIh1",
@@ -39433,7 +39157,7 @@
       "version": 41,
       "versionNonce": 574282753,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795773585,
       "link": null,
       "locked": false,
@@ -39601,10 +39325,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        284,
-        -5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "T8kkEhcZoHftRyO4naUkQ",
@@ -39629,7 +39350,7 @@
       "version": 23,
       "versionNonce": 989989473,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795775433,
       "link": null,
       "locked": false,
@@ -39725,10 +39446,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        24,
-        -9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "HC59lgWB9P-DptXMRt3FD",
@@ -39753,7 +39471,7 @@
       "version": 12,
       "versionNonce": 2073420559,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795775817,
       "link": null,
       "locked": false,
@@ -39805,10 +39523,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        24
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "BzU_OE9wBZttAif8OzBmI",
@@ -39833,7 +39548,7 @@
       "version": 19,
       "versionNonce": 2115881583,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795776232,
       "link": null,
       "locked": false,
@@ -39913,10 +39628,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        14,
-        -3
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "4yK-1UFJkEnO-HVd--wwn",
@@ -39941,7 +39653,7 @@
       "version": 10,
       "versionNonce": 1608901441,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795776584,
       "link": null,
       "locked": false,
@@ -39985,10 +39697,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        22,
-        -2
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "JzeT2uZfkCnhZbW_UhALa",
@@ -40013,7 +39722,7 @@
       "version": 9,
       "versionNonce": 1763491457,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795776976,
       "link": null,
       "locked": false,
@@ -40053,10 +39762,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        15,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "--GdNO9nHeRmEGNGEAIRf",
@@ -40081,7 +39787,7 @@
       "version": 23,
       "versionNonce": 210492641,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795777474,
       "link": null,
       "locked": false,
@@ -40177,10 +39883,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        11,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "aOUrf2k3PZHGrxDDFiLHy",
@@ -40205,7 +39908,7 @@
       "version": 10,
       "versionNonce": 2082819695,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795777760,
       "link": null,
       "locked": false,
@@ -40249,10 +39952,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        2,
-        17
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "pq3XhLTCNVaGxe0HZjTDV",
@@ -40277,7 +39977,7 @@
       "version": 15,
       "versionNonce": 1732606689,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795778176,
       "link": null,
       "locked": false,
@@ -40337,10 +40037,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -1,
-        5
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "-FyKWjY9aNh3NwdbI81JW",
@@ -40365,7 +40062,7 @@
       "version": 13,
       "versionNonce": 820234721,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795778512,
       "link": null,
       "locked": false,
@@ -40421,10 +40118,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        24,
-        -7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ULrhwJOAAleDgrg1cIE0e",
@@ -40449,7 +40143,7 @@
       "version": 10,
       "versionNonce": 61370735,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795779168,
       "link": null,
       "locked": false,
@@ -40493,10 +40187,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        53,
-        -7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "TzeoT1II0BUFfHH3yNCEX",
@@ -40521,7 +40212,7 @@
       "version": 11,
       "versionNonce": 380253263,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795779577,
       "link": null,
       "locked": false,
@@ -40569,10 +40260,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        9,
-        38
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "P_xS-rVohBQC36zKyT_RD",
@@ -40597,7 +40285,7 @@
       "version": 15,
       "versionNonce": 2002793327,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795781424,
       "link": null,
       "locked": false,
@@ -40661,10 +40349,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        78,
-        9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "elekrRkwjjWrxSlf7eivj",
@@ -40689,7 +40374,7 @@
       "version": 10,
       "versionNonce": 20007489,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795782017,
       "link": null,
       "locked": false,
@@ -40733,10 +40418,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        123,
-        -9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "DzJLde21IWzfaflk-irhc",
@@ -40761,7 +40443,7 @@
       "version": 29,
       "versionNonce": 1555310657,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795786416,
       "link": null,
       "locked": false,
@@ -40881,10 +40563,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        27,
-        4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "9iIKrQbltAxEn7ineiakO",
@@ -40909,7 +40588,7 @@
       "version": 10,
       "versionNonce": 1085632783,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795786952,
       "link": null,
       "locked": false,
@@ -40953,10 +40632,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        26,
-        0
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "F1oLyD2AjAdLGGciagn4c",
@@ -40981,7 +40657,7 @@
       "version": 11,
       "versionNonce": 400623599,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795787408,
       "link": null,
       "locked": false,
@@ -41029,10 +40705,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        1,
-        40
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "MLkje5fmWNSy00KmsUI3y",
@@ -41057,7 +40730,7 @@
       "version": 3,
       "versionNonce": 1242577487,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795798988,
       "link": null,
       "locked": false,
@@ -41073,10 +40746,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "1er_u6T0VxoXjd362GqL_",
@@ -41101,7 +40771,7 @@
       "version": 91,
       "versionNonce": 943219247,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795828345,
       "link": null,
       "locked": false,
@@ -41469,10 +41139,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        352,
-        -10
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "xTLD_9J8WkmRkVJ2Y_tQl",
@@ -41497,7 +41164,7 @@
       "version": 15,
       "versionNonce": 246793551,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795829800,
       "link": null,
       "locked": false,
@@ -41561,10 +41228,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -40,
-        85
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "6hlg3g2FaV-zvwJotLWI5",
@@ -41589,7 +41253,7 @@
       "version": 31,
       "versionNonce": 2120353135,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795831192,
       "link": null,
       "locked": false,
@@ -41717,10 +41381,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        20,
-        60
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "uLLMJGoHbSYhK6UXFlePP",
@@ -41745,7 +41406,7 @@
       "version": 12,
       "versionNonce": 531654689,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795832073,
       "link": null,
       "locked": false,
@@ -41797,10 +41458,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        3,
-        47
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "cxKKb1mBY0YPOKFyQvVoQ",
@@ -41825,7 +41483,7 @@
       "version": 13,
       "versionNonce": 161314593,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795832696,
       "link": null,
       "locked": false,
@@ -41881,10 +41539,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        22,
-        -17
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "AS8D2COBcV7x7rniyv2wE",
@@ -41909,7 +41564,7 @@
       "version": 3,
       "versionNonce": 28565185,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795835729,
       "link": null,
       "locked": false,
@@ -41925,10 +41580,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "MxXplQHJ1e-HfpX45MSS1",
@@ -41953,7 +41605,7 @@
       "version": 11,
       "versionNonce": 1271273647,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795837521,
       "link": null,
       "locked": false,
@@ -42001,10 +41653,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -22,
-        37
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Psj6f7ZOpiMwfhuAQmcAa",
@@ -42029,7 +41678,7 @@
       "version": 11,
       "versionNonce": 659063695,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795837897,
       "link": null,
       "locked": false,
@@ -42077,10 +41726,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        23,
-        46
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "X5jJB3ezBtJQZUxhQzUN4",
@@ -42105,7 +41751,7 @@
       "version": 26,
       "versionNonce": 1255912225,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795838864,
       "link": null,
       "locked": false,
@@ -42213,10 +41859,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        25,
-        9
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "CO295AXzkB1hPPw3w8uiH",
@@ -42241,7 +41884,7 @@
       "version": 30,
       "versionNonce": 1894515969,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795839953,
       "link": null,
       "locked": false,
@@ -42361,10 +42004,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0,
-        -4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ld2htwEleuGO9DnPpsMmh",
@@ -42389,7 +42029,7 @@
       "version": 21,
       "versionNonce": 312707343,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795840560,
       "link": null,
       "locked": false,
@@ -42473,10 +42113,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        0.0001,
-        0.0001
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "Ph0WnnkZRzYqGLRWDdofj",
@@ -42501,7 +42138,7 @@
       "version": 66,
       "versionNonce": 294136609,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795849128,
       "link": null,
       "locked": false,
@@ -42769,10 +42406,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        11
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "MNF7xkeC1rVTwsj_c9tOv",
@@ -42797,7 +42431,7 @@
       "version": 16,
       "versionNonce": 448811535,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795892728,
       "link": null,
       "locked": false,
@@ -42865,10 +42499,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -37,
-        205
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "wDNsqAO4vU_IFNOvYDrFf",
@@ -42893,7 +42524,7 @@
       "version": 28,
       "versionNonce": 1448554625,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795893976,
       "link": null,
       "locked": false,
@@ -43009,10 +42640,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        104,
-        188
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "0bCz22u9ensf1ilgeP8OC",
@@ -43037,7 +42665,7 @@
       "version": 67,
       "versionNonce": 1845350433,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795901977,
       "link": null,
       "locked": false,
@@ -43309,10 +42937,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        41,
-        52
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "LUBrTYqYBsSuTHnmbcBEx",
@@ -43337,7 +42962,7 @@
       "version": 16,
       "versionNonce": 1533483407,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795903537,
       "link": null,
       "locked": false,
@@ -43405,10 +43030,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -16,
-        84
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "KbfZwk7QI7XABsPxzyGDS",
@@ -43433,7 +43055,7 @@
       "version": 26,
       "versionNonce": 1364196641,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795904353,
       "link": null,
       "locked": false,
@@ -43541,10 +43163,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        -11,
-        6
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "6k5NsdF5SMMn3SQ1zz2MN",
@@ -43569,7 +43188,7 @@
       "version": 26,
       "versionNonce": 1546005313,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795905913,
       "link": null,
       "locked": false,
@@ -43673,10 +43292,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        4,
-        4
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "ps7qO05F-qwbMv6zdMrKv",
@@ -43701,7 +43317,7 @@
       "version": 13,
       "versionNonce": 264641089,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795906480,
       "link": null,
       "locked": false,
@@ -43757,10 +43373,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        29,
-        -7
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "OOuaC4Y5DqCuMwVAajocm",
@@ -43785,7 +43398,7 @@
       "version": 11,
       "versionNonce": 1316445537,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795907048,
       "link": null,
       "locked": false,
@@ -43833,10 +43446,7 @@
       ],
       "pressures": [],
       "simulatePressure": true,
-      "lastCommittedPoint": [
-        32,
-        -1
-      ]
+      "lastCommittedPoint": null
     },
     {
       "id": "EZWX6_LrHHWbSGvVjIkvG",
@@ -43861,7 +43471,7 @@
       "version": 40,
       "versionNonce": 1407142351,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1797795920120,
       "link": null,
       "locked": false,
@@ -44025,9 +43635,7502 @@
       ],
       "pressures": [],
       "simulatePressure": true,
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "06-Q0ISsRmA8D9dKlalgo",
+      "type": "freedraw",
+      "x": 1452.373015873016,
+      "y": 2724.6111111111113,
+      "width": 20,
+      "height": 235,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC1",
+      "roundness": null,
+      "seed": 1530759316,
+      "version": 15,
+      "versionNonce": 169669676,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283985636,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          10,
+          12.5
+        ],
+        [
+          12.5,
+          40
+        ],
+        [
+          20,
+          102.5
+        ],
+        [
+          20,
+          172.5
+        ],
+        [
+          17.5,
+          212.5
+        ],
+        [
+          15,
+          225
+        ],
+        [
+          15,
+          232.5
+        ],
+        [
+          12.5,
+          235
+        ],
+        [
+          7.5,
+          227.5
+        ],
+        [
+          2.5,
+          217.5
+        ],
+        [
+          0,
+          207.5
+        ],
+        [
+          0,
+          207.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
       "lastCommittedPoint": [
-        53,
-        1
+        0,
+        207.5
+      ]
+    },
+    {
+      "id": "0o0xIAqYa7NwryqozTv8e",
+      "type": "freedraw",
+      "x": 1419.873015873016,
+      "y": 2722.1111111111113,
+      "width": 25,
+      "height": 12.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC2",
+      "roundness": null,
+      "seed": 1252065812,
+      "version": 11,
+      "versionNonce": 766352812,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283986242,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.5,
+          0
+        ],
+        [
+          -2.5,
+          -2.5
+        ],
+        [
+          5,
+          -2.5
+        ],
+        [
+          10,
+          -5
+        ],
+        [
+          12.5,
+          -7.5
+        ],
+        [
+          17.5,
+          -7.5
+        ],
+        [
+          22.5,
+          -10
+        ],
+        [
+          22.5,
+          -12.5
+        ],
+        [
+          22.5,
+          -12.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        22.5,
+        -12.5
+      ]
+    },
+    {
+      "id": "78WnLrur3HXtQa5bg8dzb",
+      "type": "freedraw",
+      "x": 1502.373015873016,
+      "y": 2834.6111111111113,
+      "width": 35,
+      "height": 187.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC3",
+      "roundness": null,
+      "seed": 617603220,
+      "version": 31,
+      "versionNonce": 114896940,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283987242,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          7.5,
+          -12.5
+        ],
+        [
+          12.5,
+          -25
+        ],
+        [
+          20,
+          -50
+        ],
+        [
+          27.5,
+          -72.5
+        ],
+        [
+          30,
+          -85
+        ],
+        [
+          30,
+          -95
+        ],
+        [
+          25,
+          -97.5
+        ],
+        [
+          22.5,
+          -97.5
+        ],
+        [
+          22.5,
+          -95
+        ],
+        [
+          22.5,
+          -82.5
+        ],
+        [
+          22.5,
+          -67.5
+        ],
+        [
+          22.5,
+          -42.5
+        ],
+        [
+          27.5,
+          -15
+        ],
+        [
+          30,
+          7.5
+        ],
+        [
+          35,
+          37.5
+        ],
+        [
+          35,
+          57.5
+        ],
+        [
+          35,
+          70
+        ],
+        [
+          35,
+          77.5
+        ],
+        [
+          35,
+          85
+        ],
+        [
+          35,
+          90
+        ],
+        [
+          32.5,
+          90
+        ],
+        [
+          27.5,
+          85
+        ],
+        [
+          25,
+          80
+        ],
+        [
+          22.5,
+          70
+        ],
+        [
+          22.5,
+          60
+        ],
+        [
+          22.5,
+          50
+        ],
+        [
+          22.5,
+          47.5
+        ],
+        [
+          22.5,
+          47.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        22.5,
+        47.5
+      ]
+    },
+    {
+      "id": "6dQVokAQeEvRHkF4a5yAM",
+      "type": "freedraw",
+      "x": 1614.873015873016,
+      "y": 2769.6111111111113,
+      "width": 2.5,
+      "height": 85,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC4",
+      "roundness": null,
+      "seed": 2055603732,
+      "version": 16,
+      "versionNonce": 38777364,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283988002,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          2.5,
+          7.5
+        ],
+        [
+          2.5,
+          10
+        ],
+        [
+          2.5,
+          12.5
+        ],
+        [
+          2.5,
+          15
+        ],
+        [
+          2.5,
+          25
+        ],
+        [
+          2.5,
+          40
+        ],
+        [
+          2.5,
+          52.5
+        ],
+        [
+          0,
+          67.5
+        ],
+        [
+          0,
+          77.5
+        ],
+        [
+          0,
+          82.5
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          0,
+          85
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        0,
+        85
+      ]
+    },
+    {
+      "id": "p8Y7GT5IzhhCd18YCzSRa",
+      "type": "freedraw",
+      "x": 1597.373015873016,
+      "y": 2784.6111111111113,
+      "width": 47.5,
+      "height": 35,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC5",
+      "roundness": null,
+      "seed": 249897900,
+      "version": 12,
+      "versionNonce": 1440314028,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283988706,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          15,
+          7.5
+        ],
+        [
+          22.5,
+          12.5
+        ],
+        [
+          27.5,
+          17.5
+        ],
+        [
+          35,
+          25
+        ],
+        [
+          40,
+          25
+        ],
+        [
+          45,
+          30
+        ],
+        [
+          47.5,
+          32.5
+        ],
+        [
+          47.5,
+          35
+        ],
+        [
+          47.5,
+          35
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        47.5,
+        35
+      ]
+    },
+    {
+      "id": "EiPnw6N5zSa_NroOlWzaa",
+      "type": "freedraw",
+      "x": 1672.373015873016,
+      "y": 2709.6111111111113,
+      "width": 27.5,
+      "height": 127.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC6",
+      "roundness": null,
+      "seed": 2097183636,
+      "version": 13,
+      "versionNonce": 276498092,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283989257,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          7.5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          15,
+          37.5
+        ],
+        [
+          25,
+          90
+        ],
+        [
+          25,
+          112.5
+        ],
+        [
+          25,
+          122.5
+        ],
+        [
+          25,
+          127.5
+        ],
+        [
+          27.5,
+          127.5
+        ],
+        [
+          25,
+          122.5
+        ],
+        [
+          25,
+          122.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        25,
+        122.5
+      ]
+    },
+    {
+      "id": "1UNMN9rE1DsYYH8csKoq8",
+      "type": "freedraw",
+      "x": 1714.873015873016,
+      "y": 2747.1111111111113,
+      "width": 42.5,
+      "height": 62.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC7",
+      "roundness": null,
+      "seed": 853321620,
+      "version": 20,
+      "versionNonce": 1072955028,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283989937,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -7.5,
+          7.5
+        ],
+        [
+          -10,
+          7.5
+        ],
+        [
+          -15,
+          15
+        ],
+        [
+          -22.5,
+          20
+        ],
+        [
+          -25,
+          25
+        ],
+        [
+          -25,
+          27.5
+        ],
+        [
+          -20,
+          30
+        ],
+        [
+          -15,
+          32.5
+        ],
+        [
+          -10,
+          40
+        ],
+        [
+          -5,
+          45
+        ],
+        [
+          0,
+          47.5
+        ],
+        [
+          2.5,
+          50
+        ],
+        [
+          5,
+          52.5
+        ],
+        [
+          10,
+          55
+        ],
+        [
+          10,
+          57.5
+        ],
+        [
+          15,
+          62.5
+        ],
+        [
+          17.5,
+          62.5
+        ],
+        [
+          17.5,
+          62.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        17.5,
+        62.5
+      ]
+    },
+    {
+      "id": "iE6lu4baGUadxnNyRHaG1",
+      "type": "freedraw",
+      "x": 1764.873015873016,
+      "y": 2819.6111111111113,
+      "width": 80,
+      "height": 72.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC8",
+      "roundness": null,
+      "seed": 1857449772,
+      "version": 22,
+      "versionNonce": 359121580,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283990530,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          -7.5
+        ],
+        [
+          10,
+          -17.5
+        ],
+        [
+          12.5,
+          -27.5
+        ],
+        [
+          15,
+          -35
+        ],
+        [
+          17.5,
+          -47.5
+        ],
+        [
+          20,
+          -55
+        ],
+        [
+          22.5,
+          -65
+        ],
+        [
+          25,
+          -72.5
+        ],
+        [
+          27.5,
+          -72.5
+        ],
+        [
+          27.5,
+          -70
+        ],
+        [
+          32.5,
+          -67.5
+        ],
+        [
+          37.5,
+          -65
+        ],
+        [
+          42.5,
+          -65
+        ],
+        [
+          50,
+          -65
+        ],
+        [
+          57.5,
+          -65
+        ],
+        [
+          67.5,
+          -62.5
+        ],
+        [
+          75,
+          -62.5
+        ],
+        [
+          80,
+          -62.5
+        ],
+        [
+          80,
+          -62.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        80,
+        -62.5
+      ]
+    },
+    {
+      "id": "ddzUvpwknvHgXrO1EEyyu",
+      "type": "freedraw",
+      "x": 1812.373015873016,
+      "y": 2679.6111111111113,
+      "width": 7.5,
+      "height": 115,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bC9",
+      "roundness": null,
+      "seed": 82389908,
+      "version": 15,
+      "versionNonce": 2066850092,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283991178,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          0,
+          7.5
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          27.5
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          0,
+          62.5
+        ],
+        [
+          2.5,
+          80
+        ],
+        [
+          5,
+          90
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          5,
+          107.5
+        ],
+        [
+          5,
+          110
+        ],
+        [
+          7.5,
+          115
+        ],
+        [
+          7.5,
+          115
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        7.5,
+        115
+      ]
+    },
+    {
+      "id": "vH49tsA3Tt3AaMK0fLB-c",
+      "type": "freedraw",
+      "x": 1854.873015873016,
+      "y": 2797.1111111111113,
+      "width": 70,
+      "height": 122.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCA",
+      "roundness": null,
+      "seed": 1328366868,
+      "version": 22,
+      "versionNonce": 2017270164,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283991850,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -7.5
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          7.5,
+          -27.5
+        ],
+        [
+          12.5,
+          -37.5
+        ],
+        [
+          20,
+          -70
+        ],
+        [
+          22.5,
+          -82.5
+        ],
+        [
+          32.5,
+          -107.5
+        ],
+        [
+          35,
+          -117.5
+        ],
+        [
+          40,
+          -122.5
+        ],
+        [
+          42.5,
+          -120
+        ],
+        [
+          45,
+          -112.5
+        ],
+        [
+          50,
+          -95
+        ],
+        [
+          57.5,
+          -80
+        ],
+        [
+          62.5,
+          -57.5
+        ],
+        [
+          65,
+          -47.5
+        ],
+        [
+          67.5,
+          -35
+        ],
+        [
+          67.5,
+          -30
+        ],
+        [
+          70,
+          -30
+        ],
+        [
+          70,
+          -30
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        70,
+        -30
+      ]
+    },
+    {
+      "id": "oS5-Z9I4uuH8sonaqzM4g",
+      "type": "freedraw",
+      "x": 1914.873015873016,
+      "y": 2624.6111111111113,
+      "width": 40,
+      "height": 157.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCB",
+      "roundness": null,
+      "seed": 2069226540,
+      "version": 17,
+      "versionNonce": 953020564,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283992793,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          7.5,
+          10
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          17.5,
+          40
+        ],
+        [
+          22.5,
+          55
+        ],
+        [
+          27.5,
+          77.5
+        ],
+        [
+          37.5,
+          107.5
+        ],
+        [
+          37.5,
+          120
+        ],
+        [
+          40,
+          135
+        ],
+        [
+          40,
+          140
+        ],
+        [
+          40,
+          145
+        ],
+        [
+          37.5,
+          150
+        ],
+        [
+          35,
+          155
+        ],
+        [
+          32.5,
+          157.5
+        ],
+        [
+          32.5,
+          157.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        32.5,
+        157.5
+      ]
+    },
+    {
+      "id": "mHEkj121KM40dq0CfCBbr",
+      "type": "freedraw",
+      "x": 1649.873015873016,
+      "y": 2672.1111111111113,
+      "width": 35,
+      "height": 155,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCC",
+      "roundness": null,
+      "seed": 1261886764,
+      "version": 18,
+      "versionNonce": 149351340,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283993842,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          15
+        ],
+        [
+          2.5,
+          25
+        ],
+        [
+          5,
+          47.5
+        ],
+        [
+          12.5,
+          67.5
+        ],
+        [
+          15,
+          85
+        ],
+        [
+          22.5,
+          105
+        ],
+        [
+          25,
+          115
+        ],
+        [
+          27.5,
+          127.5
+        ],
+        [
+          27.5,
+          137.5
+        ],
+        [
+          30,
+          142.5
+        ],
+        [
+          30,
+          145
+        ],
+        [
+          32.5,
+          147.5
+        ],
+        [
+          35,
+          152.5
+        ],
+        [
+          35,
+          155
+        ],
+        [
+          35,
+          155
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        35,
+        155
+      ]
+    },
+    {
+      "id": "RADi62mjXD_wp3KgdsTSL",
+      "type": "freedraw",
+      "x": 1327.373015873016,
+      "y": 3007.1111111111113,
+      "width": 882.5,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCD",
+      "roundness": null,
+      "seed": 1811427988,
+      "version": 24,
+      "versionNonce": 537883796,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283994930,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          17.5,
+          0
+        ],
+        [
+          30,
+          -2.5
+        ],
+        [
+          55,
+          -17.5
+        ],
+        [
+          125,
+          -25
+        ],
+        [
+          210,
+          -45
+        ],
+        [
+          332.5,
+          -77.5
+        ],
+        [
+          415,
+          -92.5
+        ],
+        [
+          532.5,
+          -112.5
+        ],
+        [
+          647.5,
+          -122.5
+        ],
+        [
+          720,
+          -125
+        ],
+        [
+          770,
+          -125
+        ],
+        [
+          812.5,
+          -127.5
+        ],
+        [
+          837.5,
+          -127.5
+        ],
+        [
+          855,
+          -132.5
+        ],
+        [
+          872.5,
+          -132.5
+        ],
+        [
+          880,
+          -135
+        ],
+        [
+          882.5,
+          -135
+        ],
+        [
+          877.5,
+          -135
+        ],
+        [
+          872.5,
+          -132.5
+        ],
+        [
+          872.5,
+          -132.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        872.5,
+        -132.5
+      ]
+    },
+    {
+      "id": "lWMUWZihAw90DmeJ0_gf0",
+      "type": "freedraw",
+      "x": 1502.373015873016,
+      "y": 3034.6111111111113,
+      "width": 15,
+      "height": 57.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCE",
+      "roundness": null,
+      "seed": 1028135212,
+      "version": 11,
+      "versionNonce": 519054100,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283995586,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10,
+          27.5
+        ],
+        [
+          12.5,
+          37.5
+        ],
+        [
+          12.5,
+          45
+        ],
+        [
+          15,
+          55
+        ],
+        [
+          15,
+          57.5
+        ],
+        [
+          15,
+          57.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        15,
+        57.5
+      ]
+    },
+    {
+      "id": "aWiVO2PgkTQbe7kUSmhA4",
+      "type": "freedraw",
+      "x": 1464.873015873016,
+      "y": 3052.1111111111113,
+      "width": 80,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCF",
+      "roundness": null,
+      "seed": 2093245100,
+      "version": 16,
+      "versionNonce": 1769338540,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283996162,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          7.5,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          25,
+          -2.5
+        ],
+        [
+          32.5,
+          -7.5
+        ],
+        [
+          42.5,
+          -12.5
+        ],
+        [
+          50,
+          -15
+        ],
+        [
+          57.5,
+          -20
+        ],
+        [
+          65,
+          -22.5
+        ],
+        [
+          70,
+          -25
+        ],
+        [
+          75,
+          -27.5
+        ],
+        [
+          75,
+          -30
+        ],
+        [
+          77.5,
+          -30
+        ],
+        [
+          80,
+          -30
+        ],
+        [
+          80,
+          -30
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        80,
+        -30
+      ]
+    },
+    {
+      "id": "yhM68qvMDsy6pI__eJclq",
+      "type": "freedraw",
+      "x": 1574.873015873016,
+      "y": 3042.1111111111113,
+      "width": 32.5,
+      "height": 177.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCG",
+      "roundness": null,
+      "seed": 1732687764,
+      "version": 39,
+      "versionNonce": 1165521708,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283997106,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          -5
+        ],
+        [
+          10,
+          -22.5
+        ],
+        [
+          15,
+          -45
+        ],
+        [
+          17.5,
+          -55
+        ],
+        [
+          20,
+          -67.5
+        ],
+        [
+          20,
+          -75
+        ],
+        [
+          20,
+          -77.5
+        ],
+        [
+          17.5,
+          -70
+        ],
+        [
+          15,
+          -60
+        ],
+        [
+          12.5,
+          -47.5
+        ],
+        [
+          12.5,
+          -35
+        ],
+        [
+          12.5,
+          -20
+        ],
+        [
+          15,
+          -2.5
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          27.5,
+          52.5
+        ],
+        [
+          30,
+          77.5
+        ],
+        [
+          30,
+          90
+        ],
+        [
+          27.5,
+          97.5
+        ],
+        [
+          25,
+          100
+        ],
+        [
+          22.5,
+          100
+        ],
+        [
+          20,
+          100
+        ],
+        [
+          17.5,
+          97.5
+        ],
+        [
+          12.5,
+          85
+        ],
+        [
+          7.5,
+          70
+        ],
+        [
+          7.5,
+          57.5
+        ],
+        [
+          7.5,
+          40
+        ],
+        [
+          12.5,
+          30
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          22.5,
+          15
+        ],
+        [
+          22.5,
+          12.5
+        ],
+        [
+          27.5,
+          12.5
+        ],
+        [
+          32.5,
+          10
+        ],
+        [
+          32.5,
+          7.5
+        ],
+        [
+          32.5,
+          7.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        32.5,
+        7.5
+      ]
+    },
+    {
+      "id": "kxU_P1aRWf1VjSQSsR6kU",
+      "type": "freedraw",
+      "x": 1672.373015873016,
+      "y": 3027.1111111111113,
+      "width": 65,
+      "height": 2.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCH",
+      "roundness": null,
+      "seed": 886756116,
+      "version": 17,
+      "versionNonce": 138587180,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798283999914,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          2.5
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          15,
+          2.5
+        ],
+        [
+          22.5,
+          2.5
+        ],
+        [
+          25,
+          2.5
+        ],
+        [
+          27.5,
+          2.5
+        ],
+        [
+          32.5,
+          2.5
+        ],
+        [
+          42.5,
+          0
+        ],
+        [
+          47.5,
+          0
+        ],
+        [
+          52.5,
+          0
+        ],
+        [
+          57.5,
+          0
+        ],
+        [
+          62.5,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          65,
+          0
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        65,
+        0
+      ]
+    },
+    {
+      "id": "F1HfIrpfrjxQAugM2sHY8",
+      "type": "freedraw",
+      "x": 1709.873015873016,
+      "y": 3004.6111111111113,
+      "width": 15,
+      "height": 70,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCI",
+      "roundness": null,
+      "seed": 1532611092,
+      "version": 15,
+      "versionNonce": 897702572,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284000890,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7.5,
+          10
+        ],
+        [
+          10,
+          17.5
+        ],
+        [
+          12.5,
+          27.5
+        ],
+        [
+          15,
+          35
+        ],
+        [
+          15,
+          45
+        ],
+        [
+          15,
+          52.5
+        ],
+        [
+          15,
+          60
+        ],
+        [
+          15,
+          62.5
+        ],
+        [
+          15,
+          67.5
+        ],
+        [
+          15,
+          70
+        ],
+        [
+          15,
+          70
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        15,
+        70
+      ]
+    },
+    {
+      "id": "hYfFGpnKbU4D1X-cgKHWk",
+      "type": "freedraw",
+      "x": 1837.373015873016,
+      "y": 2934.6111111111113,
+      "width": 7.5,
+      "height": 107.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCJ",
+      "roundness": null,
+      "seed": 309302164,
+      "version": 16,
+      "versionNonce": 364101524,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284002545,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          0,
+          7.5
+        ],
+        [
+          0,
+          17.5
+        ],
+        [
+          2.5,
+          40
+        ],
+        [
+          2.5,
+          52.5
+        ],
+        [
+          2.5,
+          67.5
+        ],
+        [
+          2.5,
+          82.5
+        ],
+        [
+          0,
+          90
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          105
+        ],
+        [
+          0,
+          107.5
+        ],
+        [
+          -2.5,
+          107.5
+        ],
+        [
+          -5,
+          105
+        ],
+        [
+          -5,
+          105
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -5,
+        105
+      ]
+    },
+    {
+      "id": "a4XblUA7Jdf6AeZbbhVwh",
+      "type": "freedraw",
+      "x": 1889.873015873016,
+      "y": 2924.6111111111113,
+      "width": 65,
+      "height": 95,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCK",
+      "roundness": null,
+      "seed": 1889361452,
+      "version": 25,
+      "versionNonce": 1716726932,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284003562,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -5,
+          5
+        ],
+        [
+          -12.5,
+          12.5
+        ],
+        [
+          -17.5,
+          17.5
+        ],
+        [
+          -25,
+          27.5
+        ],
+        [
+          -30,
+          32.5
+        ],
+        [
+          -35,
+          35
+        ],
+        [
+          -40,
+          40
+        ],
+        [
+          -42.5,
+          45
+        ],
+        [
+          -45,
+          50
+        ],
+        [
+          -47.5,
+          50
+        ],
+        [
+          -45,
+          50
+        ],
+        [
+          -37.5,
+          55
+        ],
+        [
+          -27.5,
+          60
+        ],
+        [
+          -20,
+          65
+        ],
+        [
+          -17.5,
+          70
+        ],
+        [
+          -12.5,
+          72.5
+        ],
+        [
+          -5,
+          77.5
+        ],
+        [
+          5,
+          87.5
+        ],
+        [
+          7.5,
+          87.5
+        ],
+        [
+          15,
+          92.5
+        ],
+        [
+          15,
+          95
+        ],
+        [
+          17.5,
+          95
+        ],
+        [
+          17.5,
+          95
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        17.5,
+        95
+      ]
+    },
+    {
+      "id": "lA2tliYJbbmLJohyrEk1b",
+      "type": "freedraw",
+      "x": 1409.873015873016,
+      "y": 3407.1111111111113,
+      "width": 40,
+      "height": 120,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCL",
+      "roundness": null,
+      "seed": 914546988,
+      "version": 12,
+      "versionNonce": 1919619116,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284007042,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7.5,
+          15
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          30,
+          72.5
+        ],
+        [
+          35,
+          87.5
+        ],
+        [
+          35,
+          105
+        ],
+        [
+          40,
+          117.5
+        ],
+        [
+          40,
+          120
+        ],
+        [
+          37.5,
+          117.5
+        ],
+        [
+          37.5,
+          117.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        37.5,
+        117.5
+      ]
+    },
+    {
+      "id": "AAeUh5G1NqXTiV_VycZoG",
+      "type": "freedraw",
+      "x": 1372.373015873016,
+      "y": 3412.1111111111113,
+      "width": 87.5,
+      "height": 47.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCM",
+      "roundness": null,
+      "seed": 1023288852,
+      "version": 18,
+      "versionNonce": 1267494804,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284007801,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          12.5,
+          -10
+        ],
+        [
+          20,
+          -12.5
+        ],
+        [
+          30,
+          -15
+        ],
+        [
+          35,
+          -17.5
+        ],
+        [
+          40,
+          -17.5
+        ],
+        [
+          45,
+          -17.5
+        ],
+        [
+          52.5,
+          -20
+        ],
+        [
+          57.5,
+          -20
+        ],
+        [
+          65,
+          -22.5
+        ],
+        [
+          70,
+          -27.5
+        ],
+        [
+          77.5,
+          -37.5
+        ],
+        [
+          82.5,
+          -45
+        ],
+        [
+          85,
+          -47.5
+        ],
+        [
+          87.5,
+          -47.5
+        ],
+        [
+          87.5,
+          -47.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        87.5,
+        -47.5
+      ]
+    },
+    {
+      "id": "SL0gLxWT6AiV3ZQKZpzJB",
+      "type": "freedraw",
+      "x": 1474.873015873016,
+      "y": 3414.6111111111113,
+      "width": 75,
+      "height": 115,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCN",
+      "roundness": null,
+      "seed": 673033772,
+      "version": 64,
+      "versionNonce": 979238444,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284009554,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          2.5
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          15,
+          -2.5
+        ],
+        [
+          25,
+          -12.5
+        ],
+        [
+          37.5,
+          -22.5
+        ],
+        [
+          42.5,
+          -30
+        ],
+        [
+          45,
+          -37.5
+        ],
+        [
+          47.5,
+          -45
+        ],
+        [
+          47.5,
+          -47.5
+        ],
+        [
+          47.5,
+          -50
+        ],
+        [
+          45,
+          -50
+        ],
+        [
+          42.5,
+          -52.5
+        ],
+        [
+          35,
+          -52.5
+        ],
+        [
+          35,
+          -45
+        ],
+        [
+          35,
+          -37.5
+        ],
+        [
+          35,
+          -30
+        ],
+        [
+          32.5,
+          -25
+        ],
+        [
+          32.5,
+          -20
+        ],
+        [
+          32.5,
+          -12.5
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          37.5,
+          10
+        ],
+        [
+          40,
+          20
+        ],
+        [
+          42.5,
+          30
+        ],
+        [
+          42.5,
+          37.5
+        ],
+        [
+          42.5,
+          42.5
+        ],
+        [
+          42.5,
+          45
+        ],
+        [
+          40,
+          47.5
+        ],
+        [
+          37.5,
+          52.5
+        ],
+        [
+          32.5,
+          57.5
+        ],
+        [
+          30,
+          60
+        ],
+        [
+          30,
+          62.5
+        ],
+        [
+          27.5,
+          62.5
+        ],
+        [
+          25,
+          60
+        ],
+        [
+          22.5,
+          60
+        ],
+        [
+          20,
+          57.5
+        ],
+        [
+          15,
+          57.5
+        ],
+        [
+          15,
+          55
+        ],
+        [
+          15,
+          52.5
+        ],
+        [
+          15,
+          42.5
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          17.5,
+          32.5
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          22.5,
+          27.5
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27.5,
+          20
+        ],
+        [
+          30,
+          17.5
+        ],
+        [
+          32.5,
+          17.5
+        ],
+        [
+          35,
+          15
+        ],
+        [
+          37.5,
+          15
+        ],
+        [
+          42.5,
+          15
+        ],
+        [
+          45,
+          12.5
+        ],
+        [
+          47.5,
+          10
+        ],
+        [
+          50,
+          10
+        ],
+        [
+          55,
+          10
+        ],
+        [
+          57.5,
+          7.5
+        ],
+        [
+          62.5,
+          5
+        ],
+        [
+          67.5,
+          5
+        ],
+        [
+          70,
+          2.5
+        ],
+        [
+          72.5,
+          2.5
+        ],
+        [
+          75,
+          2.5
+        ],
+        [
+          75,
+          2.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        75,
+        2.5
+      ]
+    },
+    {
+      "id": "myAyGA-D0moIbMG52boBG",
+      "type": "freedraw",
+      "x": 1424.873015873016,
+      "y": 3557.1111111111113,
+      "width": 240,
+      "height": 47.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCO",
+      "roundness": null,
+      "seed": 1279973396,
+      "version": 22,
+      "versionNonce": 2136771732,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284011026,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          20,
+          -5
+        ],
+        [
+          32.5,
+          -10
+        ],
+        [
+          55,
+          -15
+        ],
+        [
+          72.5,
+          -17.5
+        ],
+        [
+          82.5,
+          -20
+        ],
+        [
+          102.5,
+          -22.5
+        ],
+        [
+          112.5,
+          -22.5
+        ],
+        [
+          145,
+          -30
+        ],
+        [
+          157.5,
+          -37.5
+        ],
+        [
+          180,
+          -42.5
+        ],
+        [
+          190,
+          -45
+        ],
+        [
+          200,
+          -47.5
+        ],
+        [
+          210,
+          -47.5
+        ],
+        [
+          225,
+          -47.5
+        ],
+        [
+          235,
+          -47.5
+        ],
+        [
+          237.5,
+          -47.5
+        ],
+        [
+          240,
+          -47.5
+        ],
+        [
+          240,
+          -47.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        240,
+        -47.5
+      ]
+    },
+    {
+      "id": "e5rp-X9UfYXv6MqrfRdyt",
+      "type": "freedraw",
+      "x": 1507.373015873016,
+      "y": 3589.6111111111113,
+      "width": 20,
+      "height": 77.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCP",
+      "roundness": null,
+      "seed": 1420525868,
+      "version": 14,
+      "versionNonce": 1368181420,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284011722,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          10,
+          7.5
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17.5,
+          27.5
+        ],
+        [
+          20,
+          37.5
+        ],
+        [
+          20,
+          50
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          20,
+          67.5
+        ],
+        [
+          20,
+          72.5
+        ],
+        [
+          20,
+          77.5
+        ],
+        [
+          17.5,
+          77.5
+        ],
+        [
+          17.5,
+          77.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        17.5,
+        77.5
+      ]
+    },
+    {
+      "id": "cK4I7ip-Bq9WbjWztFP-F",
+      "type": "freedraw",
+      "x": 1484.873015873016,
+      "y": 3574.6111111111113,
+      "width": 55,
+      "height": 15,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCQ",
+      "roundness": null,
+      "seed": 1053402004,
+      "version": 10,
+      "versionNonce": 1324148500,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284012258,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          20,
+          -2.5
+        ],
+        [
+          32.5,
+          -5
+        ],
+        [
+          42.5,
+          -10
+        ],
+        [
+          50,
+          -12.5
+        ],
+        [
+          52.5,
+          -15
+        ],
+        [
+          55,
+          -15
+        ],
+        [
+          55,
+          -15
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        55,
+        -15
+      ]
+    },
+    {
+      "id": "Ns-7lLRjMU8qsxzcpytZw",
+      "type": "freedraw",
+      "x": 1567.373015873016,
+      "y": 3617.1111111111113,
+      "width": 67.5,
+      "height": 132.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCR",
+      "roundness": null,
+      "seed": 559308460,
+      "version": 32,
+      "versionNonce": 1601013420,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284013202,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          -5
+        ],
+        [
+          10,
+          -15
+        ],
+        [
+          15,
+          -25
+        ],
+        [
+          17.5,
+          -45
+        ],
+        [
+          20,
+          -57.5
+        ],
+        [
+          22.5,
+          -65
+        ],
+        [
+          22.5,
+          -67.5
+        ],
+        [
+          22.5,
+          -62.5
+        ],
+        [
+          22.5,
+          -52.5
+        ],
+        [
+          25,
+          -40
+        ],
+        [
+          30,
+          -27.5
+        ],
+        [
+          32.5,
+          -7.5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          20
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          35,
+          55
+        ],
+        [
+          32.5,
+          62.5
+        ],
+        [
+          30,
+          65
+        ],
+        [
+          30,
+          60
+        ],
+        [
+          27.5,
+          55
+        ],
+        [
+          27.5,
+          40
+        ],
+        [
+          27.5,
+          30
+        ],
+        [
+          32.5,
+          20
+        ],
+        [
+          42.5,
+          10
+        ],
+        [
+          47.5,
+          0
+        ],
+        [
+          55,
+          -5
+        ],
+        [
+          62.5,
+          -7.5
+        ],
+        [
+          67.5,
+          -7.5
+        ],
+        [
+          67.5,
+          -7.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        67.5,
+        -7.5
+      ]
+    },
+    {
+      "id": "Wyi8lPmXphSB-6n_ABla6",
+      "type": "freedraw",
+      "x": 1592.373015873016,
+      "y": 3364.6111111111113,
+      "width": 2.5,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCS",
+      "roundness": null,
+      "seed": 1470244756,
+      "version": 13,
+      "versionNonce": 1975196332,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284014106,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7.5
+        ],
+        [
+          0,
+          12.5
+        ],
+        [
+          0,
+          22.5
+        ],
+        [
+          2.5,
+          32.5
+        ],
+        [
+          2.5,
+          47.5
+        ],
+        [
+          2.5,
+          62.5
+        ],
+        [
+          2.5,
+          70
+        ],
+        [
+          2.5,
+          75
+        ],
+        [
+          2.5,
+          75
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        2.5,
+        75
+      ]
+    },
+    {
+      "id": "G-5QSMA_4nkts32MOXX7f",
+      "type": "freedraw",
+      "x": 1569.873015873016,
+      "y": 3392.1111111111113,
+      "width": 60,
+      "height": 27.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCT",
+      "roundness": null,
+      "seed": 1343378324,
+      "version": 17,
+      "versionNonce": 633467820,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284014818,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          12.5,
+          2.5
+        ],
+        [
+          20,
+          7.5
+        ],
+        [
+          27.5,
+          7.5
+        ],
+        [
+          32.5,
+          10
+        ],
+        [
+          35,
+          12.5
+        ],
+        [
+          37.5,
+          12.5
+        ],
+        [
+          40,
+          15
+        ],
+        [
+          40,
+          17.5
+        ],
+        [
+          47.5,
+          22.5
+        ],
+        [
+          52.5,
+          22.5
+        ],
+        [
+          52.5,
+          25
+        ],
+        [
+          55,
+          27.5
+        ],
+        [
+          60,
+          27.5
+        ],
+        [
+          60,
+          27.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        60,
+        27.5
+      ]
+    },
+    {
+      "id": "QVxwbIBJ52lgQQBZD5QuI",
+      "type": "freedraw",
+      "x": 1644.873015873016,
+      "y": 3414.6111111111113,
+      "width": 37.5,
+      "height": 95,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCU",
+      "roundness": null,
+      "seed": 239250068,
+      "version": 31,
+      "versionNonce": 889636396,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284015594,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -2.5
+        ],
+        [
+          5,
+          -10
+        ],
+        [
+          7.5,
+          -15
+        ],
+        [
+          7.5,
+          -20
+        ],
+        [
+          10,
+          -25
+        ],
+        [
+          10,
+          -35
+        ],
+        [
+          12.5,
+          -50
+        ],
+        [
+          12.5,
+          -70
+        ],
+        [
+          15,
+          -85
+        ],
+        [
+          15,
+          -92.5
+        ],
+        [
+          15,
+          -95
+        ],
+        [
+          15,
+          -92.5
+        ],
+        [
+          17.5,
+          -90
+        ],
+        [
+          20,
+          -85
+        ],
+        [
+          20,
+          -82.5
+        ],
+        [
+          22.5,
+          -80
+        ],
+        [
+          25,
+          -77.5
+        ],
+        [
+          27.5,
+          -70
+        ],
+        [
+          27.5,
+          -65
+        ],
+        [
+          32.5,
+          -55
+        ],
+        [
+          32.5,
+          -50
+        ],
+        [
+          35,
+          -45
+        ],
+        [
+          35,
+          -40
+        ],
+        [
+          35,
+          -35
+        ],
+        [
+          35,
+          -30
+        ],
+        [
+          35,
+          -25
+        ],
+        [
+          35,
+          -20
+        ],
+        [
+          37.5,
+          -15
+        ],
+        [
+          37.5,
+          -15
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        37.5,
+        -15
+      ]
+    },
+    {
+      "id": "lg2VrgWhLph4B2bP5Ewnj",
+      "type": "freedraw",
+      "x": 1697.373015873016,
+      "y": 3327.1111111111113,
+      "width": 47.5,
+      "height": 70,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCV",
+      "roundness": null,
+      "seed": 1975226388,
+      "version": 28,
+      "versionNonce": 1116478740,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284016538,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.5,
+          5
+        ],
+        [
+          -2.5,
+          10
+        ],
+        [
+          -5,
+          15
+        ],
+        [
+          -10,
+          17.5
+        ],
+        [
+          -12.5,
+          22.5
+        ],
+        [
+          -20,
+          30
+        ],
+        [
+          -25,
+          35
+        ],
+        [
+          -25,
+          42.5
+        ],
+        [
+          -25,
+          45
+        ],
+        [
+          -25,
+          47.5
+        ],
+        [
+          -25,
+          50
+        ],
+        [
+          -25,
+          52.5
+        ],
+        [
+          -20,
+          52.5
+        ],
+        [
+          -17.5,
+          55
+        ],
+        [
+          -15,
+          55
+        ],
+        [
+          -12.5,
+          55
+        ],
+        [
+          -10,
+          55
+        ],
+        [
+          -5,
+          57.5
+        ],
+        [
+          2.5,
+          62.5
+        ],
+        [
+          7.5,
+          65
+        ],
+        [
+          10,
+          65
+        ],
+        [
+          12.5,
+          65
+        ],
+        [
+          15,
+          67.5
+        ],
+        [
+          20,
+          67.5
+        ],
+        [
+          22.5,
+          70
+        ],
+        [
+          22.5,
+          70
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        22.5,
+        70
+      ]
+    },
+    {
+      "id": "TKZETUmEn6ojSjaNeaJdd",
+      "type": "freedraw",
+      "x": 1737.373015873016,
+      "y": 3394.6111111111113,
+      "width": 35,
+      "height": 10,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCW",
+      "roundness": null,
+      "seed": 2054703276,
+      "version": 11,
+      "versionNonce": 1146575764,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284017114,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -2.5
+        ],
+        [
+          7.5,
+          -2.5
+        ],
+        [
+          15,
+          -5
+        ],
+        [
+          20,
+          -7.5
+        ],
+        [
+          25,
+          -10
+        ],
+        [
+          30,
+          -10
+        ],
+        [
+          32.5,
+          -10
+        ],
+        [
+          35,
+          -10
+        ],
+        [
+          35,
+          -10
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        35,
+        -10
+      ]
+    },
+    {
+      "id": "lIjwwVDQPbuf4fEujlIDJ",
+      "type": "freedraw",
+      "x": 1747.373015873016,
+      "y": 3372.1111111111113,
+      "width": 30,
+      "height": 47.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCX",
+      "roundness": null,
+      "seed": 1517093420,
+      "version": 15,
+      "versionNonce": 304444692,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284017610,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          2.5
+        ],
+        [
+          10,
+          7.5
+        ],
+        [
+          12.5,
+          12.5
+        ],
+        [
+          15,
+          22.5
+        ],
+        [
+          15,
+          27.5
+        ],
+        [
+          20,
+          32.5
+        ],
+        [
+          22.5,
+          37.5
+        ],
+        [
+          27.5,
+          42.5
+        ],
+        [
+          27.5,
+          45
+        ],
+        [
+          30,
+          47.5
+        ],
+        [
+          27.5,
+          42.5
+        ],
+        [
+          27.5,
+          42.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        27.5,
+        42.5
+      ]
+    },
+    {
+      "id": "bPdHW4vciJjuE4jhnJHE2",
+      "type": "freedraw",
+      "x": 1804.873015873016,
+      "y": 3369.6111111111113,
+      "width": 35,
+      "height": 70,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCY",
+      "roundness": null,
+      "seed": 1115386028,
+      "version": 26,
+      "versionNonce": 1625987372,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284018234,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -7.5
+        ],
+        [
+          0,
+          -12.5
+        ],
+        [
+          0,
+          -17.5
+        ],
+        [
+          0,
+          -22.5
+        ],
+        [
+          0,
+          -27.5
+        ],
+        [
+          2.5,
+          -42.5
+        ],
+        [
+          5,
+          -52.5
+        ],
+        [
+          7.5,
+          -65
+        ],
+        [
+          7.5,
+          -70
+        ],
+        [
+          10,
+          -70
+        ],
+        [
+          10,
+          -67.5
+        ],
+        [
+          12.5,
+          -57.5
+        ],
+        [
+          17.5,
+          -47.5
+        ],
+        [
+          20,
+          -40
+        ],
+        [
+          25,
+          -32.5
+        ],
+        [
+          30,
+          -25
+        ],
+        [
+          32.5,
+          -20
+        ],
+        [
+          32.5,
+          -17.5
+        ],
+        [
+          32.5,
+          -12.5
+        ],
+        [
+          32.5,
+          -10
+        ],
+        [
+          32.5,
+          -7.5
+        ],
+        [
+          32.5,
+          -5
+        ],
+        [
+          35,
+          -5
+        ],
+        [
+          35,
+          -5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        35,
+        -5
+      ]
+    },
+    {
+      "id": "Jb6Mpju3AZsI1HNDpF3Us",
+      "type": "freedraw",
+      "x": 1832.373015873016,
+      "y": 3247.1111111111113,
+      "width": 47.5,
+      "height": 160,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCZ",
+      "roundness": null,
+      "seed": 1477365012,
+      "version": 21,
+      "versionNonce": 1337440044,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284018793,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          7.5,
+          5
+        ],
+        [
+          15,
+          7.5
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          40,
+          65
+        ],
+        [
+          45,
+          87.5
+        ],
+        [
+          47.5,
+          107.5
+        ],
+        [
+          47.5,
+          115
+        ],
+        [
+          47.5,
+          125
+        ],
+        [
+          47.5,
+          130
+        ],
+        [
+          40,
+          135
+        ],
+        [
+          35,
+          137.5
+        ],
+        [
+          20,
+          147.5
+        ],
+        [
+          10,
+          155
+        ],
+        [
+          2.5,
+          160
+        ],
+        [
+          2.5,
+          160
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        2.5,
+        160
+      ]
+    },
+    {
+      "id": "ouATnbAM9lgTq74gJxezz",
+      "type": "freedraw",
+      "x": 1622.373015873016,
+      "y": 3327.1111111111113,
+      "width": 55,
+      "height": 125,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCa",
+      "roundness": null,
+      "seed": 1508003604,
+      "version": 18,
+      "versionNonce": 766146708,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284019618,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          12.5,
+          27.5
+        ],
+        [
+          17.5,
+          37.5
+        ],
+        [
+          22.5,
+          52.5
+        ],
+        [
+          25,
+          67.5
+        ],
+        [
+          30,
+          82.5
+        ],
+        [
+          32.5,
+          95
+        ],
+        [
+          35,
+          100
+        ],
+        [
+          40,
+          107.5
+        ],
+        [
+          45,
+          112.5
+        ],
+        [
+          45,
+          115
+        ],
+        [
+          47.5,
+          115
+        ],
+        [
+          52.5,
+          120
+        ],
+        [
+          55,
+          125
+        ],
+        [
+          55,
+          125
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        55,
+        125
+      ]
+    },
+    {
+      "id": "L4qygO9AREB_aBrGq9xti",
+      "type": "freedraw",
+      "x": 1304.873015873016,
+      "y": 3757.1111111111113,
+      "width": 1005,
+      "height": 195,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCb",
+      "roundness": null,
+      "seed": 294114604,
+      "version": 25,
+      "versionNonce": 1004676500,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284020609,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          2.5
+        ],
+        [
+          7.5,
+          2.5
+        ],
+        [
+          15,
+          2.5
+        ],
+        [
+          22.5,
+          2.5
+        ],
+        [
+          37.5,
+          0
+        ],
+        [
+          67.5,
+          -2.5
+        ],
+        [
+          105,
+          -2.5
+        ],
+        [
+          225,
+          -30
+        ],
+        [
+          435,
+          -85
+        ],
+        [
+          612.5,
+          -132.5
+        ],
+        [
+          745,
+          -162.5
+        ],
+        [
+          895,
+          -187.5
+        ],
+        [
+          982.5,
+          -192.5
+        ],
+        [
+          990,
+          -192.5
+        ],
+        [
+          990,
+          -190
+        ],
+        [
+          995,
+          -190
+        ],
+        [
+          1000,
+          -190
+        ],
+        [
+          1005,
+          -190
+        ],
+        [
+          1002.5,
+          -190
+        ],
+        [
+          1000,
+          -190
+        ],
+        [
+          995,
+          -190
+        ],
+        [
+          990,
+          -187.5
+        ],
+        [
+          990,
+          -187.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        990,
+        -187.5
+      ]
+    },
+    {
+      "id": "SQd_IwhKbpKOSv5viYEMM",
+      "type": "freedraw",
+      "x": 1574.873015873016,
+      "y": 3767.1111111111113,
+      "width": 42.5,
+      "height": 112.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCc",
+      "roundness": null,
+      "seed": 922818604,
+      "version": 16,
+      "versionNonce": 998583340,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284021450,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          10,
+          2.5
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          27.5,
+          17.5
+        ],
+        [
+          30,
+          27.5
+        ],
+        [
+          37.5,
+          52.5
+        ],
+        [
+          40,
+          75
+        ],
+        [
+          42.5,
+          90
+        ],
+        [
+          42.5,
+          102.5
+        ],
+        [
+          42.5,
+          110
+        ],
+        [
+          42.5,
+          112.5
+        ],
+        [
+          40,
+          110
+        ],
+        [
+          35,
+          105
+        ],
+        [
+          35,
+          105
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        35,
+        105
+      ]
+    },
+    {
+      "id": "YpKuE8q-VDvbtdjX1CSQJ",
+      "type": "freedraw",
+      "x": 1549.873015873016,
+      "y": 3802.1111111111113,
+      "width": 112.5,
+      "height": 25,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCd",
+      "roundness": null,
+      "seed": 852445716,
+      "version": 19,
+      "versionNonce": 1317445548,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284022018,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          7.5,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          25,
+          -2.5
+        ],
+        [
+          35,
+          -2.5
+        ],
+        [
+          52.5,
+          -7.5
+        ],
+        [
+          65,
+          -12.5
+        ],
+        [
+          72.5,
+          -15
+        ],
+        [
+          77.5,
+          -17.5
+        ],
+        [
+          85,
+          -17.5
+        ],
+        [
+          92.5,
+          -17.5
+        ],
+        [
+          97.5,
+          -20
+        ],
+        [
+          105,
+          -20
+        ],
+        [
+          107.5,
+          -22.5
+        ],
+        [
+          110,
+          -25
+        ],
+        [
+          112.5,
+          -25
+        ],
+        [
+          112.5,
+          -25
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        112.5,
+        -25
+      ]
+    },
+    {
+      "id": "EekA3Gc6zTrKUK-AyIX5S",
+      "type": "freedraw",
+      "x": 1682.373015873016,
+      "y": 3829.6111111111113,
+      "width": 37.5,
+      "height": 102.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCe",
+      "roundness": null,
+      "seed": 197934740,
+      "version": 40,
+      "versionNonce": 1752738964,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284023034,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -10
+        ],
+        [
+          0,
+          -15
+        ],
+        [
+          -2.5,
+          -17.5
+        ],
+        [
+          -2.5,
+          -20
+        ],
+        [
+          -2.5,
+          -22.5
+        ],
+        [
+          -2.5,
+          -25
+        ],
+        [
+          -5,
+          -27.5
+        ],
+        [
+          -7.5,
+          -32.5
+        ],
+        [
+          -10,
+          -40
+        ],
+        [
+          -12.5,
+          -45
+        ],
+        [
+          -15,
+          -45
+        ],
+        [
+          -15,
+          -37.5
+        ],
+        [
+          -15,
+          -27.5
+        ],
+        [
+          -15,
+          -12.5
+        ],
+        [
+          -12.5,
+          0
+        ],
+        [
+          -12.5,
+          7.5
+        ],
+        [
+          -7.5,
+          20
+        ],
+        [
+          0,
+          27.5
+        ],
+        [
+          0,
+          32.5
+        ],
+        [
+          2.5,
+          32.5
+        ],
+        [
+          5,
+          42.5
+        ],
+        [
+          7.5,
+          47.5
+        ],
+        [
+          7.5,
+          55
+        ],
+        [
+          7.5,
+          57.5
+        ],
+        [
+          5,
+          57.5
+        ],
+        [
+          2.5,
+          55
+        ],
+        [
+          0,
+          47.5
+        ],
+        [
+          -7.5,
+          35
+        ],
+        [
+          -10,
+          27.5
+        ],
+        [
+          -10,
+          20
+        ],
+        [
+          -5,
+          10
+        ],
+        [
+          2.5,
+          7.5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          22.5,
+          5
+        ],
+        [
+          22.5,
+          7.5
+        ],
+        [
+          22.5,
+          7.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        22.5,
+        7.5
+      ]
+    },
+    {
+      "id": "kHBx6SfSwKEdFRjPFPXP7",
+      "type": "freedraw",
+      "x": 1567.373015873016,
+      "y": 3949.6111111111113,
+      "width": 225,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCf",
+      "roundness": null,
+      "seed": 824533292,
+      "version": 24,
+      "versionNonce": 1325825836,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284023809,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          12.5,
+          -2.5
+        ],
+        [
+          27.5,
+          -2.5
+        ],
+        [
+          42.5,
+          -5
+        ],
+        [
+          70,
+          -10
+        ],
+        [
+          92.5,
+          -12.5
+        ],
+        [
+          110,
+          -12.5
+        ],
+        [
+          135,
+          -12.5
+        ],
+        [
+          152.5,
+          -17.5
+        ],
+        [
+          170,
+          -22.5
+        ],
+        [
+          180,
+          -25
+        ],
+        [
+          185,
+          -25
+        ],
+        [
+          187.5,
+          -27.5
+        ],
+        [
+          195,
+          -30
+        ],
+        [
+          202.5,
+          -30
+        ],
+        [
+          217.5,
+          -27.5
+        ],
+        [
+          225,
+          -27.5
+        ],
+        [
+          225,
+          -25
+        ],
+        [
+          222.5,
+          -22.5
+        ],
+        [
+          220,
+          -22.5
+        ],
+        [
+          217.5,
+          -20
+        ],
+        [
+          217.5,
+          -20
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        217.5,
+        -20
+      ]
+    },
+    {
+      "id": "vg0_tJLL1QOq468AVQZm5",
+      "type": "freedraw",
+      "x": 1649.873015873016,
+      "y": 3969.6111111111113,
+      "width": 17.5,
+      "height": 87.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCg",
+      "roundness": null,
+      "seed": 1556940564,
+      "version": 17,
+      "versionNonce": 32618540,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284024602,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2.5,
+          10
+        ],
+        [
+          2.5,
+          22.5
+        ],
+        [
+          2.5,
+          32.5
+        ],
+        [
+          2.5,
+          47.5
+        ],
+        [
+          2.5,
+          60
+        ],
+        [
+          2.5,
+          77.5
+        ],
+        [
+          0,
+          82.5
+        ],
+        [
+          -2.5,
+          85
+        ],
+        [
+          -2.5,
+          87.5
+        ],
+        [
+          -5,
+          85
+        ],
+        [
+          -10,
+          82.5
+        ],
+        [
+          -15,
+          77.5
+        ],
+        [
+          -15,
+          77.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -15,
+        77.5
+      ]
+    },
+    {
+      "id": "mJj7S9uUoNelcwZV7xh98",
+      "type": "freedraw",
+      "x": 1612.373015873016,
+      "y": 3972.1111111111113,
+      "width": 77.5,
+      "height": 15,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCh",
+      "roundness": null,
+      "seed": 1004207636,
+      "version": 15,
+      "versionNonce": 237201068,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284024986,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7.5,
+          0
+        ],
+        [
+          17.5,
+          -2.5
+        ],
+        [
+          27.5,
+          -7.5
+        ],
+        [
+          40,
+          -10
+        ],
+        [
+          45,
+          -15
+        ],
+        [
+          50,
+          -15
+        ],
+        [
+          55,
+          -15
+        ],
+        [
+          57.5,
+          -15
+        ],
+        [
+          62.5,
+          -15
+        ],
+        [
+          67.5,
+          -15
+        ],
+        [
+          77.5,
+          -12.5
+        ],
+        [
+          77.5,
+          -12.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        77.5,
+        -12.5
+      ]
+    },
+    {
+      "id": "IjM0VFZM-RDmKyAg1RqMM",
+      "type": "freedraw",
+      "x": 1709.873015873016,
+      "y": 4017.1111111111113,
+      "width": 50,
+      "height": 90,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCi",
+      "roundness": null,
+      "seed": 129386388,
+      "version": 35,
+      "versionNonce": 257981996,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284025881,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          -7.5
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          7.5,
+          -30
+        ],
+        [
+          7.5,
+          -42.5
+        ],
+        [
+          7.5,
+          -50
+        ],
+        [
+          7.5,
+          -57.5
+        ],
+        [
+          7.5,
+          -62.5
+        ],
+        [
+          2.5,
+          -60
+        ],
+        [
+          -2.5,
+          -57.5
+        ],
+        [
+          -5,
+          -52.5
+        ],
+        [
+          -5,
+          -47.5
+        ],
+        [
+          -2.5,
+          -45
+        ],
+        [
+          0,
+          -35
+        ],
+        [
+          0,
+          -25
+        ],
+        [
+          2.5,
+          -12.5
+        ],
+        [
+          7.5,
+          10
+        ],
+        [
+          7.5,
+          20
+        ],
+        [
+          7.5,
+          27.5
+        ],
+        [
+          5,
+          27.5
+        ],
+        [
+          2.5,
+          27.5
+        ],
+        [
+          2.5,
+          25
+        ],
+        [
+          2.5,
+          22.5
+        ],
+        [
+          2.5,
+          15
+        ],
+        [
+          5,
+          7.5
+        ],
+        [
+          15,
+          -2.5
+        ],
+        [
+          27.5,
+          -10
+        ],
+        [
+          32.5,
+          -17.5
+        ],
+        [
+          40,
+          -22.5
+        ],
+        [
+          42.5,
+          -22.5
+        ],
+        [
+          45,
+          -22.5
+        ],
+        [
+          45,
+          -20
+        ],
+        [
+          45,
+          -20
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        45,
+        -20
+      ]
+    },
+    {
+      "id": "0EI7P8r2U3SlKLgP5t7U-",
+      "type": "freedraw",
+      "x": 1852.373015873016,
+      "y": 3887.1111111111113,
+      "width": 65,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCj",
+      "roundness": null,
+      "seed": 905992212,
+      "version": 11,
+      "versionNonce": 909141932,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284026714,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -7.5,
+          2.5
+        ],
+        [
+          -20,
+          5
+        ],
+        [
+          -42.5,
+          10
+        ],
+        [
+          -57.5,
+          15
+        ],
+        [
+          -65,
+          17.5
+        ],
+        [
+          -65,
+          20
+        ],
+        [
+          -65,
+          20
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -65,
+        20
+      ]
+    },
+    {
+      "id": "aqn15gMRTHB580Hjh4zEv",
+      "type": "freedraw",
+      "x": 1809.873015873016,
+      "y": 3882.1111111111113,
+      "width": 40,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCk",
+      "roundness": null,
+      "seed": 183236244,
+      "version": 15,
+      "versionNonce": 629712428,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284027122,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          10,
+          2.5
+        ],
+        [
+          12.5,
+          5
+        ],
+        [
+          17.5,
+          10
+        ],
+        [
+          22.5,
+          17.5
+        ],
+        [
+          27.5,
+          25
+        ],
+        [
+          32.5,
+          35
+        ],
+        [
+          37.5,
+          45
+        ],
+        [
+          37.5,
+          50
+        ],
+        [
+          40,
+          50
+        ],
+        [
+          40,
+          47.5
+        ],
+        [
+          40,
+          45
+        ],
+        [
+          40,
+          45
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        40,
+        45
+      ]
+    },
+    {
+      "id": "_tnJmWbr-z0x0gGe1WvfU",
+      "type": "freedraw",
+      "x": 1892.373015873016,
+      "y": 3749.6111111111113,
+      "width": 27.5,
+      "height": 117.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCl",
+      "roundness": null,
+      "seed": 2017701908,
+      "version": 16,
+      "versionNonce": 138632212,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284027665,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7.5,
+          12.5
+        ],
+        [
+          17.5,
+          25
+        ],
+        [
+          17.5,
+          35
+        ],
+        [
+          20,
+          65
+        ],
+        [
+          22.5,
+          82.5
+        ],
+        [
+          22.5,
+          95
+        ],
+        [
+          25,
+          105
+        ],
+        [
+          27.5,
+          115
+        ],
+        [
+          27.5,
+          117.5
+        ],
+        [
+          27.5,
+          115
+        ],
+        [
+          20,
+          110
+        ],
+        [
+          15,
+          102.5
+        ],
+        [
+          15,
+          102.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        15,
+        102.5
+      ]
+    },
+    {
+      "id": "CBRO4YFKcpq2HqMW9UKfX",
+      "type": "freedraw",
+      "x": 1944.873015873016,
+      "y": 3762.1111111111113,
+      "width": 125,
+      "height": 97.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCm",
+      "roundness": null,
+      "seed": 1558862252,
+      "version": 27,
+      "versionNonce": 1999152788,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284028497,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          -2.5,
+          7.5
+        ],
+        [
+          -10,
+          15
+        ],
+        [
+          -17.5,
+          30
+        ],
+        [
+          -22.5,
+          37.5
+        ],
+        [
+          -30,
+          47.5
+        ],
+        [
+          -35,
+          55
+        ],
+        [
+          -40,
+          62.5
+        ],
+        [
+          -45,
+          72.5
+        ],
+        [
+          -42.5,
+          72.5
+        ],
+        [
+          -40,
+          72.5
+        ],
+        [
+          -35,
+          72.5
+        ],
+        [
+          -25,
+          77.5
+        ],
+        [
+          -7.5,
+          82.5
+        ],
+        [
+          20,
+          90
+        ],
+        [
+          32.5,
+          92.5
+        ],
+        [
+          45,
+          95
+        ],
+        [
+          60,
+          95
+        ],
+        [
+          67.5,
+          95
+        ],
+        [
+          72.5,
+          95
+        ],
+        [
+          77.5,
+          95
+        ],
+        [
+          80,
+          95
+        ],
+        [
+          80,
+          97.5
+        ],
+        [
+          77.5,
+          97.5
+        ],
+        [
+          77.5,
+          97.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        77.5,
+        97.5
+      ]
+    },
+    {
+      "id": "gE5xPV0Yq16b9haMkSGyP",
+      "type": "freedraw",
+      "x": 1727.373015873016,
+      "y": 3732.1111111111113,
+      "width": 150,
+      "height": 282.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCn",
+      "roundness": null,
+      "seed": 1233471276,
+      "version": 14,
+      "versionNonce": 406933676,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284030746,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          2.5,
+          7.5
+        ],
+        [
+          -5,
+          27.5
+        ],
+        [
+          -37.5,
+          87.5
+        ],
+        [
+          -57.5,
+          130
+        ],
+        [
+          -90,
+          182.5
+        ],
+        [
+          -120,
+          237.5
+        ],
+        [
+          -140,
+          265
+        ],
+        [
+          -145,
+          280
+        ],
+        [
+          -147.5,
+          282.5
+        ],
+        [
+          -147.5,
+          280
+        ],
+        [
+          -147.5,
+          280
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -147.5,
+        280
+      ]
+    },
+    {
+      "id": "Zkb_AhrrUX0wL1u9reYHg",
+      "type": "freedraw",
+      "x": 1722.373015873016,
+      "y": 3924.6111111111113,
+      "width": 95,
+      "height": 262.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCo",
+      "roundness": null,
+      "seed": 924663188,
+      "version": 15,
+      "versionNonce": 410742572,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284031329,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          22.5
+        ],
+        [
+          -12.5,
+          60
+        ],
+        [
+          -27.5,
+          102.5
+        ],
+        [
+          -52.5,
+          165
+        ],
+        [
+          -80,
+          217.5
+        ],
+        [
+          -90,
+          242.5
+        ],
+        [
+          -95,
+          260
+        ],
+        [
+          -95,
+          262.5
+        ],
+        [
+          -92.5,
+          257.5
+        ],
+        [
+          -92.5,
+          250
+        ],
+        [
+          -92.5,
+          250
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -92.5,
+        250
+      ]
+    },
+    {
+      "id": "eg_LlaNlzsQUCcr4AdiFr",
+      "type": "freedraw",
+      "x": 1664.873015873016,
+      "y": 3564.6111111111113,
+      "width": 140,
+      "height": 210,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCp",
+      "roundness": null,
+      "seed": 144512788,
+      "version": 16,
+      "versionNonce": 730186516,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284032114,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -2.5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          -7.5,
+          15
+        ],
+        [
+          -17.5,
+          30
+        ],
+        [
+          -40,
+          62.5
+        ],
+        [
+          -77.5,
+          115
+        ],
+        [
+          -97.5,
+          145
+        ],
+        [
+          -125,
+          177.5
+        ],
+        [
+          -135,
+          195
+        ],
+        [
+          -137.5,
+          202.5
+        ],
+        [
+          -140,
+          207.5
+        ],
+        [
+          -140,
+          200
+        ],
+        [
+          -140,
+          190
+        ],
+        [
+          -140,
+          190
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -140,
+        190
+      ]
+    },
+    {
+      "id": "NUscx6cNLP1lRShfiDh1p",
+      "type": "freedraw",
+      "x": 1584.873015873016,
+      "y": 3379.6111111111113,
+      "width": 242.5,
+      "height": 185,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCq",
+      "roundness": null,
+      "seed": 72139436,
+      "version": 17,
+      "versionNonce": 639154708,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284032866,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.5,
+          0
+        ],
+        [
+          -2.5,
+          -2.5
+        ],
+        [
+          -5,
+          5
+        ],
+        [
+          -37.5,
+          30
+        ],
+        [
+          -70,
+          52.5
+        ],
+        [
+          -120,
+          92.5
+        ],
+        [
+          -157.5,
+          115
+        ],
+        [
+          -197.5,
+          147.5
+        ],
+        [
+          -220,
+          162.5
+        ],
+        [
+          -232.5,
+          172.5
+        ],
+        [
+          -237.5,
+          180
+        ],
+        [
+          -240,
+          182.5
+        ],
+        [
+          -242.5,
+          182.5
+        ],
+        [
+          -240,
+          182.5
+        ],
+        [
+          -240,
+          182.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        -240,
+        182.5
+      ]
+    },
+    {
+      "id": "4dRXqRc71Lq2p7suI8Ens",
+      "type": "freedraw",
+      "x": 1747.373015873016,
+      "y": 4142.111111111111,
+      "width": 45,
+      "height": 152.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCr",
+      "roundness": null,
+      "seed": 702651308,
+      "version": 15,
+      "versionNonce": 1675658132,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284034761,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          2.5,
+          2.5
+        ],
+        [
+          7.5,
+          7.5
+        ],
+        [
+          17.5,
+          22.5
+        ],
+        [
+          25,
+          37.5
+        ],
+        [
+          37.5,
+          77.5
+        ],
+        [
+          37.5,
+          102.5
+        ],
+        [
+          45,
+          127.5
+        ],
+        [
+          45,
+          145
+        ],
+        [
+          45,
+          152.5
+        ],
+        [
+          45,
+          145
+        ],
+        [
+          45,
+          137.5
+        ],
+        [
+          45,
+          137.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        45,
+        137.5
+      ]
+    },
+    {
+      "id": "-hC3AMtYLnSL_SOSkGpHs",
+      "type": "freedraw",
+      "x": 1842.373015873016,
+      "y": 4157.111111111111,
+      "width": 87.5,
+      "height": 62.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCs",
+      "roundness": null,
+      "seed": 402610732,
+      "version": 19,
+      "versionNonce": 105146388,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284035490,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -42.5,
+          22.5
+        ],
+        [
+          -52.5,
+          30
+        ],
+        [
+          -60,
+          32.5
+        ],
+        [
+          -62.5,
+          35
+        ],
+        [
+          -60,
+          37.5
+        ],
+        [
+          -55,
+          40
+        ],
+        [
+          -47.5,
+          45
+        ],
+        [
+          -37.5,
+          47.5
+        ],
+        [
+          -27.5,
+          50
+        ],
+        [
+          -12.5,
+          55
+        ],
+        [
+          -2.5,
+          57.5
+        ],
+        [
+          2.5,
+          57.5
+        ],
+        [
+          12.5,
+          60
+        ],
+        [
+          17.5,
+          60
+        ],
+        [
+          22.5,
+          62.5
+        ],
+        [
+          25,
+          62.5
+        ],
+        [
+          25,
+          62.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        25,
+        62.5
+      ]
+    },
+    {
+      "id": "mte-XtPDtJZfbMfJergrK",
+      "type": "freedraw",
+      "x": 1964.873015873016,
+      "y": 4174.611111111111,
+      "width": 65,
+      "height": 2.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCt",
+      "roundness": null,
+      "seed": 1970900396,
+      "version": 14,
+      "versionNonce": 1702749996,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284036026,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          22.5,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          42.5,
+          0
+        ],
+        [
+          50,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          60,
+          -2.5
+        ],
+        [
+          65,
+          -2.5
+        ],
+        [
+          65,
+          -2.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        65,
+        -2.5
+      ]
+    },
+    {
+      "id": "9KI0UihpD_0CL4Bvk8-i0",
+      "type": "freedraw",
+      "x": 1994.873015873016,
+      "y": 4147.111111111111,
+      "width": 17.5,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCu",
+      "roundness": null,
+      "seed": 935141140,
+      "version": 11,
+      "versionNonce": 539881644,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284036538,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          17.5,
+          17.5
+        ],
+        [
+          17.5,
+          22.5
+        ],
+        [
+          17.5,
+          27.5
+        ],
+        [
+          17.5,
+          35
+        ],
+        [
+          17.5,
+          40
+        ],
+        [
+          17.5,
+          45
+        ],
+        [
+          17.5,
+          50
+        ],
+        [
+          17.5,
+          50
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        17.5,
+        50
+      ]
+    },
+    {
+      "id": "IpO3m30MFRmsP_NT9d6Qv",
+      "type": "freedraw",
+      "x": 2037.373015873016,
+      "y": 4212.111111111111,
+      "width": 42.5,
+      "height": 62.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCv",
+      "roundness": null,
+      "seed": 1830722964,
+      "version": 24,
+      "versionNonce": 2035113876,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284037241,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -2.5
+        ],
+        [
+          5,
+          -7.5
+        ],
+        [
+          7.5,
+          -12.5
+        ],
+        [
+          12.5,
+          -22.5
+        ],
+        [
+          12.5,
+          -27.5
+        ],
+        [
+          12.5,
+          -35
+        ],
+        [
+          12.5,
+          -47.5
+        ],
+        [
+          12.5,
+          -52.5
+        ],
+        [
+          12.5,
+          -57.5
+        ],
+        [
+          15,
+          -57.5
+        ],
+        [
+          17.5,
+          -52.5
+        ],
+        [
+          20,
+          -42.5
+        ],
+        [
+          22.5,
+          -32.5
+        ],
+        [
+          27.5,
+          -20
+        ],
+        [
+          32.5,
+          -12.5
+        ],
+        [
+          37.5,
+          -7.5
+        ],
+        [
+          37.5,
+          -5
+        ],
+        [
+          40,
+          -2.5
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          2.5
+        ],
+        [
+          42.5,
+          5
+        ],
+        [
+          42.5,
+          5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        42.5,
+        5
+      ]
+    },
+    {
+      "id": "IHrLSNvKVvyOoiqI1jXjp",
+      "type": "freedraw",
+      "x": 1642.373015873016,
+      "y": 4337.111111111111,
+      "width": 665,
+      "height": 85,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCw",
+      "roundness": null,
+      "seed": 1004650028,
+      "version": 24,
+      "versionNonce": 1958698028,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284038257,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          17.5,
+          -2.5
+        ],
+        [
+          37.5,
+          -10
+        ],
+        [
+          67.5,
+          -22.5
+        ],
+        [
+          120,
+          -30
+        ],
+        [
+          177.5,
+          -32.5
+        ],
+        [
+          342.5,
+          -42.5
+        ],
+        [
+          435,
+          -57.5
+        ],
+        [
+          490,
+          -62.5
+        ],
+        [
+          537.5,
+          -65
+        ],
+        [
+          565,
+          -67.5
+        ],
+        [
+          592.5,
+          -72.5
+        ],
+        [
+          612.5,
+          -77.5
+        ],
+        [
+          620,
+          -77.5
+        ],
+        [
+          630,
+          -80
+        ],
+        [
+          635,
+          -80
+        ],
+        [
+          647.5,
+          -82.5
+        ],
+        [
+          655,
+          -82.5
+        ],
+        [
+          662.5,
+          -85
+        ],
+        [
+          665,
+          -85
+        ],
+        [
+          665,
+          -85
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        665,
+        -85
+      ]
+    },
+    {
+      "id": "ce-dIi7AN1-HmOXVIT1W5",
+      "type": "freedraw",
+      "x": 1847.373015873016,
+      "y": 4439.611111111111,
+      "width": 65,
+      "height": 82.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCx",
+      "roundness": null,
+      "seed": 1962285588,
+      "version": 26,
+      "versionNonce": 1718188436,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284039770,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -12.5
+        ],
+        [
+          5,
+          -30
+        ],
+        [
+          7.5,
+          -42.5
+        ],
+        [
+          12.5,
+          -52.5
+        ],
+        [
+          15,
+          -62.5
+        ],
+        [
+          17.5,
+          -67.5
+        ],
+        [
+          20,
+          -72.5
+        ],
+        [
+          25,
+          -80
+        ],
+        [
+          27.5,
+          -82.5
+        ],
+        [
+          30,
+          -82.5
+        ],
+        [
+          35,
+          -75
+        ],
+        [
+          40,
+          -65
+        ],
+        [
+          42.5,
+          -57.5
+        ],
+        [
+          50,
+          -47.5
+        ],
+        [
+          55,
+          -42.5
+        ],
+        [
+          57.5,
+          -37.5
+        ],
+        [
+          57.5,
+          -32.5
+        ],
+        [
+          60,
+          -32.5
+        ],
+        [
+          60,
+          -30
+        ],
+        [
+          62.5,
+          -27.5
+        ],
+        [
+          62.5,
+          -22.5
+        ],
+        [
+          65,
+          -22.5
+        ],
+        [
+          65,
+          -22.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        65,
+        -22.5
+      ]
+    },
+    {
+      "id": "fdtz6IIhNjpNcMOmhQuTg",
+      "type": "freedraw",
+      "x": 1972.373015873016,
+      "y": 4392.111111111111,
+      "width": 90,
+      "height": 2.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCy",
+      "roundness": null,
+      "seed": 40600620,
+      "version": 18,
+      "versionNonce": 393720492,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284040466,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          -2.5,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          22.5,
+          0
+        ],
+        [
+          35,
+          -2.5
+        ],
+        [
+          42.5,
+          -2.5
+        ],
+        [
+          47.5,
+          -2.5
+        ],
+        [
+          52.5,
+          -2.5
+        ],
+        [
+          60,
+          -2.5
+        ],
+        [
+          72.5,
+          -2.5
+        ],
+        [
+          80,
+          -2.5
+        ],
+        [
+          85,
+          -2.5
+        ],
+        [
+          82.5,
+          -2.5
+        ],
+        [
+          77.5,
+          -2.5
+        ],
+        [
+          75,
+          -2.5
+        ],
+        [
+          75,
+          -2.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        75,
+        -2.5
+      ]
+    },
+    {
+      "id": "D_D6UE35PIR0rOBziocoW",
+      "type": "freedraw",
+      "x": 2017.373015873016,
+      "y": 4349.611111111111,
+      "width": 17.5,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bCz",
+      "roundness": null,
+      "seed": 145636244,
+      "version": 19,
+      "versionNonce": 48903724,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284041266,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.5
+        ],
+        [
+          2.5,
+          5
+        ],
+        [
+          7.5,
+          12.5
+        ],
+        [
+          7.5,
+          20
+        ],
+        [
+          10,
+          27.5
+        ],
+        [
+          10,
+          37.5
+        ],
+        [
+          12.5,
+          45
+        ],
+        [
+          12.5,
+          50
+        ],
+        [
+          15,
+          52.5
+        ],
+        [
+          15,
+          57.5
+        ],
+        [
+          15,
+          60
+        ],
+        [
+          15,
+          65
+        ],
+        [
+          17.5,
+          72.5
+        ],
+        [
+          17.5,
+          75
+        ],
+        [
+          15,
+          75
+        ],
+        [
+          10,
+          70
+        ],
+        [
+          10,
+          70
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        10,
+        70
+      ]
+    },
+    {
+      "id": "5gtyoMcqWK00rm9H8-Kmw",
+      "type": "freedraw",
+      "x": 2092.373015873016,
+      "y": 4314.611111111111,
+      "width": 27.5,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD0",
+      "roundness": null,
+      "seed": 236265492,
+      "version": 13,
+      "versionNonce": 1441810988,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284042698,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          7.5
+        ],
+        [
+          10,
+          12.5
+        ],
+        [
+          15,
+          32.5
+        ],
+        [
+          17.5,
+          50
+        ],
+        [
+          22.5,
+          70
+        ],
+        [
+          25,
+          90
+        ],
+        [
+          27.5,
+          97.5
+        ],
+        [
+          27.5,
+          100
+        ],
+        [
+          22.5,
+          97.5
+        ],
+        [
+          20,
+          95
+        ],
+        [
+          20,
+          95
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        20,
+        95
+      ]
+    },
+    {
+      "id": "rJNs1MNYGoLGOR9YfZpXF",
+      "type": "freedraw",
+      "x": 2127.373015873016,
+      "y": 4324.611111111111,
+      "width": 67.5,
+      "height": 52.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD1",
+      "roundness": null,
+      "seed": 564448276,
+      "version": 22,
+      "versionNonce": 2002190484,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284043409,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -2.5,
+          10
+        ],
+        [
+          -5,
+          15
+        ],
+        [
+          -7.5,
+          22.5
+        ],
+        [
+          -12.5,
+          32.5
+        ],
+        [
+          -17.5,
+          35
+        ],
+        [
+          -17.5,
+          37.5
+        ],
+        [
+          -12.5,
+          40
+        ],
+        [
+          -10,
+          40
+        ],
+        [
+          -7.5,
+          42.5
+        ],
+        [
+          -2.5,
+          42.5
+        ],
+        [
+          5,
+          45
+        ],
+        [
+          20,
+          45
+        ],
+        [
+          32.5,
+          45
+        ],
+        [
+          40,
+          45
+        ],
+        [
+          42.5,
+          45
+        ],
+        [
+          47.5,
+          45
+        ],
+        [
+          50,
+          45
+        ],
+        [
+          50,
+          47.5
+        ],
+        [
+          47.5,
+          52.5
+        ],
+        [
+          47.5,
+          52.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        47.5,
+        52.5
+      ]
+    },
+    {
+      "id": "XrSj4LYT39vHOphIhXIoz",
+      "type": "freedraw",
+      "x": 2067.373015873016,
+      "y": 4467.111111111111,
+      "width": 157.5,
+      "height": 45,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD2",
+      "roundness": null,
+      "seed": 1913179436,
+      "version": 18,
+      "versionNonce": 420141996,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284044074,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          7.5,
+          -2.5
+        ],
+        [
+          25,
+          -2.5
+        ],
+        [
+          40,
+          -15
+        ],
+        [
+          72.5,
+          -32.5
+        ],
+        [
+          100,
+          -42.5
+        ],
+        [
+          107.5,
+          -42.5
+        ],
+        [
+          125,
+          -42.5
+        ],
+        [
+          132.5,
+          -45
+        ],
+        [
+          137.5,
+          -42.5
+        ],
+        [
+          142.5,
+          -42.5
+        ],
+        [
+          147.5,
+          -42.5
+        ],
+        [
+          152.5,
+          -40
+        ],
+        [
+          157.5,
+          -40
+        ],
+        [
+          157.5,
+          -35
+        ],
+        [
+          157.5,
+          -35
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        157.5,
+        -35
+      ]
+    },
+    {
+      "id": "fkmXx4P0SH_bMtkS9QYCK",
+      "type": "freedraw",
+      "x": 2169.873015873016,
+      "y": 4469.611111111111,
+      "width": 25,
+      "height": 52.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD3",
+      "roundness": null,
+      "seed": 2003387028,
+      "version": 15,
+      "versionNonce": 1254136364,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284044666,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          2.5,
+          0
+        ],
+        [
+          12.5,
+          5
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17.5,
+          20
+        ],
+        [
+          20,
+          27.5
+        ],
+        [
+          25,
+          45
+        ],
+        [
+          25,
+          50
+        ],
+        [
+          25,
+          52.5
+        ],
+        [
+          22.5,
+          52.5
+        ],
+        [
+          20,
+          52.5
+        ],
+        [
+          12.5,
+          52.5
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          10,
+          50
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        10,
+        50
+      ]
+    },
+    {
+      "id": "kI1whyQAigsjN1xi5e1uo",
+      "type": "freedraw",
+      "x": 2142.373015873016,
+      "y": 4472.111111111111,
+      "width": 55,
+      "height": 2.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD4",
+      "roundness": null,
+      "seed": 900430868,
+      "version": 10,
+      "versionNonce": 1394044820,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284045178,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          35,
+          -2.5
+        ],
+        [
+          45,
+          -2.5
+        ],
+        [
+          52.5,
+          -2.5
+        ],
+        [
+          55,
+          -2.5
+        ],
+        [
+          55,
+          -2.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        55,
+        -2.5
+      ]
+    },
+    {
+      "id": "nSW0nWjJSbvdPEa3O4B5H",
+      "type": "freedraw",
+      "x": 2234.873015873016,
+      "y": 4487.111111111111,
+      "width": 45,
+      "height": 117.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "bD5",
+      "roundness": null,
+      "seed": 1445113388,
+      "version": 41,
+      "versionNonce": 657328276,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798284046290,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -10
+        ],
+        [
+          2.5,
+          -20
+        ],
+        [
+          2.5,
+          -27.5
+        ],
+        [
+          2.5,
+          -37.5
+        ],
+        [
+          5,
+          -47.5
+        ],
+        [
+          5,
+          -52.5
+        ],
+        [
+          5,
+          -55
+        ],
+        [
+          2.5,
+          -52.5
+        ],
+        [
+          2.5,
+          -50
+        ],
+        [
+          2.5,
+          -45
+        ],
+        [
+          2.5,
+          -40
+        ],
+        [
+          2.5,
+          -35
+        ],
+        [
+          0,
+          -30
+        ],
+        [
+          0,
+          -20
+        ],
+        [
+          0,
+          -15
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2.5,
+          22.5
+        ],
+        [
+          5,
+          37.5
+        ],
+        [
+          7.5,
+          45
+        ],
+        [
+          10,
+          55
+        ],
+        [
+          10,
+          62.5
+        ],
+        [
+          7.5,
+          62.5
+        ],
+        [
+          2.5,
+          57.5
+        ],
+        [
+          -2.5,
+          47.5
+        ],
+        [
+          -10,
+          37.5
+        ],
+        [
+          -10,
+          35
+        ],
+        [
+          -7.5,
+          35
+        ],
+        [
+          -5,
+          30
+        ],
+        [
+          2.5,
+          22.5
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          15,
+          12.5
+        ],
+        [
+          22.5,
+          10
+        ],
+        [
+          27.5,
+          7.5
+        ],
+        [
+          30,
+          5
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          35,
+          7.5
+        ],
+        [
+          35,
+          7.5
+        ]
+      ],
+      "pressures": [],
+      "simulatePressure": true,
+      "lastCommittedPoint": [
+        35,
+        7.5
       ]
     }
   ],

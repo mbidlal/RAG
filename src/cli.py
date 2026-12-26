@@ -1,4 +1,3 @@
-from pathlib import Path
 
 from src.indexing.chunking import DocumentChunker
 from src.file_manager import read_file, validate_data, save_file
@@ -11,16 +10,15 @@ from src.models import (
     MinimalAnswer,
     StudentSearchResultsAndAnswer,
     RagDataset,
+    AnsweredQuestion
 )
 from src.search_dataset import SearchDataset
 from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
 from src.evaluation import Evaluate
-from pydantic import ValidationError
 from tqdm import tqdm
 from typing import Any, Dict, List
-import json
-import os
+from pathlib import Path
 
 
 class Cli:
@@ -30,9 +28,13 @@ class Cli:
         chunk_size: int = 2000,
         index_path: str = "data/raw",
         output_dir: str = "data/processed/",
-    ):
+    ) -> None:
 
-        if chunk_size <= 0:
+        if (
+            not isinstance(chunk_size, int)
+            or isinstance(chunk_size, bool)
+            or chunk_size <= 0
+        ):
             raise ValueError("Error: chunk_size must be greater than 0")
 
         chunking = DocumentChunker(chunk_size, index_path, output_dir)
@@ -49,12 +51,14 @@ class Cli:
     def search(
         self,
         query: str = "WHAT IS LLM?",
-        k: int = 1,
+        k: int = 10,
         index_path: str = "data/processed/",
     ) -> None:
+
         if not query:
             raise ValueError("query must be not empty")
-        if k <= 0:
+
+        if not isinstance(k, int) or isinstance(k, bool) or k <= 0:
             raise ValueError("K must be greater than 0.")
         retrieve = Retrieving(index_path)
         source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
@@ -73,28 +77,32 @@ class Cli:
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
     ) -> None:
-        if k <= 0:
+
+        if not isinstance(k, int) or isinstance(k, bool) or k <= 0:
             raise ValueError("K must be greater than 0.")
 
         search_dataset = SearchDataset(dataset_path, k, save_directory,
                                        index_path)
         result_student = search_dataset.retrieve_dataset().model_dump()
         output_file = Path(dataset_path).parts[-1]
-        save_file(
-            result_student, save_directory, output_file, "SaveSearchDataset"
-            )
-        print("Ingestion complet! Search_dataset under"
-              f" {save_directory + f'/{output_file}'}")
+        save_file(result_student, save_directory, output_file,
+                  "SaveSearchDataset")
+        print(
+            "Ingestion complet! Search_dataset under"
+            f" {save_directory + f'/{output_file}'}"
+        )
 
     def answer(
         self,
         query: str = "WHAT IS LLM?",
-        k: int = 1,
+        k: int = 10,
         index_path: str = "data/processed/",
     ) -> None:
+
         if not query:
             raise ValueError("query must be not empty")
-        if k <= 0:
+
+        if not isinstance(k, int) or isinstance(k, bool) or k <= 0:
             raise ValueError("K must be greater than 0.")
 
         retrieve = Retrieving(index_path)
@@ -103,15 +111,16 @@ class Cli:
         answer_generation = AnswerGeneration().generate_answer(query, prompt)
         print(f"Answer: {answer_generation}")
 
-    def answer_dataset(self, student_search_results_path: str,
-                       save_directory: str) -> None:
+    def answer_dataset(
+        self, student_search_results_path: str, save_directory: str
+    ) -> None:
 
         # load ana validate the list of StudentSearchResults
         student_search_res = read_file(student_search_results_path,
                                        "Answer_dataset")
         validated_results: StudentSearchResults = validate_data(
             student_search_res, StudentSearchResults, "Answer_dataset"
-            )
+        )
 
         search_results = validated_results.search_results
         top_k = validated_results.k
@@ -124,46 +133,53 @@ class Cli:
             query = student_result.question
             prompt = Augmentation(retrieved_chunks).prompt
             answer = generate.generate_answer(query, prompt)
-            answers.append(
-                MinimalAnswer(**student_result.model_dump(), answer=answer)
-            )
-        student_result_answer = StudentSearchResultsAndAnswer(
+            answers.append(MinimalAnswer(**student_result.model_dump(),
+                                         answer=answer))
+        student_res_answer = StudentSearchResultsAndAnswer(
             search_results=answers, k=top_k
         ).model_dump()
         output_file = "student_res_answer.json"
-        save_file(student_result_answer, save_directory,
-                  output_file, "Answer_dataset")
+        save_file(student_res_answer, save_directory, output_file,
+                  "Answer_dataset")
 
-        print("Ingestion complet! answer_dataset under"
-              f" {save_directory + f'/{output_file}'}")
+        print(
+            "Ingestion complet! answer_dataset under"
+            f" {save_directory + f'/{output_file}'}"
+        )
 
-    def evaluate(self, student_search_results_path: str, dataset_path: str):
-        try:
-            with open(student_search_results_path, "r") as f:
-                student_results = json.load(f)
-                valid_student_res = StudentSearchResults.model_validate(
-                    student_results
-                ).search_results
-            with open(dataset_path, "r") as f:
-                dataset = json.load(f)
-                valid_dataset = RagDataset.model_validate(dataset).rag_questions
-            scores: Dict[int, float] = Evaluate().calculate_recall(
-                valid_dataset, valid_student_res
-            )
-            print(f"Total number of questions: {len(valid_dataset)}")
+    def evaluate(self, student_search_results_path: str,
+                 dataset_path: str) -> None:
+
+        # load and valid the list of StudentSearchResults questions
+        student_res = read_file(student_search_results_path, "Evaluate")
+        valid_student_res = validate_data(
+            student_res, StudentSearchResults, "Evaluate"
+        ).search_results
+
+        # load and valid RagDataset questions
+        dataset = read_file(dataset_path, "Evaluate")
+        valid_dataset = validate_data(dataset, RagDataset,
+                                      "Evaluate").rag_questions
+        # validate answer dataset
+        valid_answer_dataset = [
+            q for q in valid_dataset if isinstance(q, AnsweredQuestion)
+        ]
+        if not valid_answer_dataset:
+            raise ValueError("Invalid data for dataset in field evaluate")
+
+        # calculate scores recalls
+        scores: Dict[int, float] = Evaluate().calculate_recall(
+            valid_answer_dataset, valid_student_res
+        )
+        print(f"Total number of questions: {len(valid_dataset)}")
+        print(
+            "Total number of questions with student sources:"
+            f" {len(valid_student_res)}"
+        )
+        print("Evaluation Results")
+        print("=" * 40)
+        for k, score in scores.items():
             print(
-                f"Total number of questions with student sources: {len(valid_student_res)}"
+                f"Recall@{k}: {(score / (len(valid_dataset))):.3f} "
+                f"({((score / (len(valid_dataset))) * 100):.1f}%)"
             )
-            print("Evaluation Results")
-            print("=" * 40)
-            for k, score in scores.items():
-                print(
-                    f"Recall@{k}: {(score / (len(valid_dataset))):.3f} ({((score / (len(valid_dataset))) * 100):.1f}%)"
-                )
-
-        except (FileNotFoundError, PermissionError, json.JSONDecodeError) as e:
-            print(f"Error in evaluate file: {e}")
-        except ValidationError as e:
-            for error in e.errors():
-                print(f"Error in evaluate validated_results: {error}")
-                exit(1)
