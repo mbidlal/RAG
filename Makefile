@@ -1,14 +1,13 @@
 install:
 	@uv sync
-run:
-	@uv run python3 -m src index
+run: index search_dataset evaluate
 
 index:
 	@uv run python3 -m src index --max_chunk_size 2000
 
 search:
 	@uv run python3 -m src search \
-	--query "uasdhfhasdfhds" \
+	--query "What is Contributing vLLM?" \
 	--k 10 \
 	--index_path data/processed/
 
@@ -22,7 +21,7 @@ search_dataset:
 answer:
 	@uv run python3 -m src answer \
 	--query "What is Contributing vLLM?" \
-	--k 5 \
+	--k 10 \
 	--index_path data/processed/
 
 answer_dataset:

@@ -1,4 +1,3 @@
-
 from src.models import (
     MinimalSource,
     StudentSearchResults,
@@ -79,6 +78,8 @@ class Cli:
         retrieve = Retrieving(index_path)
         source_data: List[MinimalSource] = retrieve.retrieve_source(
             str(query), k)
+        if not source_data:
+            raise ValueError("Query nonsensical")
         for source in source_data:
             print(
                 f"{source.file_path} [{source.first_character_index}: "
