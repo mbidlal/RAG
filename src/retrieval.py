@@ -44,7 +44,8 @@ class Retrieving:
         inverted_index = read_file(inverted_file_path, "Rerieving")
         return (index_sources, inverted_index)
 
-    def calculate_bm25_scores(self, query_tokens) -> Dict[str, float]:
+    def calculate_bm25_scores(self, query_tokens: List[str]
+                              ) -> Dict[str, float]:
         """
         Calculate BM25 scores for documents matching the query tokens.
 
@@ -94,7 +95,7 @@ class Retrieving:
         Return:
             result_source: Retrieved source chunks.
         """
-        query_tokens = Tokenize().extract_tokens(query)
+        query_tokens: List[str] = Tokenize().extract_tokens(query)
         chunks_scores = self.calculate_bm25_scores(query_tokens)
         top_k = self.get_top_k(chunks_scores, k)
         result_source: List[MinimalSource] = []

@@ -73,7 +73,7 @@ class MinimalSearchResults(BaseModel):
 class StudentSearchResults(BaseModel):
     """
     Store search results for dataset.
-    
+
     Attributes:
         search_results: List of questions with thier retieved sources.
         k: Number of source chunks retrieved per question.
@@ -98,7 +98,7 @@ class StudentSearchResultsAndAnswer(BaseModel):
     Store search results and generated answer for a dataset.
 
     Attributes:
-        search_results: List of questions with thier retieved sources 
+        search_results: List of questions with thier retieved sources.
         and generated answer.
         k: Number of source chunks retrieved per question.
     """

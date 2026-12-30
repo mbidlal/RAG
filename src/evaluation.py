@@ -1,18 +1,31 @@
-from typing import List, Dict
-
-from tqdm import tqdm
 from src.models import AnsweredQuestion, MinimalSearchResults, MinimalSource
+from typing import List, Dict
+from tqdm import tqdm
 
 
 class Evaluate:
+    """
+    Evaluate retrieval performance using source overlap.
+    """
     def check_overlap(self, start_ref: int, end_ref: int,
                       start_retrieval: int, end_retrieval: int) -> bool:
+        """
+        Check if two source ranges overlap enough.
 
+        Args:
+            start_ref: Start position of the reference source.
+            end_ref: End position of the reference source.
+            start_retrieval: Start position of the retrieved source.
+            end_retrieval: End position of the retrieved source.
+
+        Return:
+            iou: True if the overlap is greater than 0.05.
+        """
         intersection = min(end_ref, end_retrieval) - max(start_ref,
                                                          start_retrieval)
         union = max(end_ref, end_retrieval) - min(start_ref, start_retrieval)
         iou = intersection / union
-        if iou > 0.05:
+        if iou >= 0.05:
             return True
         else:
             return False
@@ -22,6 +35,17 @@ class Evaluate:
         reference_source: List[MinimalSource],
         retrieved_sources: List[MinimalSource],
     ) -> float:
+        """
+        Calcule recall for a single question.
+
+        Args:
+            reference_source: Expected source chunks.
+            retrieved_sources: Retrieved source chunks.
+
+        Return:
+            count / len(reference_source): Number of relevant retrieved source
+            over total numbers of reference sources.
+        """
         count = 0
         if not reference_source:
             return 1
@@ -41,7 +65,15 @@ class Evaluate:
     def calculate_recall(self, dataset: List[AnsweredQuestion],
                          student_res: List[MinimalSearchResults]
                          ) -> Dict[int, float]:
+        """
+        Calculae Recall@k for different retievalal top_k.
 
+        Args:
+            dataset: Questions with reference sources.
+            student_res: Questions with  retrieved sources.
+        Return:
+            scores: Recall scores for k values 1, 3, 5 and 10.
+        """
         reference = {d.question_id: d.sources for d in dataset}
         retrieval = {r.question_id: r.retrieved_sources for r in student_res}
         scores: Dict[int, float] = {}

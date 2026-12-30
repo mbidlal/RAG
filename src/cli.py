@@ -1,9 +1,4 @@
 
-from src.indexing.chunking import DocumentChunker
-from src.file_manager import read_file, validate_data, save_file
-from src.indexing.tokenizing import Tokenize
-from src.indexing.bm25 import BM25
-from src.retrieval import Retrieving
 from src.models import (
     MinimalSource,
     StudentSearchResults,
@@ -12,8 +7,12 @@ from src.models import (
     RagDataset,
     AnsweredQuestion
 )
+from src.indexing.chunking import DocumentChunker
+from src.file_manager import read_file, validate_data, save_file
+from src.indexing.tokenizing import Tokenize
+from src.indexing.bm25 import BM25
+from src.retrieval import Retrieving
 from src.search_dataset import SearchDataset
-from src.augmentation import Augmentation
 from src.generation import AnswerGeneration
 from src.evaluation import Evaluate
 from tqdm import tqdm
@@ -22,22 +21,32 @@ from pathlib import Path
 
 
 class Cli:
+    """
+    Provide command-line commands for the RAG pipeline.
+    """
 
     def index(
         self,
-        chunk_size: int = 2000,
+        max_chunk_size: int = 2000,
         index_path: str = "data/raw",
         output_dir: str = "data/processed/",
     ) -> None:
+        """
+        Create document chunks, Build the inverted index, and save it.
 
+        Args:
+            max_chunk_size: Maximum size of each chunk
+            index_path: Path to the directory containing source.
+            output_dir: Directory where index files will be saved.
+        """
         if (
-            not isinstance(chunk_size, int)
-            or isinstance(chunk_size, bool)
-            or chunk_size <= 0
+            not isinstance(max_chunk_size, int)
+            or isinstance(max_chunk_size, bool)
+            or max_chunk_size <= 0
         ):
             raise ValueError("Error: chunk_size must be greater than 0")
 
-        chunking = DocumentChunker(chunk_size, index_path, output_dir)
+        chunking = DocumentChunker(max_chunk_size, index_path, output_dir)
         result_source: List[Dict[str, Any]] = chunking.create_chunks()
 
         corpus_tokenize = Tokenize().create_tokenize(result_source)
@@ -54,14 +63,22 @@ class Cli:
         k: int = 10,
         index_path: str = "data/processed/",
     ) -> None:
+        """
+        Retrieve the most relevant source chunks for a query.
 
+        Args:
+            query: Search query.
+            k: Number of source chunks to retrieve.
+            index_path: Path to the index directory.
+        """
         if not query:
             raise ValueError("query must be not empty")
 
         if not isinstance(k, int) or isinstance(k, bool) or k <= 0:
             raise ValueError("K must be greater than 0.")
         retrieve = Retrieving(index_path)
-        source_data: List[MinimalSource] = retrieve.retrieve_source(query, k)
+        source_data: List[MinimalSource] = retrieve.retrieve_source(
+            str(query), k)
         for source in source_data:
             print(
                 f"{source.file_path} [{source.first_character_index}: "
@@ -77,6 +94,15 @@ class Cli:
         save_directory: str = "data/output/search_results/UnansweredQuestions",
         index_path: str = "data/processed/",
     ) -> None:
+        """
+        Retrieve relevant source chunks for all dataset questions.
+
+        Args:
+            dataset_path: Path to dataset file.
+            k: Number of source chunks to retrieve.
+            save_directory: Directory where search results will be saved.
+            index_path: Path to the index directory.
+        """
 
         if not isinstance(k, int) or isinstance(k, bool) or k <= 0:
             raise ValueError("K must be greater than 0.")
@@ -98,6 +124,13 @@ class Cli:
         k: int = 10,
         index_path: str = "data/processed/",
     ) -> None:
+        """
+        Generate an answer using the retrieved source chunks.
+        Args:
+            query: Search query.
+            k: Number of source chunks to retrieve.
+            index_path: Path to the index directory.
+        """
 
         if not query:
             raise ValueError("query must be not empty")
@@ -106,14 +139,22 @@ class Cli:
             raise ValueError("K must be greater than 0.")
 
         retrieve = Retrieving(index_path)
-        retrieved_chunks = retrieve.retrieve_source(query, k)
-        prompt = Augmentation(retrieved_chunks).prompt
-        answer_generation = AnswerGeneration().generate_answer(query, prompt)
+        retrieved_chunks = retrieve.retrieve_source(str(query), k)
+        generate = AnswerGeneration()
+        prompt = generate.Gere_context_windows(retrieved_chunks)
+        answer_generation = generate.generate_answer(str(query), prompt)
         print(f"Answer: {answer_generation}")
 
     def answer_dataset(
         self, student_search_results_path: str, save_directory: str
     ) -> None:
+        """
+        Generate answers for all questions using retrieved source chunks.
+
+        Args:
+            student_search_results_path: Path to the search results file.
+            save_directory: Directory where answers will be save.
+        """
 
         # load ana validate the list of StudentSearchResults
         student_search_res = read_file(student_search_results_path,
@@ -131,8 +172,8 @@ class Cli:
         ):
             retrieved_chunks = student_result.retrieved_sources
             query = student_result.question
-            prompt = Augmentation(retrieved_chunks).prompt
-            answer = generate.generate_answer(query, prompt)
+            prompt = generate.Gere_context_windows(retrieved_chunks)
+            answer = generate.generate_answer(str(query), prompt)
             answers.append(MinimalAnswer(**student_result.model_dump(),
                                          answer=answer))
         student_res_answer = StudentSearchResultsAndAnswer(
@@ -149,6 +190,13 @@ class Cli:
 
     def evaluate(self, student_search_results_path: str,
                  dataset_path: str) -> None:
+        """
+        Evaluate retrieval performance using Recall@k.
+
+        Args:
+            student_search_results_path: Path to the search results file.
+            dataset_path: Path to the original dataset file.
+        """
 
         # load and valid the list of StudentSearchResults questions
         student_res = read_file(student_search_results_path, "Evaluate")

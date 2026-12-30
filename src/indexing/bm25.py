@@ -31,12 +31,12 @@ class BM25:
         Rertun:
             IDF score
         """
-        docsNot_in = n_docs - df_token + 0.5
-        df_smooth = df_token + 0.5
+        docsNot_in = n_docs - df_token
+        df_smooth = df_token
         idf = math.log(1 + (docsNot_in / df_smooth))
         return round(idf, 9)
 
-    def calculate_TF(self, d_l: int, avgld: float, tf_doc: int):
+    def calculate_TF(self, d_l: int, avgld: float, tf_doc: int) -> float:
         """
         Calculate the Normalized term frequency.
 

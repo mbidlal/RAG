@@ -1,3 +1,4 @@
+import sys
 from typing import Any, List, Dict, TypeVar
 from pathlib import Path
 from pydantic import BaseModel, ValidationError
@@ -56,10 +57,10 @@ def read_file(path: str, field: str) -> Any:
             data = json.load(f)
 
     except OSError as e:
-        raise OSError(f"Error: read_file FileSystemes in field {field} {e}")
+        raise OSError(f"read_file FileSystemes in field {field} {e}")
 
     except json.JSONDecodeError as e:
-        raise ValueError(f"Error: read_file json in field {field} {e}")
+        raise ValueError(f"read_file json in field {field} {e}")
 
     return data
 
@@ -85,8 +86,7 @@ def validate_data(data: Any, model: type[M], field: str) -> M:
                 f"Error: invalid data in field {field} {e['loc'][0]}:"
                 f" {e['type']} - {e['msg']}"
             )
-        exit(1)
-
+        sys.exit(1)
     return data_model
 
 
@@ -110,10 +110,8 @@ def save_file(object: Any, folder: str, output_file: str, field: str) -> None:
             json.dump(object, f, indent=2)
 
     except OSError as e:
-        raise OSError(f"Error: save_file FileSystemes in field {field} {e}")
+        raise OSError(f"save_file FileSystemes in field {field} {e}")
 
     except TypeError as e:
-        raise TypeError(
-            "Error: save_file serialize an unsupported data type"
-            f" in field {field} {e}"
-        )
+        raise TypeError("save_file serialize an unsupported data type"
+                        f" in field {field} {e}")

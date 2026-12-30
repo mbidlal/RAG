@@ -4,7 +4,7 @@ run:
 	@uv run python3 -m src index
 
 index:
-	@uv run python3 -m src index --chunk_size 2000
+	@uv run python3 -m src index --max_chunk_size 2000
 
 search:
 	@uv run python3 -m src search \
@@ -14,7 +14,7 @@ search:
 
 search_dataset:
 	@uv run python3 -m src search_dataset \
-	--dataset_path data/datasets/AnsweredQuestions/dataset_code_public.json \
+	--dataset_path data/datasets/AnsweredQuestions/dataset_docs_public.json \
 	--k 10 \
 	--save_directory data/output/search_results/UnansweredQuestions \
 	--index_path data/processed/
@@ -22,7 +22,7 @@ search_dataset:
 answer:
 	@uv run python3 -m src answer \
 	--query "What is Contributing vLLM?" \
-	--k 10 \
+	--k 5 \
 	--index_path data/processed/
 
 answer_dataset:
